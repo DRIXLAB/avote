@@ -71,7 +71,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 
 À surveiller :
 - **Marine Tondelier.** Un accord de coalition avec La France insoumise est soumis au vote des militants des Écologistes, avec un résultat attendu le 13 décembre. Il pourrait entraîner son retrait.
-- **François Ruffin.** votons-2027.fr signale un retrait le 21 novembre, mais aucune autre source consultée ne le confirme. Il est donc maintenu.
+- **François Ruffin.** Il a retiré sa candidature le 21 novembre 2026, sans soutenir d'autre candidat ([LCP](https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de), [Ouest-France](https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-ruffin-retire-sa-candidature-2e91a6fc-e5cd-11f1-bd4e-6f30b8f49e21)). Il est retiré de l'application depuis le 12 décembre 2026.
 
 ### Statut des positions
 
@@ -111,11 +111,6 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
   - Abrogation de Parcoursup.
   - Vote blanc reconnu et vote obligatoire.
   - Prix planchers agricoles.
-- **François Ruffin**
-  - Plafonnement des loyers partout, indexation des salaires.
-  - Fin de Parcoursup.
-  - Critique d'une intelligence artificielle « à marche forcée » et des data centers imposés aux territoires.
-  - Taxe flottante sur les carburants.
 - **Fabien Roussel**
   - Indexation des salaires et des pensions.
   - Carburant plafonné à 1,60 €, TVA à 5,5 % sur le gaz et l'électricité.
@@ -151,13 +146,13 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 
 | Thème | Lignes de partage |
 |---|---|
-| **Retraites** | Retour à 60–62 ans : gauche (LFI, PCF, Écologistes, Ruffin, extrême gauche) et RN. Report à 65 ans et/ou capitalisation : Philippe, Retailleau, Lisnard, Zemmour, Bertrand. Système à points sans âge légal : Villepin. |
+| **Retraites** | Retour à 60–62 ans : gauche (LFI, PCF, Écologistes, extrême gauche) et RN. Report à 65 ans et/ou capitalisation : Philippe, Retailleau, Lisnard, Zemmour, Bertrand. Système à points sans âge légal : Villepin. |
 | **Fiscalité** | ISF ou taxe Zucman : toute la gauche, Villepin (ISF oui, Zucman non). Rejet : Le Pen (impôt sur la fortune financière à la place), Attal, Retailleau, Lisnard, Zemmour, Bertrand, Philippe. |
 | **Finances publiques** | Forte baisse de la dépense : Lisnard (sous 50 % du PIB), Retailleau (~200 Md€), Philippe (~150 Md€), Attal (déficit sous 3 %). |
 | **Immigration** | Référendum et fin du droit du sol : Le Pen, Retailleau, Zemmour, Bertrand, Dupont-Aignan. Quotas ou système à points : Philippe, Attal. Réduction marquée des titres : Lisnard (÷8), Philippe (~200 000/an). |
 | **Europe** | Sortie de l'UE : Asselineau, Philippot, Lalanne ; référendum : Dupont-Aignan. Europe fédérale ou plus intégrée : Glucksmann, Attal, Écologistes. |
 | **OTAN / Ukraine** | Sortie du commandement intégré : LFI. Soutien militaire fort : Glucksmann, Philippe, Attal, Retailleau, Lisnard, Villepin. Aide réduite ou refusée : Le Pen (aide financière coupée), Dupont-Aignan, Asselineau. |
-| **Nucléaire** | Relance : RN, PCF, Philippe, Attal, Retailleau, Villepin, Lisnard. Maintien du parc sans relance automatique : Glucksmann. Sortie : LFI, Écologistes, Batho ; Ruffin (par référendum). |
+| **Nucléaire** | Relance : RN, PCF, Philippe, Attal, Retailleau, Villepin, Lisnard. Maintien du parc sans relance automatique : Glucksmann. Sortie : LFI, Écologistes, Batho. |
 | **Institutions** | VIe République et RIC : LFI. RIC : large majorité des petits candidats, RN, Reconquête, Écologistes. Contre le RIC : Philippe, Glucksmann, Attal ; Retailleau préfère abaisser les seuils du référendum d'initiative partagée. |
 
 ## Candidat par candidat
@@ -199,13 +194,6 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - Retraites : part de capitalisation ; l'âge visé diffère selon les sources (63, 64 ou 65 ans).
 - Nucléaire prolongé jusqu'à 80 ans, fin des subventions aux renouvelables.
 - Contre la taxe Zucman et la proportionnelle ; préfère abaisser les seuils du RIP plutôt qu'un RIC.
-
-### François Ruffin — Debout !
-- Cahiers de campagne : statut des travailleurs essentiels, séparation de l'argent et de l'État, logement.
-- Retraite à 60 ans, SMIC à 1 600–1 700 € net, taxe Zucman, taxation des grandes successions.
-- 200 000 logements abordables par an, suppression de Parcoursup.
-- « Travaillisme écologique », sortie progressive du nucléaire par référendum.
-- Souverainisme de gauche, désobéissance aux règles européennes sans sortie de l'UE ni de l'euro.
 
 ### Fabien Roussel — Parti communiste français
 - SMIC à 2 200 € brut, salaires et retraites indexés sur l'inflation, retraite à 60 ans.

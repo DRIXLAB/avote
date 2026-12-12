@@ -2,6 +2,11 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 12 décembre 2026 — Retrait de François Ruffin
+
+- François Ruffin a retiré sa candidature le 21 novembre 2026, sans soutenir d'autre candidat (LCP, Ouest-France, France 3 Hauts-de-France). Son fichier est supprimé : 25 candidats.
+- lafrancehumaniste.fr refuse toujours l'accès automatisé (erreur 403 renvoyée par le site lui-même, y compris pour robots.txt). Le refus n'a pas été contourné ; les positions de Dominique de Villepin restent celles relevées via votons-2027.fr et LCP.
+
 ## 12 décembre 2026 — Version 4 (algorithme)
 
 - **Calcul inspiré des outils d'aide au vote de référence.**
