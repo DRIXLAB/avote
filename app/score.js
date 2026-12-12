@@ -228,7 +228,8 @@
    * Robustesse du classement, calculée sur les candidats classés et non écartés :
    *  - premier : { idCandidat: probabilité d'être le plus proche } sur TIRAGES simulations où chaque position
    *    inconnue prend un accord au hasard (0, 25, 50, 75 ou 100 %) et chaque position déduite peut se décaler d'un cran ;
-   *  - methodes : le candidat le plus proche selon la méthode retenue (L1) et selon deux méthodes alternatives.
+   *  - methodes : le candidat le plus proche selon la méthode retenue (L1) et selon deux méthodes alternatives
+   *    (null si la méthode donne le même score à tous).
    */
   function robustesse(data, reponses, options, resultats) {
     options = options || {};
@@ -272,13 +273,15 @@
     Object.keys(gains).forEach(function (id) { sortie.premier[id] = gains[id] / TIRAGES; });
 
     sortie.methodes.cityblock = retenus[0].candidat.id;
+    // null quand la méthode ne départage personne (ex. : modèle directionnel avec uniquement des réponses « entre les deux »).
     ["euclidienne", "directionnelle"].forEach(function (meth) {
-      var best = null, bs = -1;
+      var best = null, bs = -Infinity, pire = Infinity;
       retenus.forEach(function (res) {
         var s = scoreMethode(meth, res.candidat, reponses, W, options);
         if (s > bs + 1e-9) { bs = s; best = res.candidat.id; }
+        if (s < pire) pire = s;
       });
-      sortie.methodes[meth] = best;
+      sortie.methodes[meth] = retenus.length > 1 && bs - pire <= 1e-9 ? null : best;
     });
     return sortie;
   }

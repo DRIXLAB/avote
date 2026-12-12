@@ -22,7 +22,7 @@
     try { e = JSON.parse(localStorage.getItem(CLE) || "null"); } catch (err) { e = null; }
     if (!e || typeof e !== "object") e = {};
     e.reponses = e.reponses || {};
-    e.index = e.index || 0;
+    e.index = Number.isInteger(e.index) && e.index > 0 ? e.index : 0;
     e.inverse = tirerCotes(e.inverse);
     return e;
   }
@@ -33,11 +33,15 @@
     return inv;
   }
   function sauver() { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* ignoré */ } }
+  // Efface les réponses mais garde les réglages des résultats.
   function effacer() {
-    etat = { reponses: {}, index: 0, inverse: tirerCotes(), sansDeduites: etat && etat.sansDeduites };
+    annulerAvance();
+    etat = { reponses: {}, index: 0, inverse: tirerCotes(), sansDeduites: etat.sansDeduites,
+      poidsThemes: etat.poidsThemes, equilibrer: etat.equilibrer, lignesRouges: etat.lignesRouges };
     sauver();
   }
-  function nbRepondues() { return Object.keys(etat.reponses).length; }
+  // Sujets traités (répondus ou passés), sans compter d'anciens identifiants qui n'existent plus.
+  function nbRepondues() { return Object.keys(etat.reponses).filter(function (k) { return questionsParId[k]; }).length; }
   function reponsesValides() {
     var out = {};
     Object.keys(etat.reponses).forEach(function (k) {
@@ -79,8 +83,13 @@
   // ---------- Navigation ----------
   var VUES = ["accueil", "questionnaire", "resultats", "comparer", "methode"];
   function afficher(vue) {
+    finirAvance();
     if (VUES.indexOf(vue) === -1) vue = "accueil";
     if (vue === "resultats" && Object.keys(reponsesValides()).length === 0) vue = "accueil";
+    // Questionnaire déjà terminé : on le reprend au début pour revoir ses réponses.
+    if (vue === "questionnaire" && etat.index >= D.questions.length) { etat.index = 0; sauver(); }
+    // L'adresse est mise à jour avant le rendu, pour qu'une redirection pendant le rendu ne soit pas écrasée.
+    if (location.hash !== "#" + vue) history.replaceState(null, "", "#" + vue);
     VUES.forEach(function (v) { $("vue-" + v).hidden = v !== vue; });
     document.querySelectorAll(".entete nav a").forEach(function (a) {
       if (a.getAttribute("data-nav") === vue) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
@@ -90,7 +99,6 @@
     if (vue === "questionnaire") rendreQuestion();
     if (vue === "resultats") rendreResultats();
     if (vue === "comparer") rendreComparer();
-    if (location.hash !== "#" + vue) history.replaceState(null, "", "#" + vue);
     window.scrollTo(0, 0);
   }
   function aller(vue) { if (location.hash === "#" + vue) afficher(vue); else location.hash = vue; }
@@ -183,11 +191,21 @@
   function majNiveau(niveau) {
     niveauCourant = niveau;
     document.querySelectorAll("#q-poids button").forEach(function (b) {
-      b.setAttribute("aria-checked", b.getAttribute("data-niveau") === niveau ? "true" : "false");
+      b.setAttribute("aria-pressed", b.getAttribute("data-niveau") === niveau ? "true" : "false");
     });
   }
 
+  // Après une réponse, courte pause avant la question suivante. Toute autre action pendant la pause
+  // (passer, revenir, changer de page) termine ou annule d'abord ce passage, pour ne rien perdre ni sauter.
   var avance = null;
+  function annulerAvance() { if (avance) { clearTimeout(avance); avance = null; } }
+  function finirAvance() {
+    if (!avance) return false;
+    annulerAvance();
+    etat.index++;
+    sauver();
+    return true;
+  }
   function repondre(index) {
     if (avance) return;
     var q = D.questions[etat.index];
@@ -198,9 +216,10 @@
     });
     pencher(index);
     // Courte pause pour voir son choix avant de passer à la suite.
-    avance = setTimeout(function () { avance = null; etat.index++; sauver(); rendreQuestion(); }, 220);
+    avance = setTimeout(function () { finirAvance(); rendreQuestion(); }, 220);
   }
   function passer() {
+    if (finirAvance()) { rendreQuestion(); return; }   // la réponse donnée est gardée
     var q = D.questions[etat.index];
     etat.reponses[q.id] = { passe: true };
     etat.index++;
@@ -208,13 +227,16 @@
     rendreQuestion();
   }
   function precedent() {
-    if (etat.index > 0) { etat.index--; sauver(); rendreQuestion(); }
+    annulerAvance();
+    if (etat.index > 0) { etat.index--; sauver(); }
+    rendreQuestion();
   }
 
   document.querySelectorAll("#q-poids button").forEach(function (b) {
     b.addEventListener("click", function () {
       majNiveau(b.getAttribute("data-niveau"));
-      var r = etat.reponses[D.questions[etat.index].id];
+      var q = D.questions[etat.index];
+      var r = q && etat.reponses[q.id];
       if (r && !r.passe) { r.niveau = niveauCourant; delete r.important; sauver(); }
     });
   });
@@ -245,7 +267,23 @@
     };
   }
 
+  // Ce qui doit survivre à un nouveau rendu des résultats : lignes ouvertes et bouton qui a le focus.
+  function memoriserResultats() {
+    var ouverts = {};
+    document.querySelectorAll("#vue-resultats .ligne[aria-expanded=\"true\"]").forEach(function (b) { ouverts[b.getAttribute("aria-controls")] = true; });
+    var f = document.activeElement;
+    return { ouverts: ouverts, focus: f && f.getAttribute ? f.getAttribute("data-cle") : null };
+  }
+  function restaurerResultats(m) {
+    Object.keys(m.ouverts).forEach(function (id) {
+      var b = document.querySelector("#vue-resultats .ligne[aria-controls=\"" + id + "\"]");
+      if (b) b.click();
+    });
+    if (m.focus) { var f = document.querySelector("[data-cle=\"" + m.focus + "\"]"); if (f) f.focus(); }
+  }
+
   function rendreResultats() {
+    var memoire = memoriserResultats();
     var reps = reponsesValides();
     var nb = Object.keys(reps).length;
     var opts = optionsCalcul();
@@ -264,9 +302,10 @@
     $("res-titre").textContent = classes.length
       ? "Le plus proche de vous : " + premier.candidat.nom + ", " + premier.score + " %"
       : "Aucun candidat ne peut être classé avec ces réglages";
-    var nbTotal = Object.keys(Score.poidsReponses(D, reps, opts)).length;
-    $("res-intro").textContent = "Classement établi à partir de " + pluriel(nbTotal, "réponse") + " prise" + (nbTotal > 1 ? "s" : "") +
-      " en compte sur " + nb + " données. Ouvrez une ligne pour voir le détail, thème par thème et sujet par sujet, avec les sources.";
+    var nbPris = Object.keys(Score.poidsReponses(D, reps, opts)).length;
+    $("res-intro").textContent = "Classement établi à partir de " +
+      (nbPris === nb ? "vos " + pluriel(nb, "réponse") : nbPris + " de vos " + pluriel(nb, "réponse") + " (thèmes ignorés exclus)") +
+      ". Ouvrez une ligne pour voir le détail, thème par thème et sujet par sujet, avec les sources.";
 
     remplirListe("classement", classes, true);
     remplirListe("ecartes", ecartes, false);
@@ -276,6 +315,7 @@
 
     rendreRobustesse(reps, opts, resultats, classes);
     rendreCarte(reps, opts);
+    restaurerResultats(memoire);
   }
   function remplirListe(id, liste, numeroter) {
     var ol = $(id);
@@ -293,7 +333,7 @@
         el("span", { "class": "nom-theme", id: "pt-" + t.id, text: t.nom }),
         el("div", { "class": "segments", role: "group", "aria-labelledby": "pt-" + t.id }, NIVEAUX_THEME.map(function (n) {
           return el("button", {
-            type: "button", "aria-pressed": n[0] === actuel ? "true" : "false", text: n[1],
+            type: "button", "aria-pressed": n[0] === actuel ? "true" : "false", text: n[1], "data-cle": "pt-" + t.id + "-" + n[0],
             onclick: function () {
               etat.poidsThemes = etat.poidsThemes || {};
               if (n[0] === 1) delete etat.poidsThemes[t.id]; else etat.poidsThemes[t.id] = n[0];
@@ -321,7 +361,7 @@
       .sort(function (a, b) { return b[1] - a[1]; });
     var meilleur = probas[0];
     var verdict;
-    if (meilleur[1] >= 0.9) verdict = ["Résultat net. ", nomDe(meilleur[0]) + " reste le plus proche de vous dans " + pct(meilleur[1]) + " des simulations, quelles que soient les positions encore inconnues."];
+    if (meilleur[1] >= 0.9) verdict = ["Résultat net. ", nomDe(meilleur[0]) + " reste le plus proche de vous dans " + pct(meilleur[1]) + " des simulations où l'on fait varier les positions inconnues ou déduites."];
     else if (meilleur[1] >= 0.6) verdict = ["Résultat probable. ", nomDe(meilleur[0]) + " est le plus proche dans " + pct(meilleur[1]) + " des simulations, mais ce qu'on ignore des programmes laisse une chance à d'autres."];
     else verdict = ["Résultat serré. ", "Aucun candidat n'est le plus proche dans plus de 60 % des simulations : regardez le détail des premiers avant de conclure."];
     var v = $("rob-verdict");
@@ -354,6 +394,7 @@
     var p1 = classes[0].candidat.id;
     [["euclidienne", "la distance euclidienne"], ["directionnelle", "le modèle directionnel"]].forEach(function (m) {
       var id = rb.methodes[m[0]];
+      if (!id) return;   // la méthode ne départage personne : rien à comparer
       test(id === p1, id === p1 ? "Même premier avec " + m[1] : "Avec " + m[1] + ", le plus proche serait " + nomDe(id));
     });
     if (!opts.sansDeduites) {
@@ -384,7 +425,7 @@
 
     var detail = el("div", { "class": "detail", id: id, hidden: true });
     var bouton = el("button", {
-      "class": "ligne", "aria-expanded": "false", "aria-controls": id,
+      "class": "ligne", "aria-expanded": "false", "aria-controls": id, "data-cle": "ligne-" + c.id,
       onclick: function () {
         var ouvert = this.getAttribute("aria-expanded") === "true";
         this.setAttribute("aria-expanded", ouvert ? "false" : "true");
@@ -541,10 +582,13 @@
       return g;
     }
 
-    var info = el("div", { "class": "info-carte", hidden: true, role: "status" });
+    // Infobulle visuelle ; les lecteurs d'écran ont déjà le même texte dans l'aria-label du point.
+    var info = el("div", { "class": "info-carte", hidden: true, "aria-hidden": "true" });
     function montrer(texte, X, Y) {
       info.textContent = texte;
       info.hidden = false;
+      // Près des bords, l'infobulle s'aligne sur le point au lieu de se centrer, pour rester dans la carte.
+      info.className = "info-carte" + (X < T * 0.3 ? " a-gauche" : X > T * 0.7 ? " a-droite" : "") + (Y < T * 0.25 ? " en-dessous" : "");
       info.style.left = (X / T * 100) + "%";
       info.style.top = (Y / T * 100) + "%";
     }
@@ -578,8 +622,8 @@
     }
     s.appendChild(calque);
     s.appendChild(etiquettes);
-    zone.appendChild(s);
-    zone.appendChild(info);
+    // Le cadre a exactement la taille du dessin : les positions en % de l'infobulle tombent juste.
+    zone.appendChild(el("div", { "class": "plan-carte" }, [s, info]));
     zone.appendChild(el("p", { "class": "legende-carte" }, [
       el("span", null, [el("i", { "class": "l-vous" }), "Vous"]),
       el("span", null, [el("i", { "class": "l-cand" }), "Candidat (touchez, survolez ou parcourez au clavier pour le détail)"])

@@ -91,11 +91,11 @@
         </div>
         <div class="poids-bloc">
           <span class="poids-titre" id="poids-titre">Pour moi, ce sujet est</span>
-          <div class="poids" role="radiogroup" aria-labelledby="poids-titre" id="q-poids">
-            <button type="button" role="radio" data-niveau="secondaire" title="Compte pour moitié">secondaire</button>
-            <button type="button" role="radio" data-niveau="normal" title="Poids normal">normal</button>
-            <button type="button" role="radio" data-niveau="important" title="Compte double">important</button>
-            <button type="button" role="radio" data-niveau="essentiel" title="Compte triple ; un candidat de l'avis opposé est signalé">ligne rouge</button>
+          <div class="poids" role="group" aria-labelledby="poids-titre" id="q-poids">
+            <button type="button" aria-pressed="false" data-niveau="secondaire" title="Compte pour moitié">secondaire</button>
+            <button type="button" aria-pressed="false" data-niveau="normal" title="Poids normal">normal</button>
+            <button type="button" aria-pressed="false" data-niveau="important" title="Compte double">important</button>
+            <button type="button" aria-pressed="false" data-niveau="essentiel" title="Compte triple ; un candidat de l'avis opposé est signalé">ligne rouge</button>
           </div>
         </div>
         <div class="q-actions">

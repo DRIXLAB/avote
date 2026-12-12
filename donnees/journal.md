@@ -2,6 +2,25 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 12 décembre 2026 — Revue du code (version 4.1)
+
+Aucune donnée modifiée. Corrections dans l'application :
+
+- **Boucle infinie de navigation.** Rouvrir « Questionnaire » après l'avoir terminé faisait alterner l'adresse sans fin entre `#questionnaire` et `#resultats`. Le questionnaire reprend désormais à la première question.
+- **Pause après une réponse.**
+  - « Passer » pendant la pause effaçait la réponse donnée et sautait une question.
+  - « Retour » était annulé.
+  - Changer de page pendant la pause est aussi corrigé.
+- **« Recommencer »** gardait seulement un réglage des résultats ; il garde maintenant tous les réglages (poids des thèmes, équilibrage, lignes rouges).
+- **Compteur de l'accueil** : les identifiants de sujets supprimés ne sont plus comptés.
+- **Résultats.**
+  - Les lignes ouvertes et le bouton actif restent en place quand on change un réglage.
+  - Texte d'introduction et verdict « net » reformulés.
+  - Une méthode alternative qui ne départage personne n'est plus présentée comme « même premier ».
+- **Carte.** L'infobulle était mal placée en hauteur et pouvait sortir de l'écran sur téléphone. Elle n'est plus lue deux fois par les lecteurs d'écran.
+- **Accessibilité.** Les boutons de poids sont devenus des boutons à bascule (`aria-pressed`).
+- **Nettoyage.** Suppression des styles du bouton « important » retiré en version 4.
+
 ## 12 décembre 2026 — Retrait de François Ruffin
 
 - François Ruffin a retiré sa candidature le 21 novembre 2026, sans soutenir d'autre candidat (LCP, Ouest-France, France 3 Hauts-de-France). Son fichier est supprimé : 25 candidats.

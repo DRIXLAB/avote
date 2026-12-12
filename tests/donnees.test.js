@@ -95,6 +95,10 @@ const somme = Object.values(rb1.premier).reduce((s, v) => s + v, 0);
 assert(Math.abs(somme - 1) < 1e-9, "les probabilités somment à 1");
 assert(rb1.premier.melenchon > 0.9);
 assert.deepStrictEqual(rb1.methodes, { cityblock: "melenchon", euclidienne: "melenchon", directionnelle: "melenchon" });
+// Réponses toutes « entre les deux » : le modèle directionnel ne départage personne et le dit (null).
+const neutre = {};
+D.questions.forEach(q => { neutre[q.id] = { valeur: 0 }; });
+assert.strictEqual(Score.robustesse(D, neutre).methodes.directionnelle, null);
 
 // Carte : axes renseignés, profil identique placé au même point que le candidat.
 const axes = D.questions.filter(q => q.axe);

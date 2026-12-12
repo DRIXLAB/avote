@@ -121,10 +121,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--rose); outline-
 .echelle-legende span:first-child { color: var(--a); }
 .echelle-legende span:last-child { color: var(--b); }
 .q-actions { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--bord); }
-.bascule { background: var(--surface); color: var(--doux); }
-.bascule svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
-.bascule[aria-pressed="true"] { background: #fff1c7; color: #7a5200; }
-.bascule[aria-pressed="true"] svg { fill: #f5b301; stroke: #b07d00; }
 .sous-question { text-align: center; margin-top: 1.25rem; }
 .sous-question .btn.clair { background: var(--surface); color: var(--violet-texte); }
 .astuce { color: var(--doux); font-size: .85rem; }
@@ -250,7 +246,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--rose); outline-
   .echelle { gap: .25rem; }
   .q-actions { flex-wrap: nowrap; gap: .25rem; }
   .q-actions .btn { padding-inline: .7rem; }
-  .bascule .long { display: none; }
   .point.t0, .point.t4 { width: 52px; height: 52px; }
   .point.t1, .point.t3 { width: 44px; height: 44px; }
 }
@@ -267,9 +262,9 @@ a.puce small::after { content: " · source ↗"; color: var(--violet); }
 .poids { display: inline-flex; flex-wrap: wrap; gap: 2px; padding: 3px; background: var(--surface); border-radius: 999px; }
 .poids button { border: 0; background: none; color: var(--doux); font: inherit; font-size: .85rem; font-weight: 600; padding: .35rem .8rem; border-radius: 999px; cursor: pointer; }
 .poids button:hover { color: var(--encre); }
-.poids button[aria-checked="true"] { background: var(--carte); color: var(--encre); box-shadow: 0 1px 4px rgba(23, 20, 43, .18); }
-.poids button[data-niveau="important"][aria-checked="true"] { background: #fff1c7; color: #7a5200; }
-.poids button[data-niveau="essentiel"][aria-checked="true"] { background: light-dark(#ffe1e8, #4a1426); color: light-dark(#a3123f, #ff9cbb); }
+.poids button[aria-pressed="true"] { background: var(--carte); color: var(--encre); box-shadow: 0 1px 4px rgba(23, 20, 43, .18); }
+.poids button[data-niveau="important"][aria-pressed="true"] { background: #fff1c7; color: #7a5200; }
+.poids button[data-niveau="essentiel"][aria-pressed="true"] { background: light-dark(#ffe1e8, #4a1426); color: light-dark(#a3123f, #ff9cbb); }
 
 .robustesse { background: var(--carte); border: 1px solid var(--bord); border-radius: var(--rayon); padding: 1.1rem 1.25rem 1.2rem; margin-bottom: 1.25rem; }
 .robustesse h2 { font-size: 1.1rem; margin: 0 0 .4rem; }
@@ -307,7 +302,8 @@ a.puce small::after { content: " · source ↗"; color: var(--violet); }
 .jauge div { position: relative; height: 6px; margin-top: 3px; }
 
 .bloc-carte .note a { white-space: nowrap; }
-.carte { position: relative; max-width: 560px; margin: 0 auto; }
+.carte { max-width: 560px; margin: 0 auto; }
+.plan-carte { position: relative; }
 .carte svg { display: block; width: 100%; height: auto; font-family: inherit; overflow: visible; }
 .fond-carte { fill: var(--carte); stroke: var(--bord); }
 .grille { stroke: var(--bord); stroke-width: 1; stroke-dasharray: 2 4; }
@@ -321,7 +317,10 @@ a.puce small::after { content: " · source ↗"; color: var(--violet); }
 .point-carte:focus-visible .cible { stroke: var(--rose); stroke-width: 2; }
 .etiquette { fill: var(--encre); font-size: 11px; font-weight: 600; paint-order: stroke; stroke: var(--carte); stroke-width: 3px; stroke-linejoin: round; }
 .etiquette.vous { font-weight: 800; fill: var(--rose-texte); }
-.info-carte { position: absolute; transform: translate(-50%, calc(-100% - 14px)); background: var(--encre); color: var(--fond); font-size: .8rem; padding: .35rem .6rem; border-radius: 8px; max-width: 16rem; pointer-events: none; z-index: 2; box-shadow: 0 6px 18px -8px rgba(0, 0, 0, .5); }
+.info-carte { --tx: -50%; --ty: calc(-100% - 14px); position: absolute; transform: translate(var(--tx), var(--ty)); background: var(--encre); color: var(--fond); font-size: .8rem; padding: .35rem .6rem; border-radius: 8px; width: max-content; max-width: min(16rem, 58%); pointer-events: none; z-index: 2; box-shadow: 0 6px 18px -8px rgba(0, 0, 0, .5); }
+.info-carte.a-gauche { --tx: -14px; }
+.info-carte.a-droite { --tx: calc(-100% + 14px); }
+.info-carte.en-dessous { --ty: 14px; }
 .legende-carte { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.2rem; font-size: .8rem; color: var(--doux); margin: .5rem 0 0; }
 .legende-carte span { display: inline-flex; align-items: center; gap: .4rem; }
 .legende-carte i { display: inline-block; width: 10px; height: 10px; }
