@@ -9,7 +9,20 @@ const Score = require(path.join(__dirname, "../app/score.js"));
 const qids = new Set(D.questions.map(q => q.id));
 const themes = new Set(D.themes.map(t => t.id));
 assert.strictEqual(qids.size, D.questions.length, "identifiants de questions en double");
-D.questions.forEach(q => assert(themes.has(q.theme), "thème inconnu : " + q.theme));
+D.questions.forEach(q => {
+  assert(themes.has(q.theme), "thème inconnu : " + q.theme);
+  assert(q.titre && q.a && q.b, q.id + " : titre ou proposition manquante");
+});
+D.themes.forEach(t => assert(D.questions.some(q => q.theme === t.id), "thème sans question : " + t.id));
+
+// Neutralité : aucune question ne cite un candidat, un parti ou une mesure emblématique.
+const interdits = ["zucman", "frexit", "vie république", "vie republique", "priorité nationale", "préférence nationale",
+  "remigration", "avenir en commun", "insoumis", "rassemblement national", "reconquête", "renaissance", "horizons", "républicains", "écologistes", "communiste"];
+D.candidats.forEach(c => c.nom.replace(/\(.*\)/, "").split(/\s+/).filter(m => m.length > 3 && /^[A-ZÉ]/.test(m)).forEach(m => interdits.push(m.toLowerCase())));
+D.questions.forEach(q => {
+  const texte = [q.titre, q.a, q.b, q.aide || ""].join(" ").toLowerCase();
+  interdits.forEach(mot => assert(!texte.includes(mot), q.id + " : la question contient « " + mot + " »"));
+});
 const cids = new Set();
 D.candidats.forEach(c => {
   assert(!cids.has(c.id), "candidat en double : " + c.id); cids.add(c.id);
