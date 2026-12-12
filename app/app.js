@@ -264,8 +264,18 @@
   }
 
   $("btn-modifier").addEventListener("click", function () { etat.index = 0; sauver(); aller("questionnaire"); });
+  // Confirmation en deux clics (les boîtes confirm() sont bloquées dans certains cadres).
+  var attenteConfirmation = null;
   $("btn-recommencer").addEventListener("click", function () {
-    if (confirm("Effacer toutes vos réponses et recommencer ?")) { effacer(); aller("questionnaire"); }
+    var b = this;
+    if (attenteConfirmation) {
+      clearTimeout(attenteConfirmation); attenteConfirmation = null;
+      b.textContent = "Recommencer";
+      effacer(); aller("questionnaire");
+      return;
+    }
+    b.textContent = "Cliquez à nouveau pour tout effacer";
+    attenteConfirmation = setTimeout(function () { attenteConfirmation = null; b.textContent = "Recommencer"; }, 4000);
   });
 
   // ---------- Comparer ----------
