@@ -55,6 +55,55 @@ assert.strictEqual(res.find(r => r.candidat.id === "y").score, 67);
 assert.strictEqual(Score.accord(2, -2), 0);
 assert.strictEqual(Score.accord(1, 0), 0.75);
 
+// Niveaux d'importance : secondaire ×0,5, essentiel ×3 ; l'ancien champ « important » reste compris.
+res = Score.calculer(jeu, { a: { valeur: 2, niveau: "secondaire" }, b: { valeur: -2 } });
+assert.strictEqual(res.find(r => r.candidat.id === "y").score, 33, "(0,5×100 + 1×0) / 1,5");
+res = Score.calculer(jeu, { a: { valeur: 2, niveau: "essentiel" }, b: { valeur: -2 } });
+assert.strictEqual(res.find(r => r.candidat.id === "y").score, 75);
+// Ligne rouge : sujet essentiel où le candidat est de l'autre côté.
+res = Score.calculer(jeu, { a: { valeur: 2 }, b: { valeur: -2, niveau: "essentiel" } }, { lignesRouges: true });
+const y = res.find(r => r.candidat.id === "y");
+assert.deepStrictEqual(y.lignesRouges, [{ question: "b", deduit: true }]);
+assert.strictEqual(y.ecarte, true);
+assert.strictEqual(res.find(r => r.candidat.id === "x").ecarte, false, "position inconnue : pas de ligne rouge");
+const jeu3 = { questions: [{ id: "a", theme: "t" }, { id: "b", theme: "t" }], candidats: [
+  { id: "p", nom: "P", positions: { a: { valeur: 2, statut: "sourcee" }, b: { valeur: 2, statut: "sourcee" } } },
+  { id: "q", nom: "Q", positions: { a: { valeur: -2, statut: "sourcee" }, b: { valeur: 0, statut: "sourcee" } } }] };
+res = Score.calculer(jeu3, { a: { valeur: 2 }, b: { valeur: -2, niveau: "essentiel" } }, { lignesRouges: true });
+assert.deepStrictEqual(res.map(r => r.candidat.id), ["q", "p"], "un candidat écarté passe après les autres classés, même mieux noté");
+// Pas de ligne rouge pour une réponse « entre les deux ».
+res = Score.calculer(jeu, { a: { valeur: 0, niveau: "essentiel" } }, { lignesRouges: true });
+assert(res.every(r => !r.ecarte));
+
+// Poids des thèmes : un thème ignoré ne compte plus ; l'équilibrage donne le même poids à chaque thème.
+const jeu2 = { questions: [{ id: "a", theme: "t1" }, { id: "b", theme: "t1" }, { id: "c", theme: "t2" }], candidats: [
+  { id: "x", nom: "X", positions: { a: { valeur: 2, statut: "sourcee" }, b: { valeur: 2, statut: "sourcee" }, c: { valeur: -2, statut: "sourcee" } } }] };
+const r2 = { a: { valeur: 2 }, b: { valeur: 2 }, c: { valeur: 2 } };
+assert.strictEqual(Score.calculer(jeu2, r2)[0].score, 67);
+assert.strictEqual(Score.calculer(jeu2, r2, { poidsThemes: { t2: 0 } })[0].score, 100);
+assert.strictEqual(Score.calculer(jeu2, r2, { equilibrerThemes: true })[0].score, 50);
+
+// Fourchette : inconnue entre 0 et 100 %, déduite décalée d'un cran au plus.
+res = Score.calculer(jeu, { a: { valeur: 2 }, b: { valeur: -2 } });
+assert.deepStrictEqual(res.find(r => r.candidat.id === "x").intervalle, { min: 50, max: 100 });
+assert.deepStrictEqual(res.find(r => r.candidat.id === "y").intervalle, { min: 50, max: 63 });
+
+// Robustesse : probabilités reproductibles, de somme 1 ; un profil identique est premier dans (presque) tous les tirages.
+const rb1 = Score.robustesse(D, reps(cible)), rb2 = Score.robustesse(D, reps(cible));
+assert.deepStrictEqual(rb1, rb2, "même graine, même résultat");
+const somme = Object.values(rb1.premier).reduce((s, v) => s + v, 0);
+assert(Math.abs(somme - 1) < 1e-9, "les probabilités somment à 1");
+assert(rb1.premier.melenchon > 0.9);
+assert.deepStrictEqual(rb1.methodes, { cityblock: "melenchon", euclidienne: "melenchon", directionnelle: "melenchon" });
+
+// Carte : axes renseignés, profil identique placé au même point que le candidat.
+const axes = D.questions.filter(q => q.axe);
+assert(axes.filter(q => q.axe === "eco").length >= 10 && axes.filter(q => q.axe === "soc").length >= 10);
+const carte = Score.carte(D, reps(cible));
+const pc = carte.candidats.find(c => c.candidat.id === "melenchon");
+assert(carte.utilisateur.place && pc.place);
+assert(Math.abs(carte.utilisateur.x - pc.x) < 1e-9 && Math.abs(carte.utilisateur.y - pc.y) < 1e-9);
+
 // 4. Couverture par candidat (information).
 const nq = D.questions.length;
 D.candidats.forEach(c => {

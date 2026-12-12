@@ -63,10 +63,10 @@
       <div class="bande">
         <ol class="etapes">
           <li><strong>Choisissez</strong> entre deux propositions, sujet par sujet. Aucune ne cite de candidat.</li>
-          <li><strong>Pondérez</strong> les sujets qui comptent le plus pour vous, passez les autres.</li>
-          <li><strong>Découvrez</strong> la liste des candidats classés par score, et le détail thème par thème.</li>
+          <li><strong>Pondérez</strong> : sujet secondaire, important ou ligne rouge, et poids de chaque thème.</li>
+          <li><strong>Découvrez</strong> le classement, sa fiabilité, votre place sur la carte politique et le détail sujet par sujet.</li>
         </ol>
-        <h2 class="titre-section">7 grands thèmes</h2>
+        <h2 class="titre-section"><span data-nb-themes>11</span> grands thèmes</h2>
         <ul class="themes-liste" id="themes-accueil"></ul>
       </div>
     </section>
@@ -89,12 +89,17 @@
           <div class="echelle" role="radiogroup" aria-label="Votre position" id="q-echelle"></div>
           <div class="echelle-legende"><span>Plutôt A</span><span>Entre les deux</span><span>Plutôt B</span></div>
         </div>
+        <div class="poids-bloc">
+          <span class="poids-titre" id="poids-titre">Pour moi, ce sujet est</span>
+          <div class="poids" role="radiogroup" aria-labelledby="poids-titre" id="q-poids">
+            <button type="button" role="radio" data-niveau="secondaire" title="Compte pour moitié">secondaire</button>
+            <button type="button" role="radio" data-niveau="normal" title="Poids normal">normal</button>
+            <button type="button" role="radio" data-niveau="important" title="Compte double">important</button>
+            <button type="button" role="radio" data-niveau="essentiel" title="Compte triple ; un candidat de l'avis opposé est signalé">ligne rouge</button>
+          </div>
+        </div>
         <div class="q-actions">
           <button class="btn fantome" id="btn-precedent">← Retour</button>
-          <button class="btn bascule" id="q-important" aria-pressed="false">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>
-            Important<span class="long"> pour moi</span>
-          </button>
           <button class="btn fantome" id="btn-passer">Passer →</button>
         </div>
       </article>
@@ -116,19 +121,53 @@
         </div>
       </div>
       <div class="conteneur">
+        <section class="robustesse" id="robustesse" aria-labelledby="rob-titre">
+          <h2 id="rob-titre">Ce résultat est-il solide&nbsp;?</h2>
+          <p class="verdict" id="rob-verdict"></p>
+          <div class="probas" id="rob-probas"></div>
+          <ul class="tests" id="rob-tests"></ul>
+        </section>
         <div class="reglages">
-          <p class="note">Le score compare vos réponses aux positions des candidats. Un sujet où la position d'un candidat est inconnue compte pour 50 % : il ne le favorise ni ne le pénalise. La <strong>couverture</strong> indique la part de vos réponses pour lesquelles sa position est connue. <a href="#methode">Détail du calcul</a></p>
+          <p class="note">Le score compare vos réponses aux positions des candidats. Un sujet où la position d'un candidat est inconnue compte pour 50 % : il ne le favorise ni ne le pénalise. La barre claire montre la <strong>fourchette</strong> possible selon ce qu'on ignore ; la <strong>couverture</strong> indique la part de vos réponses pour lesquelles sa position est connue. <a href="#methode">Détail du calcul</a></p>
           <label class="interrupteur">
             <input type="checkbox" id="opt-deduites" checked>
             <span>Tenir compte des positions <span class="badge">déduites</span> (ligne du parti, faute de source 2027)</span>
           </label>
+          <label class="interrupteur" id="lbl-lignes-rouges" hidden>
+            <input type="checkbox" id="opt-lignes-rouges" checked>
+            <span>Mettre à part les candidats qui franchissent une de mes <span class="badge rouge">lignes rouges</span></span>
+          </label>
+          <details class="themes-poids" id="themes-poids">
+            <summary>Pondérer les thèmes</summary>
+            <p class="note">Donnez plus ou moins de poids à chaque thème. « Ignoré » le retire du calcul.</p>
+            <div id="liste-poids-themes"></div>
+            <label class="interrupteur">
+              <input type="checkbox" id="opt-equilibrer">
+              <span>Donner le même poids à chaque thème, quel que soit son nombre de sujets</span>
+            </label>
+          </details>
         </div>
         <ol class="classement" id="classement"></ol>
+        <div id="bloc-ecartes" hidden>
+          <h2 class="titre-section">Franchissent une de vos lignes rouges</h2>
+          <p class="note">Sur au moins un sujet que vous avez marqué « ligne rouge », ces candidats défendent la proposition opposée à la vôtre. Leur score est donné pour information.</p>
+          <ol class="classement" id="ecartes"></ol>
+        </div>
         <div id="bloc-insuffisants" hidden>
           <h2 class="titre-section">Positions trop peu connues pour être classés</h2>
           <p class="note">Pour ces candidats, moins de 40 % de vos réponses peuvent être comparées à une position connue. Leur score reste proche de 50 % faute d'information : il ne dit pas qu'ils sont d'accord ou en désaccord avec vous.</p>
           <ol class="classement" id="insuffisants"></ol>
         </div>
+        <section class="bloc-carte" aria-labelledby="carte-titre">
+          <h2 class="titre-section" id="carte-titre">Votre place sur la carte politique</h2>
+          <p class="note">Chaque point est la moyenne des positions sur deux groupes de sujets : l'économie (salaires, impôts, dépenses publiques, rôle de l'État) à l'horizontale, la société (immigration, justice, mœurs, environnement) à la verticale. La carte ne tient pas compte de vos pondérations et ne sert pas au score. <a href="#methode">Sujets de chaque axe</a></p>
+          <div class="carte" id="carte"></div>
+          <p class="note" id="carte-absents"></p>
+          <details class="tableau-carte">
+            <summary>Voir les positions sous forme de tableau</summary>
+            <div id="carte-tableau"></div>
+          </details>
+        </section>
       </div>
     </section>
 
@@ -159,21 +198,41 @@
           <li><strong>inconnue</strong> : rien de fiable n'a été trouvé.</li>
         </ul>
         <h2>Le calcul du score</h2>
-        <p>Pour chaque sujet, l'accord vaut 100 % si vous êtes au même point de l'échelle que le candidat, 75 % à un cran d'écart, et ainsi de suite jusqu'à 0 % aux deux extrémités opposées. Les sujets marqués importants comptent double ; les sujets passés ne comptent pas.</p>
-        <p>Quand la position d'un candidat est inconnue sur un sujet auquel vous avez répondu, ce sujet compte pour 50 %, c'est-à-dire « ni d'accord ni en désaccord ». Ainsi, un candidat dont on connaît peu de positions ne peut ni passer en tête grâce à deux ou trois sujets, ni être relégué en bas du classement par manque d'information. Le score est la moyenne de ces accords sur toutes vos réponses.</p>
-        <p>À côté du score, la <strong>couverture</strong> donne la part de vos réponses pour lesquelles la position du candidat est connue :</p>
+        <p>Le calcul reprend les pratiques des outils d'aide au vote les plus utilisés en Europe (le <a href="https://www.bpb.de/themen/wahl-o-mat/" target="_blank" rel="noopener noreferrer">Wahl-O-Mat</a> allemand, <a href="https://smartvote.ch/en/voting-advice" target="_blank" rel="noopener noreferrer">smartvote</a> en Suisse, Kieskompas aux Pays-Bas) et les enseignements de la recherche sur leurs algorithmes.</p>
+        <h3>1. L'accord sur chaque sujet</h3>
+        <p>L'accord vaut 100 % si vous êtes au même point de l'échelle que le candidat, 75 % à un cran d'écart, et ainsi de suite jusqu'à 0 % aux deux extrémités opposées. C'est la distance dite « city-block ». Des chercheurs de l'ETH Zurich ont comparé sept façons de mesurer la proximité sur les données de smartvote : celle-ci résiste mieux aux manipulations que la distance euclidienne, sans être moins précise (<a href="https://www.ijcai.org/proceedings/2025/1063" target="_blank" rel="noopener noreferrer">Berdoz et al., IJCAI 2025</a>).</p>
+        <h3>2. Vos priorités</h3>
         <ul>
-          <li><strong>fiabilité élevée</strong> à partir de 70 % ;</li>
-          <li><strong>moyenne</strong> entre 40 et 70 % ;</li>
-          <li><strong>faible</strong> en dessous de 40 % : le candidat est alors présenté à part, sous le classement.</li>
+          <li>Chaque sujet peut être <strong>secondaire</strong> (compte pour moitié), <strong>normal</strong>, <strong>important</strong> (compte double) ou <strong>ligne rouge</strong> (compte triple).</li>
+          <li>Chaque thème peut être ignoré, secondaire, normal ou prioritaire. Par défaut, un thème qui compte beaucoup de sujets pèse davantage. L'option « même poids à chaque thème » corrige cet effet, qui dépend du nombre de questions retenu par les auteurs du questionnaire.</li>
+          <li>Les sujets passés ne comptent pas.</li>
         </ul>
-        <p>Le détail de chaque candidat donne aussi l'accord mesuré sur les seuls sujets connus, et l'accord thème par thème, avec le nombre de sujets connus dans chaque thème.</p>
-        <h2>Mises à jour</h2>
+        <h3>3. Les lignes rouges</h3>
+        <p>Dans une moyenne, un désaccord profond peut être compensé par beaucoup de petits accords. Pour l'éviter, un sujet marqué « ligne rouge » fonctionne comme un veto, à la manière des méthodes d'aide à la décision multicritère de type ELECTRE : un candidat qui défend la proposition opposée à la vôtre est signalé et, si vous le souhaitez, présenté à part. Une position « entre les deux » ou inconnue ne franchit pas la ligne.</p>
+        <h3>4. Ce qu'on ne sait pas</h3>
+        <p>Quand la position d'un candidat est inconnue sur un sujet auquel vous avez répondu, ce sujet compte pour 50 %, c'est-à-dire « ni d'accord ni en désaccord ». Un candidat peu documenté ne peut ainsi ni passer en tête grâce à deux ou trois sujets, ni être relégué en bas par manque d'information. Trois indicateurs rendent cette incertitude visible :</p>
+        <ul>
+          <li>la <strong>couverture</strong>, part de vos réponses où la position du candidat est connue : fiabilité <strong>élevée</strong> à partir de 70 %, <strong>moyenne</strong> entre 40 et 70 %, <strong>faible</strong> en dessous, et le candidat est alors présenté à part ;</li>
+          <li>la <strong>fourchette</strong> du score, du pire cas (positions inconnues toutes opposées aux vôtres, positions déduites décalées d'un cran dans le mauvais sens) au meilleur cas ;</li>
+          <li>la <strong>probabilité d'être le plus proche</strong>, estimée par <span data-tirages>2000</span> simulations. À chaque tirage, chaque position inconnue reçoit un accord au hasard (0, 25, 50, 75 ou 100 %) et chaque position déduite peut se décaler d'un cran. Les tirages sont reproductibles : les mêmes réponses donnent toujours le même résultat.</li>
+        </ul>
+        <h3>5. Le résultat dépend-il de la formule ?</h3>
+        <p>Le choix de la formule peut changer un classement : c'est l'une des faiblesses relevées par l'étude de l'ETH Zurich. Le candidat le plus proche est donc recalculé avec deux autres méthodes reconnues. La distance euclidienne, longtemps utilisée par smartvote, pénalise davantage les gros écarts. Le modèle directionnel (Rabinowitz et Macdonald) récompense le fait d'être du même côté d'une question plutôt que la proximité exacte. Les résultats indiquent si le premier reste le même.</p>
+        <h3>6. La carte politique</h3>
+        <p>Comme la smartmap de smartvote ou Kieskompas, la carte place chacun sur deux axes, de −1 à +1, en faisant la moyenne des positions sur les sujets de chaque axe :</p>
+        <ul>
+          <li><strong>horizontal, économie</strong> (plus d'État et de redistribution à gauche, plus de marché et moins de prélèvements à droite) : <span id="axe-eco"></span> ;</li>
+          <li><strong>vertical, société</strong> (ouverture et libertés en bas, ordre, frontières et traditions en haut) : <span id="axe-soc"></span>.</li>
+        </ul>
+        <p>Les autres sujets (Europe, défense, énergie, institutions…) ne séparent pas les candidats selon ces deux axes et n'y figurent pas. Un candidat n'est placé que si sa position est connue sur au moins 40 % des sujets de chaque axe. Deux dimensions résument forcément : la carte aide à se repérer, le score reste la mesure de référence.</p>
+        
+<h2>Mises à jour</h2>
         <p>Les données sont rangées dans des fichiers séparés, un par candidat, avec pour chaque position sa valeur, son statut, sa source et sa date. Elles seront mises à jour au fil de la campagne, à mesure que les programmes se précisent : nouvelles positions, nouveaux sujets, candidats qui entrent ou se retirent. La date de la dernière mise à jour figure en bas de chaque page.</p>
         <h2>Limites</h2>
         <ul>
           <li>Les programmes évoluent jusqu'au scrutin, et plusieurs n'étaient pas encore publiés en entier.</li>
           <li>Résumer un programme en <span data-nb-questions></span> sujets simplifie forcément. Ce résultat est une aide à la réflexion, pas une consigne de vote.</li>
+          <li>Le choix des sujets influe sur le résultat. Ils ont été retenus parce qu'ils distinguent les candidats, en couvrant tous les grands thèmes de la campagne.</li>
           <li>La liste officielle des candidats sera publiée par le Conseil constitutionnel après la clôture des parrainages, le 12 mars 2027.</li>
         </ul>
         <h2>Confidentialité</h2>

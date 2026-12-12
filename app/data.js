@@ -56,35 +56,45 @@ window.AVOTE_DATA = {
    "theme": "travail",
    "titre": "Salaire minimum",
    "a": "Le SMIC devrait continuer d'évoluer au rythme actuel, pour préserver l'emploi.",
-   "b": "Le SMIC devrait être nettement augmenté, pour améliorer le pouvoir d'achat."
+   "b": "Le SMIC devrait être nettement augmenté, pour améliorer le pouvoir d'achat.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "indexsal",
    "theme": "travail",
    "titre": "Évolution des salaires",
    "a": "Les salaires devraient être fixés par la négociation dans les entreprises et les branches, sans indexation automatique.",
-   "b": "Les salaires devraient être automatiquement indexés sur la hausse des prix."
+   "b": "Les salaires devraient être automatiquement indexés sur la hausse des prix.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "temps",
    "theme": "travail",
    "titre": "Durée du travail",
    "a": "La durée du travail devrait rester la même ou augmenter, pour produire davantage.",
-   "b": "La durée du travail devrait baisser sans perte de salaire, pour mieux partager l'emploi."
+   "b": "La durée du travail devrait baisser sans perte de salaire, pour mieux partager l'emploi.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "licen",
    "theme": "travail",
    "titre": "Licenciements",
    "a": "Les entreprises devraient pouvoir licencier dans le cadre du droit actuel, pour s'adapter.",
-   "b": "Les licenciements devraient être interdits dans les entreprises qui font des bénéfices, pour protéger l'emploi."
+   "b": "Les licenciements devraient être interdits dans les entreprises qui font des bénéfices, pour protéger l'emploi.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "chomage",
    "theme": "travail",
    "titre": "Assurance chômage",
    "a": "L'assurance chômage devrait être plus protectrice : durées et montants d'indemnisation rétablis ou améliorés.",
-   "b": "Les règles de l'assurance chômage devraient être durcies (durées plus courtes, allocations plafonnées), pour inciter à reprendre un emploi."
+   "b": "Les règles de l'assurance chômage devraient être durcies (durées plus courtes, allocations plafonnées), pour inciter à reprendre un emploi.",
+   "axe": "eco",
+   "sens": 1
   },
   {
    "id": "rsa",
@@ -92,7 +102,9 @@ window.AVOTE_DATA = {
    "titre": "Minima sociaux",
    "aide": "Le RSA est le principal minimum social pour les personnes sans revenu.",
    "a": "Les minima sociaux devraient être revalorisés et versés sans contrepartie d'activité.",
-   "b": "Les minima sociaux devraient être conditionnés à une activité et plafonnés, pour que le travail rapporte toujours davantage."
+   "b": "Les minima sociaux devraient être conditionnés à une activité et plafonnés, pour que le travail rapporte toujours davantage.",
+   "axe": "eco",
+   "sens": 1
   },
   {
    "id": "r62",
@@ -100,56 +112,72 @@ window.AVOTE_DATA = {
    "titre": "Âge de départ à la retraite",
    "aide": "Il est fixé à 64 ans depuis la réforme de 2023.",
    "a": "L'âge de départ devrait rester à 64 ans ou être reculé, pour équilibrer le système.",
-   "b": "L'âge de départ devrait revenir à 62 ans ou moins, pour partir plus tôt."
+   "b": "L'âge de départ devrait revenir à 62 ans ou moins, pour partir plus tôt.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "capi",
    "theme": "travail",
    "titre": "Financement des retraites",
    "a": "Les retraites devraient rester financées par les cotisations des actifs (répartition).",
-   "b": "Une part de chaque retraite devrait être obligatoirement épargnée et placée (capitalisation)."
+   "b": "Une part de chaque retraite devrait être obligatoirement épargnée et placée (capitalisation).",
+   "axe": "eco",
+   "sens": 1
   },
   {
    "id": "depense",
    "theme": "economie",
    "titre": "Dépenses publiques",
    "a": "L'État devrait maintenir ou augmenter ses dépenses, pour financer les services publics.",
-   "b": "L'État devrait réduire fortement ses dépenses, pour diminuer la dette."
+   "b": "L'État devrait réduire fortement ses dépenses, pour diminuer la dette.",
+   "axe": "eco",
+   "sens": 1
   },
   {
    "id": "fonct",
    "theme": "economie",
    "titre": "Agents publics",
    "a": "Le nombre d'agents publics devrait être maintenu ou augmenté, pour renforcer les services.",
-   "b": "Le nombre d'agents publics devrait diminuer, pour alléger les dépenses."
+   "b": "Le nombre d'agents publics devrait diminuer, pour alléger les dépenses.",
+   "axe": "eco",
+   "sens": 1
   },
   {
    "id": "impent",
    "theme": "economie",
    "titre": "Impôts des entreprises",
    "a": "Les impôts et cotisations des entreprises devraient être maintenus, pour financer l'action publique.",
-   "b": "Les impôts et cotisations des entreprises devraient baisser fortement, pour soutenir l'activité."
+   "b": "Les impôts et cotisations des entreprises devraient baisser fortement, pour soutenir l'activité.",
+   "axe": "eco",
+   "sens": 1
   },
   {
    "id": "isf",
    "theme": "economie",
    "titre": "Imposition du patrimoine",
    "a": "La fiscalité du patrimoine devrait être maintenue ou allégée, pour encourager l'investissement.",
-   "b": "Les patrimoines les plus élevés devraient être davantage imposés, pour réduire les inégalités."
+   "b": "Les patrimoines les plus élevés devraient être davantage imposés, pour réduire les inégalités.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "succ",
    "theme": "economie",
    "titre": "Héritage",
    "a": "Les droits de succession devraient être maintenus, voire augmentés sur les plus gros héritages.",
-   "b": "Les droits de succession devraient être allégés, notamment entre parents et enfants."
+   "b": "Les droits de succession devraient être allégés, notamment entre parents et enfants.",
+   "axe": "eco",
+   "sens": 1
   },
   {
    "id": "nation",
    "theme": "industrie",
    "titre": "Secteurs stratégiques",
    "a": "Des secteurs comme l'énergie, les autoroutes ou les banques peuvent être gérés par le privé, sous contrôle de l'État.",
-   "b": "L'État devrait reprendre le contrôle direct de secteurs comme l'énergie, les autoroutes ou les banques."
+   "b": "L'État devrait reprendre le contrôle direct de secteurs comme l'énergie, les autoroutes ou les banques.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "protec",
@@ -163,7 +191,9 @@ window.AVOTE_DATA = {
    "theme": "industrie",
    "titre": "Revenus agricoles",
    "a": "Les prix agricoles devraient rester fixés par le marché et la négociation entre producteurs et distributeurs.",
-   "b": "L'État devrait garantir aux agriculteurs des prix planchers couvrant leurs coûts de production."
+   "b": "L'État devrait garantir aux agriculteurs des prix planchers couvrant leurs coûts de production.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "ia",
@@ -178,7 +208,9 @@ window.AVOTE_DATA = {
    "titre": "Loyers",
    "aide": "Aujourd'hui, l'encadrement des loyers existe dans certaines villes volontaires.",
    "a": "Le contrôle des loyers devrait être supprimé, ou laissé au choix des villes, pour encourager l'offre de logements.",
-   "b": "Les loyers devraient être encadrés, voire gelés, sur tout le territoire."
+   "b": "Les loyers devraient être encadrés, voire gelés, sur tout le territoire.",
+   "axe": "eco",
+   "sens": -1
   },
   {
    "id": "taxener",
@@ -207,7 +239,9 @@ window.AVOTE_DATA = {
    "theme": "services",
    "titre": "Tenue à l'école",
    "a": "La tenue des élèves devrait rester libre, dans le respect du règlement intérieur.",
-   "b": "Une tenue commune (uniforme) devrait être généralisée à l'école."
+   "b": "Une tenue commune (uniforme) devrait être généralisée à l'école.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "parcoursup",
@@ -222,7 +256,9 @@ window.AVOTE_DATA = {
    "theme": "immigration",
    "titre": "Niveau d'immigration",
    "a": "L'immigration légale devrait rester à son niveau actuel, ou être facilitée là où l'économie en a besoin.",
-   "b": "L'immigration légale devrait être fortement réduite."
+   "b": "L'immigration légale devrait être fortement réduite.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "sol",
@@ -230,7 +266,9 @@ window.AVOTE_DATA = {
    "titre": "Accès à la nationalité",
    "aide": "Aujourd'hui, un enfant né en France de parents étrangers peut devenir français à sa majorité, sous conditions de résidence.",
    "a": "Être né et avoir grandi en France devrait continuer de permettre de devenir français.",
-   "b": "Être né en France ne devrait plus suffire pour devenir français (fin du droit du sol)."
+   "b": "Être né en France ne devrait plus suffire pour devenir français (fin du droit du sol).",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "ame",
@@ -238,21 +276,27 @@ window.AVOTE_DATA = {
    "titre": "Soins des étrangers sans titre de séjour",
    "aide": "L'Aide médicale d'État prend en charge les soins des étrangers en situation irrégulière.",
    "a": "L'Aide médicale d'État devrait être maintenue.",
-   "b": "L'Aide médicale d'État devrait être supprimée ou limitée aux urgences."
+   "b": "L'Aide médicale d'État devrait être supprimée ou limitée aux urgences.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "prefnat",
    "theme": "immigration",
    "titre": "Logement social et aides",
    "a": "Les étrangers en situation régulière devraient avoir les mêmes droits que les Français.",
-   "b": "Les Français devraient être prioritaires sur les étrangers."
+   "b": "Les Français devraient être prioritaires sur les étrangers.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "regul",
    "theme": "immigration",
    "titre": "Étrangers sans titre de séjour",
    "a": "Les étrangers sans titre de séjour qui travaillent, étudient ou ont des enfants scolarisés devraient pouvoir être régularisés.",
-   "b": "Les régularisations d'étrangers entrés ou restés illégalement devraient être supprimées ou rester très exceptionnelles."
+   "b": "Les régularisations d'étrangers entrés ou restés illégalement devraient être supprimées ou rester très exceptionnelles.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "regroup",
@@ -260,7 +304,9 @@ window.AVOTE_DATA = {
    "titre": "Regroupement familial",
    "aide": "Le regroupement familial permet à un étranger installé en France de faire venir son conjoint et ses enfants.",
    "a": "Le regroupement familial devrait être maintenu dans ses conditions actuelles, voire facilité.",
-   "b": "Le regroupement familial devrait être fortement restreint ou suspendu."
+   "b": "Le regroupement familial devrait être fortement restreint ou suspendu.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "refimm",
@@ -274,35 +320,45 @@ window.AVOTE_DATA = {
    "theme": "securite",
    "titre": "Réponse aux délits et aux crimes",
    "a": "La priorité devrait aller à la prévention, à la réinsertion et aux peines alternatives.",
-   "b": "La priorité devrait aller à des peines plus sévères et à davantage de places de prison."
+   "b": "La priorité devrait aller à des peines plus sévères et à davantage de places de prison.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "mineurs",
    "theme": "securite",
    "titre": "Mineurs délinquants",
    "a": "La justice des mineurs devrait rester distincte de celle des adultes et privilégier l'éducation.",
-   "b": "Les mineurs délinquants devraient être jugés plus vite et plus sévèrement, avec moins d'atténuation de peine liée à l'âge."
+   "b": "Les mineurs délinquants devraient être jugés plus vite et plus sévèrement, avec moins d'atténuation de peine liée à l'âge.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "cannabis",
    "theme": "societe",
    "titre": "Cannabis",
    "a": "Le cannabis devrait rester interdit.",
-   "b": "Le cannabis devrait être légalisé, avec une vente encadrée par l'État."
+   "b": "Le cannabis devrait être légalisé, avec une vente encadrée par l'État.",
+   "axe": "soc",
+   "sens": -1
   },
   {
    "id": "finvie",
    "theme": "societe",
    "titre": "Fin de vie",
    "a": "La loi ne devrait pas autoriser l'aide active à mourir ; la priorité doit aller aux soins palliatifs.",
-   "b": "Un malade en fin de vie devrait pouvoir demander une aide active à mourir, sous conditions strictes."
+   "b": "Un malade en fin de vie devrait pouvoir demander une aide active à mourir, sous conditions strictes.",
+   "axe": "soc",
+   "sens": -1
   },
   {
    "id": "surveil",
    "theme": "societe",
    "titre": "Surveillance de l'espace public",
    "a": "La reconnaissance faciale devrait être interdite dans l'espace public, pour protéger les libertés.",
-   "b": "La police devrait pouvoir utiliser la reconnaissance faciale dans l'espace public, au moins dans certaines situations."
+   "b": "La police devrait pouvoir utiliser la reconnaissance faciale dans l'espace public, au moins dans certaines situations.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "frexit",
@@ -351,21 +407,27 @@ window.AVOTE_DATA = {
    "theme": "environnement",
    "titre": "Éolien et solaire",
    "a": "L'éolien et le solaire devraient être limités, en raison de leur coût et de leur impact sur les paysages.",
-   "b": "L'éolien et le solaire devraient être développés massivement."
+   "b": "L'éolien et le solaire devraient être développés massivement.",
+   "axe": "soc",
+   "sens": -1
   },
   {
    "id": "taxeco",
    "theme": "environnement",
    "titre": "Fiscalité écologique",
    "a": "Les taxes sur les activités polluantes ne devraient pas augmenter, pour préserver le pouvoir d'achat.",
-   "b": "Les activités les plus polluantes devraient être davantage taxées, pour réduire les émissions."
+   "b": "Les activités les plus polluantes devraient être davantage taxées, pour réduire les émissions.",
+   "axe": "soc",
+   "sens": -1
   },
   {
    "id": "pesti",
    "theme": "environnement",
    "titre": "Pesticides",
    "a": "Les pesticides autorisés devraient le rester tant qu'il n'existe pas d'alternative pour les agriculteurs.",
-   "b": "Le glyphosate devrait être interdit et l'agriculture sortir des pesticides de synthèse."
+   "b": "Le glyphosate devrait être interdit et l'agriculture sortir des pesticides de synthèse.",
+   "axe": "soc",
+   "sens": -1
   },
   {
    "id": "zfe",
@@ -373,7 +435,9 @@ window.AVOTE_DATA = {
    "titre": "Circulation dans les grandes villes",
    "aide": "Les zones à faibles émissions (ZFE) limitent l'accès des véhicules les plus polluants à certaines agglomérations.",
    "a": "Les zones à faibles émissions devraient être maintenues, pour réduire la pollution de l'air.",
-   "b": "Les zones à faibles émissions devraient être supprimées ou suspendues, car elles pénalisent les ménages qui ne peuvent pas changer de véhicule."
+   "b": "Les zones à faibles émissions devraient être supprimées ou suspendues, car elles pénalisent les ménages qui ne peuvent pas changer de véhicule.",
+   "axe": "soc",
+   "sens": 1
   },
   {
    "id": "vierep",

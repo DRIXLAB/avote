@@ -12,7 +12,8 @@
   D.questions.forEach(function (q) { questionsParId[q.id] = q; });
 
   // ---------- État ----------
-  // reponses : { qid: {valeur: -2..2 (2 = proposition b), important} | {passe: true} }
+  // reponses : { qid: {valeur: -2..2 (2 = proposition b), niveau: secondaire|normal|important|essentiel} | {passe: true} }
+  // poidsThemes : { theme: 0|0.5|1|2 } ; equilibrer, lignesRouges, sansDeduites : réglages des résultats
   // inverse  : { qid: true } quand la proposition b s'affiche à gauche (tirage au sort par personne)
   var etat = charger();
 
@@ -169,7 +170,7 @@
       })(i);
     }
     pencher(choisi);
-    majImportant(!!(r && r.important));
+    majNiveau(r && !r.passe ? Score.niveauDe(r) : "normal");
     $("btn-precedent").disabled = etat.index === 0;
     $("btn-resultats-direct").hidden = Object.keys(reponsesValides()).length < 5;
   }
@@ -178,17 +179,19 @@
     document.querySelector(".proposition.gauche").classList.toggle("penche", i === 0 || i === 1);
     document.querySelector(".proposition.droite").classList.toggle("penche", i === 3 || i === 4);
   }
-  function majImportant(actif) {
-    var b = $("q-important");
-    b.setAttribute("aria-pressed", actif ? "true" : "false");
+  var niveauCourant = "normal";
+  function majNiveau(niveau) {
+    niveauCourant = niveau;
+    document.querySelectorAll("#q-poids button").forEach(function (b) {
+      b.setAttribute("aria-checked", b.getAttribute("data-niveau") === niveau ? "true" : "false");
+    });
   }
 
   var avance = null;
   function repondre(index) {
     if (avance) return;
     var q = D.questions[etat.index];
-    var important = $("q-important").getAttribute("aria-pressed") === "true";
-    etat.reponses[q.id] = { valeur: versValeur(q.id, index), important: important };
+    etat.reponses[q.id] = { valeur: versValeur(q.id, index), niveau: niveauCourant };
     sauver();
     document.querySelectorAll("#q-echelle .point").forEach(function (p, i) {
       p.setAttribute("aria-checked", i === index ? "true" : "false");
@@ -208,11 +211,12 @@
     if (etat.index > 0) { etat.index--; sauver(); rendreQuestion(); }
   }
 
-  $("q-important").addEventListener("click", function () {
-    var actif = this.getAttribute("aria-pressed") !== "true";
-    majImportant(actif);
-    var r = etat.reponses[D.questions[etat.index].id];
-    if (r && !r.passe) { r.important = actif; sauver(); }
+  document.querySelectorAll("#q-poids button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      majNiveau(b.getAttribute("data-niveau"));
+      var r = etat.reponses[D.questions[etat.index].id];
+      if (r && !r.passe) { r.niveau = niveauCourant; delete r.important; sauver(); }
+    });
   });
   $("btn-precedent").addEventListener("click", precedent);
   $("btn-passer").addEventListener("click", passer);
@@ -226,41 +230,157 @@
 
   // ---------- Résultats ----------
   var NIVEAUX = { elevee: "Fiabilité élevée", moyenne: "Fiabilité moyenne", faible: "Fiabilité faible" };
+  var NIVEAUX_THEME = [[0, "Ignoré"], [0.5, "Secondaire"], [1, "Normal"], [2, "Prioritaire"]];
   function pluriel(n, mot) { return n + " " + mot + (n > 1 ? "s" : ""); }
+  function pct(x) { return Math.round(100 * x) + " %"; }
+  function nomDe(id) { var c = D.candidats.find(function (x) { return x.id === id; }); return c ? c.nom : id; }
+  function nomCourt(nom) { var n = nom.replace(/\s*\(.*\)/, "").trim().split(" "); return n.length > 1 ? n.slice(1).join(" ") : n[0]; }
+
+  function optionsCalcul() {
+    return {
+      sansDeduites: !!etat.sansDeduites,
+      poidsThemes: etat.poidsThemes || {},
+      equilibrerThemes: !!etat.equilibrer,
+      lignesRouges: etat.lignesRouges !== false
+    };
+  }
 
   function rendreResultats() {
     var reps = reponsesValides();
     var nb = Object.keys(reps).length;
+    var opts = optionsCalcul();
     $("opt-deduites").checked = !etat.sansDeduites;
-    var resultats = Score.calculer(D, reps, { sansDeduites: !!etat.sansDeduites });
-    var classes = resultats.filter(function (r) { return r.classe; });
+    $("opt-equilibrer").checked = !!etat.equilibrer;
+    $("opt-lignes-rouges").checked = opts.lignesRouges;
+    var aDesLignesRouges = Object.keys(reps).some(function (k) { return Score.niveauDe(reps[k]) === "essentiel"; });
+    $("lbl-lignes-rouges").hidden = !aDesLignesRouges;
+    rendrePoidsThemes();
+
+    var resultats = Score.calculer(D, reps, opts);
+    var classes = resultats.filter(function (r) { return r.classe && !r.ecarte; });
+    var ecartes = resultats.filter(function (r) { return r.classe && r.ecarte; });
     var autres = resultats.filter(function (r) { return !r.classe; });
-    var premier = classes[0] || resultats[0];
-    $("res-titre").textContent = "Le plus proche de vous : " + premier.candidat.nom + ", " + premier.score + " %";
-    $("res-intro").textContent = "Classement établi à partir de vos " + pluriel(nb, "réponse") + " sur " + D.questions.length +
-      " sujets. Ouvrez une ligne pour voir le détail, thème par thème et sujet par sujet, avec les sources.";
-    var liste = $("classement");
-    liste.innerHTML = "";
-    classes.forEach(function (res, i) { liste.appendChild(ligneResultat(res, i + 1)); });
-    var liste2 = $("insuffisants");
-    liste2.innerHTML = "";
-    autres.forEach(function (res) { liste2.appendChild(ligneResultat(res, null)); });
+    var premier = classes[0] || ecartes[0] || resultats[0];
+    $("res-titre").textContent = classes.length
+      ? "Le plus proche de vous : " + premier.candidat.nom + ", " + premier.score + " %"
+      : "Aucun candidat ne peut être classé avec ces réglages";
+    var nbTotal = Object.keys(Score.poidsReponses(D, reps, opts)).length;
+    $("res-intro").textContent = "Classement établi à partir de " + pluriel(nbTotal, "réponse") + " prise" + (nbTotal > 1 ? "s" : "") +
+      " en compte sur " + nb + " données. Ouvrez une ligne pour voir le détail, thème par thème et sujet par sujet, avec les sources.";
+
+    remplirListe("classement", classes, true);
+    remplirListe("ecartes", ecartes, false);
+    $("bloc-ecartes").hidden = ecartes.length === 0;
+    remplirListe("insuffisants", autres, false);
     $("bloc-insuffisants").hidden = autres.length === 0;
+
+    rendreRobustesse(reps, opts, resultats, classes);
+    rendreCarte(reps, opts);
   }
-  $("opt-deduites").addEventListener("change", function () {
-    etat.sansDeduites = !this.checked;
-    sauver();
-    rendreResultats();
-  });
+  function remplirListe(id, liste, numeroter) {
+    var ol = $(id);
+    ol.innerHTML = "";
+    liste.forEach(function (res, i) { ol.appendChild(ligneResultat(res, numeroter ? i + 1 : null)); });
+  }
+
+  function rendrePoidsThemes() {
+    var conteneur = $("liste-poids-themes");
+    conteneur.innerHTML = "";
+    var pt = etat.poidsThemes || {};
+    D.themes.forEach(function (t) {
+      var actuel = typeof pt[t.id] === "number" ? pt[t.id] : 1;
+      conteneur.appendChild(el("div", { "class": "ligne-poids" }, [
+        el("span", { "class": "nom-theme", id: "pt-" + t.id, text: t.nom }),
+        el("div", { "class": "segments", role: "group", "aria-labelledby": "pt-" + t.id }, NIVEAUX_THEME.map(function (n) {
+          return el("button", {
+            type: "button", "aria-pressed": n[0] === actuel ? "true" : "false", text: n[1],
+            onclick: function () {
+              etat.poidsThemes = etat.poidsThemes || {};
+              if (n[0] === 1) delete etat.poidsThemes[t.id]; else etat.poidsThemes[t.id] = n[0];
+              sauver();
+              rendreResultats();
+            }
+          });
+        }))
+      ]));
+    });
+    var modifies = Object.keys(pt).length;
+    $("themes-poids").querySelector("summary").textContent = "Pondérer les thèmes" + (modifies ? " (" + pluriel(modifies, "thème") + " modifié" + (modifies > 1 ? "s" : "") + ")" : "");
+  }
+  $("opt-deduites").addEventListener("change", function () { etat.sansDeduites = !this.checked; sauver(); rendreResultats(); });
+  $("opt-equilibrer").addEventListener("change", function () { etat.equilibrer = this.checked; sauver(); rendreResultats(); });
+  $("opt-lignes-rouges").addEventListener("change", function () { etat.lignesRouges = this.checked; sauver(); rendreResultats(); });
+
+  // Robustesse : simulations, écart, autres méthodes, sans positions déduites.
+  function rendreRobustesse(reps, opts, resultats, classes) {
+    var bloc = $("robustesse");
+    bloc.hidden = classes.length === 0;
+    if (!classes.length) return;
+    var rb = Score.robustesse(D, reps, opts, resultats);
+    var probas = Object.keys(rb.premier).map(function (id) { return [id, rb.premier[id]]; })
+      .sort(function (a, b) { return b[1] - a[1]; });
+    var meilleur = probas[0];
+    var verdict;
+    if (meilleur[1] >= 0.9) verdict = ["Résultat net. ", nomDe(meilleur[0]) + " reste le plus proche de vous dans " + pct(meilleur[1]) + " des simulations, quelles que soient les positions encore inconnues."];
+    else if (meilleur[1] >= 0.6) verdict = ["Résultat probable. ", nomDe(meilleur[0]) + " est le plus proche dans " + pct(meilleur[1]) + " des simulations, mais ce qu'on ignore des programmes laisse une chance à d'autres."];
+    else verdict = ["Résultat serré. ", "Aucun candidat n'est le plus proche dans plus de 60 % des simulations : regardez le détail des premiers avant de conclure."];
+    var v = $("rob-verdict");
+    v.innerHTML = "";
+    v.className = "verdict " + (meilleur[1] >= 0.9 ? "net" : meilleur[1] >= 0.6 ? "probable" : "serre");
+    v.appendChild(el("strong", { text: verdict[0] }));
+    v.appendChild(document.createTextNode(verdict[1]));
+
+    var zone = $("rob-probas");
+    zone.innerHTML = "";
+    zone.appendChild(el("p", { "class": "legende-probas", text: "Probabilité d'être le plus proche de vous (" + rb.tirages + " simulations)" }));
+    var montres = probas.filter(function (p) { return p[1] >= 0.01; }).slice(0, 5);
+    var reste = 1 - montres.reduce(function (s, p) { return s + p[1]; }, 0);
+    montres.forEach(function (p) {
+      zone.appendChild(el("div", { "class": "proba" }, [
+        el("span", { "class": "nom-proba", text: nomDe(p[0]) }),
+        el("span", { "class": "barre-proba", "aria-hidden": "true" }, [el("i", { style: "width:" + Math.max(1, 100 * p[1]) + "%" })]),
+        el("b", { text: Math.round(100 * p[1]) < 1 ? "< 1 %" : pct(p[1]) })
+      ]));
+    });
+    if (reste >= 0.005) zone.appendChild(el("p", { "class": "reste", text: "Autres candidats : " + (reste < 0.01 ? "< 1 %" : pct(reste)) }));
+
+    var tests = $("rob-tests");
+    tests.innerHTML = "";
+    function test(ok, texte) { tests.appendChild(el("li", { "class": ok ? "ok" : "diff" }, [el("span", { "class": "icone", "aria-hidden": "true", text: ok ? "✓" : "≠" }), texte])); }
+    if (classes.length > 1) {
+      var ecart = classes[0].score - classes[1].score;
+      test(ecart >= 5, "Écart avec le deuxième (" + classes[1].candidat.nom + ") : " + pluriel(ecart, "point") + (ecart < 5 ? ", faible" : ""));
+    }
+    var p1 = classes[0].candidat.id;
+    [["euclidienne", "la distance euclidienne"], ["directionnelle", "le modèle directionnel"]].forEach(function (m) {
+      var id = rb.methodes[m[0]];
+      test(id === p1, id === p1 ? "Même premier avec " + m[1] : "Avec " + m[1] + ", le plus proche serait " + nomDe(id));
+    });
+    if (!opts.sansDeduites) {
+      var o2 = {}; Object.keys(opts).forEach(function (k) { o2[k] = opts[k]; }); o2.sansDeduites = true;
+      var sans = Score.calculer(D, reps, o2).filter(function (r) { return r.classe && !r.ecarte; });
+      if (sans.length) test(sans[0].candidat.id === p1, sans[0].candidat.id === p1
+        ? "Même premier sans les positions déduites"
+        : "Sans les positions déduites, le plus proche serait " + sans[0].candidat.nom);
+      else test(false, "Sans les positions déduites, trop peu de positions sont connues pour classer les candidats");
+    }
+  }
 
   function ligneResultat(res, rang) {
     var c = res.candidat;
     var id = "detail-" + c.id;
+    var it = res.intervalle;
     var fiab = el("span", { "class": "fiab" }, [
       el("span", { "class": "niv " + res.fiabilite, text: NIVEAUX[res.fiabilite] }),
       " · position connue sur " + res.connues + " de vos " + pluriel(res.repondues, "réponse") + " (couverture " + res.couverture + " %)" +
-      (res.deduites ? ", dont " + pluriel(res.deduites, "déduite") : "")
+      (res.deduites ? ", dont " + pluriel(res.deduites, "déduite") : "") +
+      (it.max > it.min ? " · fourchette " + it.min + "–" + it.max + " %" : "")
     ]);
+    var rouges = res.lignesRouges.length ? el("span", { "class": "alerte-rouge" }, [
+      "Ligne rouge franchie : " + res.lignesRouges.map(function (l) {
+        return questionsParId[l.question].titre + (l.deduit ? " (position déduite)" : "");
+      }).join(", ")
+    ]) : null;
 
     var detail = el("div", { "class": "detail", id: id, hidden: true });
     var bouton = el("button", {
@@ -275,19 +395,25 @@
       el("span", { "class": "rang", text: rang === null ? "–" : String(rang) }),
       el("span", { "class": "avatar", "aria-hidden": "true", text: initiales(c.nom) }),
       el("span", { "class": "nom" }, [el("strong", { text: c.nom }), el("small", { text: c.parti })]),
-      el("span", { "class": "jauge", "aria-hidden": "true" }, [el("div", { style: "width:" + res.score + "%" })]),
+      el("span", { "class": "jauge", "aria-hidden": "true", title: "Fourchette " + it.min + " à " + it.max + " %" }, [
+        el("i", { "class": "fourchette", style: "left:" + it.min + "%;width:" + Math.max(0, it.max - it.min) + "%" }),
+        el("div", { style: "width:" + res.score + "%" })
+      ]),
       el("span", { "class": "score", text: res.score + " %" })
     ]);
     bouton.insertAdjacentHTML("beforeend", CHEVRON);
     bouton.appendChild(fiab);
+    if (rouges) bouton.appendChild(rouges);
     return el("li", { "class": "resultat" + (rang === 1 ? " premier" : "") }, [bouton, detail]);
   }
 
+  var MARQUES_NIVEAU = { secondaire: " (secondaire)", important: " ★", essentiel: " · ligne rouge" };
   function remplirDetail(conteneur, res) {
     var c = res.candidat;
     conteneur.appendChild(el("p", { "class": "resume", text: c.resume }));
     conteneur.appendChild(el("p", { "class": "chiffres" }, [
-      el("span", null, ["Score global ", el("b", { text: res.score + " %" })]),
+      el("span", null, ["Score ", el("b", { text: res.score + " %" })]),
+      el("span", null, ["Fourchette ", el("b", { text: res.intervalle.min + "–" + res.intervalle.max + " %" })]),
       el("span", null, ["Accord sur les sujets connus ", el("b", { text: res.accordConnu === null ? "aucun sujet connu" : res.accordConnu + " %" })]),
       el("span", null, ["Couverture ", el("b", { text: res.couverture + " %" })])
     ]));
@@ -296,11 +422,11 @@
     conteneur.appendChild(el("div", { "class": "par-theme" }, D.themes.map(function (t) {
       var v = res.themes[t.id];
       if (!v) return null;
-      var pct = v.accord;
+      var p = v.accord;
       return el("div", null, [
         el("span", null, [t.nom, el("small", { text: v.connues + " sujet" + (v.connues > 1 ? "s" : "") + " connu" + (v.connues > 1 ? "s" : "") + " sur " + v.repondues })]),
-        el("span", { "class": "mini" }, [pct === null ? null : el("i", { style: "width:" + pct + "%" })]),
-        el("b", { "class": pct === null ? "vide" : null, text: pct === null ? "Positions inconnues" : pct + " %" })
+        el("span", { "class": "mini" }, [p === null ? null : el("i", { style: "width:" + p + "%" })]),
+        el("b", { "class": p === null ? "vide" : null, text: p === null ? "Positions inconnues" : p + " %" })
       ]);
     })));
 
@@ -327,12 +453,13 @@
         droite.appendChild(el("span", { "class": "marque lui" + (d.deduit ? " deduit" : ""), style: "left:calc(10px + " + lui + " * (100% - 20px) / 4)" }));
         droite.appendChild(el("span", { "class": "marque vous" + (lui === vous ? " ensemble" : ""), style: "left:calc(10px + " + vous + " * (100% - 20px) / 4)" }));
         precision = el("small", null, [
+          d.ligneRouge ? el("span", { "class": "alerte-rouge", text: "Ligne rouge franchie. " }) : null,
           d.deduit ? "Position déduite. " : (d.note ? d.note + " " : ""),
           d.source ? el("a", { href: d.source, target: "_blank", rel: "noopener noreferrer", text: "Source ↗" }) : null
         ]);
       }
-      return el("li", { "class": "sujet-ligne", title: info }, [
-        el("span", { "class": "titre-sujet" }, [q.titre, d.important ? " ★" : "", precision]),
+      return el("li", { "class": "sujet-ligne" + (d.ligneRouge ? " rouge" : ""), title: info }, [
+        el("span", { "class": "titre-sujet" }, [q.titre, MARQUES_NIVEAU[d.niveau] || "", precision]),
         droite
       ]);
     })));
@@ -340,6 +467,144 @@
       el("a", { href: c.site, target: "_blank", rel: "noopener noreferrer", text: "Site de campagne de " + c.nom + " ↗" }),
       " · positions mises à jour le " + c.miseAJour.split("-").reverse().join("/")
     ]));
+  }
+
+  // ---------- Carte politique ----------
+  var SVGNS = "http://www.w3.org/2000/svg";
+  function svg(tag, attrs, texte) {
+    var n = document.createElementNS(SVGNS, tag);
+    Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+    if (texte !== undefined) n.textContent = texte;
+    return n;
+  }
+  function coordTexte(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2).replace(".", ","); }
+
+  function rendreCarte(reps, opts) {
+    var m = Score.carte(D, reps, opts);
+    var T = 420, M = 34, L = T - 2 * M;
+    function px(x) { return M + (x + 1) / 2 * L; }
+    function py(y) { return M + (1 - y) / 2 * L; }
+    var zone = $("carte");
+    zone.innerHTML = "";
+    var s = svg("svg", { viewBox: "0 0 " + T + " " + T, role: "group", "aria-label": "Carte politique : économie à l'horizontale, société à la verticale" });
+    // Cadre, repères à ±0,5 et axes.
+    s.appendChild(svg("rect", { x: M, y: M, width: L, height: L, rx: 10, "class": "fond-carte" }));
+    [-0.5, 0.5].forEach(function (g) {
+      s.appendChild(svg("line", { x1: px(g), x2: px(g), y1: M, y2: M + L, "class": "grille" }));
+      s.appendChild(svg("line", { y1: py(g), y2: py(g), x1: M, x2: M + L, "class": "grille" }));
+    });
+    s.appendChild(svg("line", { x1: px(0), x2: px(0), y1: M, y2: M + L, "class": "axe-carte" }));
+    s.appendChild(svg("line", { y1: py(0), y2: py(0), x1: M, x2: M + L, "class": "axe-carte" }));
+    s.appendChild(svg("text", { x: T / 2, y: 22, "class": "pole", "text-anchor": "middle" }, "Conservateur"));
+    s.appendChild(svg("text", { x: T / 2, y: T - 10, "class": "pole", "text-anchor": "middle" }, "Progressiste"));
+    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(20 " + T / 2 + ") rotate(-90)" }, "Gauche"));
+    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(" + (T - 20) + " " + T / 2 + ") rotate(90)" }, "Droite"));
+
+    // Regroupe les candidats placés au même endroit (moins de 7 px d'écart).
+    var places = m.candidats.filter(function (c) { return c.place; });
+    var groupes = [];
+    places.forEach(function (c) {
+      var X = px(c.x), Y = py(c.y);
+      var g = groupes.find(function (g) { return Math.hypot(g.X - X, g.Y - Y) < 7; });
+      if (g) g.membres.push(c); else groupes.push({ X: X, Y: Y, membres: [c] });
+    });
+    var boites = [];
+    var points = groupes.map(function (g) { return [g.X, g.Y]; });
+    var u = m.utilisateur;
+    if (u.place) points.push([px(u.x), py(u.y)]);
+    function chevauche(b) {
+      if (b.x < 2 || b.y < 2 || b.x + b.w > T - 2 || b.y + b.h > T - 2) return true;
+      if (boites.some(function (a) { return a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h; })) return true;
+      return points.some(function (p) { return p[0] > b.x - 5 && p[0] < b.x + b.w + 5 && p[1] > b.y - 5 && p[1] < b.y + b.h + 5; });
+    }
+    // Place l'étiquette au plus près du point sans chevaucher une autre étiquette ni un point ;
+    // si elle doit s'éloigner, un trait fin la relie à son point.
+    function placerEtiquette(X, Y, texte, classe) {
+      var w = texte.length * 6.3 + 4, h = 13;
+      var choix = null, loin = false;
+      for (var e = 0; e <= 36 && !choix; e += 12) {
+        var essais = [[9 + e, -h / 2], [-9 - w - e, -h / 2], [-w / 2, -9 - h - e], [-w / 2, 9 + e],
+          [9 + e, -h - 4 - e], [9 + e, 4 + e], [-9 - w - e, -h - 4 - e], [-9 - w - e, 4 + e]];
+        for (var i = 0; i < essais.length && !choix; i++) {
+          var b = { x: X + essais[i][0], y: Y + essais[i][1], w: w, h: h };
+          if (!chevauche(b)) { choix = b; loin = e > 0; }
+        }
+      }
+      if (!choix) choix = { x: Math.min(X + 9, T - w - 2), y: Y - h / 2, w: w, h: h };
+      boites.push(choix);
+      var g = svg("g", {});
+      if (loin) {
+        var cx = Math.max(choix.x, Math.min(X, choix.x + w)), cy = Math.max(choix.y, Math.min(Y, choix.y + h));
+        g.appendChild(svg("line", { x1: X, y1: Y, x2: cx, y2: cy, "class": "rappel" }));
+      }
+      g.appendChild(svg("text", { x: choix.x + 2, y: choix.y + h - 3, "class": classe }, texte));
+      return g;
+    }
+
+    var info = el("div", { "class": "info-carte", hidden: true, role: "status" });
+    function montrer(texte, X, Y) {
+      info.textContent = texte;
+      info.hidden = false;
+      info.style.left = (X / T * 100) + "%";
+      info.style.top = (Y / T * 100) + "%";
+    }
+    function cacher() { info.hidden = true; }
+
+    var calque = svg("g", {});
+    var etiquettes = svg("g", { "aria-hidden": "true" });
+    if (u.place) etiquettes.appendChild(placerEtiquette(px(u.x), py(u.y), "Vous", "etiquette vous"));
+    groupes.forEach(function (g) {
+      var texte = g.membres.map(function (c) { return nomCourt(c.candidat.nom); }).join(", ");
+      var desc = g.membres.map(function (c) {
+        return c.candidat.nom + " : économie " + coordTexte(c.x) + ", société " + coordTexte(c.y);
+      }).join(" · ");
+      var point = svg("g", { tabindex: "0", role: "img", "aria-label": desc, "class": "point-carte" });
+      point.appendChild(svg("circle", { cx: g.X, cy: g.Y, r: 14, "class": "cible" }));
+      point.appendChild(svg("circle", { cx: g.X, cy: g.Y, r: 5.5, "class": "candidat" }));
+      ["mouseenter", "focus"].forEach(function (ev) { point.addEventListener(ev, function () { montrer(desc, g.X, g.Y); }); });
+      ["mouseleave", "blur"].forEach(function (ev) { point.addEventListener(ev, cacher); });
+      calque.appendChild(point);
+      etiquettes.appendChild(placerEtiquette(g.X, g.Y, texte, "etiquette"));
+    });
+    if (u.place) {
+      var X = px(u.x), Y = py(u.y);
+      var vous = svg("g", { tabindex: "0", role: "img", "aria-label": "Vous : économie " + coordTexte(u.x) + ", société " + coordTexte(u.y), "class": "point-carte" });
+      vous.appendChild(svg("circle", { cx: X, cy: Y, r: 14, "class": "cible" }));
+      vous.appendChild(svg("rect", { x: X - 7, y: Y - 7, width: 14, height: 14, rx: 2, transform: "rotate(45 " + X + " " + Y + ")", "class": "vous" }));
+      var dv = "Vous : économie " + coordTexte(u.x) + ", société " + coordTexte(u.y);
+      ["mouseenter", "focus"].forEach(function (ev) { vous.addEventListener(ev, function () { montrer(dv, X, Y); }); });
+      ["mouseleave", "blur"].forEach(function (ev) { vous.addEventListener(ev, cacher); });
+      calque.appendChild(vous);
+    }
+    s.appendChild(calque);
+    s.appendChild(etiquettes);
+    zone.appendChild(s);
+    zone.appendChild(info);
+    zone.appendChild(el("p", { "class": "legende-carte" }, [
+      el("span", null, [el("i", { "class": "l-vous" }), "Vous"]),
+      el("span", null, [el("i", { "class": "l-cand" }), "Candidat (touchez, survolez ou parcourez au clavier pour le détail)"])
+    ]));
+
+    var absents = m.candidats.filter(function (c) { return !c.place; }).map(function (c) { return c.candidat.nom; });
+    $("carte-absents").textContent = (u.place ? "" : "Répondez à au moins 3 sujets de chaque axe pour apparaître sur la carte. ") +
+      (absents.length ? "Non placés, faute de positions connues sur assez de sujets de chaque axe : " + absents.join(", ") + "." : "");
+
+    var lignes = [{ nom: "Vous", x: u.x, y: u.y, nx: u.nx, ny: u.ny, place: u.place }].concat(m.candidats.map(function (c) {
+      return { nom: c.candidat.nom, x: c.x, y: c.y, nx: c.nx, ny: c.ny, place: c.place };
+    }));
+    var tab = el("table", { "class": "tableau" }, [
+      el("thead", null, [el("tr", null, ["", "Économie (−1 gauche, +1 droite)", "Société (−1 progressiste, +1 conservateur)", "Sujets connus"].map(function (h) { return el("th", { text: h, scope: "col" }); }))]),
+      el("tbody", null, lignes.map(function (l) {
+        return el("tr", { "class": l.place ? null : "non-place" }, [
+          el("th", { scope: "row", text: l.nom }),
+          el("td", { text: l.x === null ? "–" : coordTexte(l.x) }),
+          el("td", { text: l.y === null ? "–" : coordTexte(l.y) }),
+          el("td", { text: l.nx + " + " + l.ny + " sur " + (m.axes.eco.length + m.axes.soc.length) + (l.place ? "" : " (non placé)") })
+        ]);
+      }))
+    ]);
+    $("carte-tableau").innerHTML = "";
+    $("carte-tableau").appendChild(tab);
   }
 
   $("btn-modifier").addEventListener("click", function () { etat.index = 0; sauver(); aller("questionnaire"); });
@@ -423,6 +688,12 @@
   document.querySelectorAll("[data-maj]").forEach(function (n) { n.textContent = D.miseAJour; });
   document.querySelectorAll("[data-nb-questions]").forEach(function (n) { n.textContent = D.questions.length; });
   document.querySelectorAll("[data-nb-candidats]").forEach(function (n) { n.textContent = D.candidats.length; });
+  document.querySelectorAll("[data-nb-themes]").forEach(function (n) { n.textContent = D.themes.length; });
+  document.querySelectorAll("[data-tirages]").forEach(function (n) { n.textContent = Score.TIRAGES; });
+  ["eco", "soc"].forEach(function (axe) {
+    var n = $("axe-" + axe);
+    if (n) n.textContent = D.questions.filter(function (q) { return q.axe === axe; }).map(function (q) { return q.titre.charAt(0).toLowerCase() + q.titre.slice(1); }).join(", ");
+  });
   sauver();
   afficher(location.hash.slice(1) || "accueil");
 })();

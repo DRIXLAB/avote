@@ -43,7 +43,12 @@ node tests/donnees.test.js
 
 ## Calcul du score
 
-- **Accord sur un sujet.** Il vaut 100 % quand la réponse et la position du candidat sont identiques, et 0 % quand elles sont opposées.
-- **Position inconnue.** Elle compte pour 50 %, ce qui reste neutre : un candidat peu documenté n'est ni avantagé ni pénalisé.
-- **Couverture.** C'est la part des réponses pour lesquelles la position du candidat est connue. En dessous de 40 %, le candidat est présenté à part, hors classement.
+Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat, smartvote, Kieskompas) et de la recherche sur leurs algorithmes. Il est détaillé dans la page « Méthode » de l'application et dans `app/score.js`.
+
+- **Accord sur un sujet.** Distance « city-block » : 100 % si la réponse et la position du candidat sont identiques, 75 % à un cran, jusqu'à 0 % quand elles sont opposées.
+- **Pondération.** Chaque sujet peut être secondaire (×0,5), normal, important (×2) ou ligne rouge (×3). Chaque thème peut être ignoré, secondaire, normal ou prioritaire, avec une option pour que chaque thème pèse autant quel que soit son nombre de sujets.
+- **Lignes rouges.** Veto non compensatoire, comme dans la méthode ELECTRE : un candidat qui défend la proposition opposée sur un sujet « ligne rouge » est signalé et peut être mis à part.
+- **Position inconnue.** Elle compte pour 50 %, ce qui reste neutre. La couverture (part des réponses où la position est connue) et la fourchette du score (pire et meilleur cas) rendent l'incertitude visible. En dessous de 40 % de couverture, le candidat est présenté à part.
+- **Robustesse.** 2000 simulations de Monte-Carlo, reproductibles, donnent la probabilité que chaque candidat soit le plus proche, compte tenu des positions inconnues ou déduites. Le premier est aussi recalculé avec la distance euclidienne, avec le modèle directionnel et sans les positions déduites.
+- **Carte politique.** Deux axes, économie (gauche–droite) et société (progressiste–conservateur), calculés à partir des questions qui portent les champs `axe` et `sens` dans `donnees/questions.json`.
 - **Positions déduites.** On peut les exclure du calcul depuis la page des résultats.

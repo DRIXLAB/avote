@@ -2,6 +2,23 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 12 décembre 2026 — Version 4 (algorithme)
+
+- **Calcul inspiré des outils d'aide au vote de référence.**
+  - Wahl-O-Mat, smartvote et Kieskompas, ainsi que l'étude de robustesse de l'ETH Zurich (Berdoz et al., IJCAI 2025).
+  - La distance city-block est conservée : c'est la plus robuste aux manipulations selon cette étude.
+- **Pondération.**
+  - Quatre niveaux par sujet : secondaire, normal, important, ligne rouge.
+  - Poids par thème, avec une option pour donner le même poids à chaque thème.
+- **Lignes rouges.** Veto non compensatoire, de type ELECTRE : un candidat qui défend la proposition opposée sur un sujet « ligne rouge » est signalé et peut être mis à part.
+- **Incertitude.**
+  - Fourchette du score, du pire au meilleur cas.
+  - Probabilité d'être le plus proche, sur 2000 simulations reproductibles.
+- **Sensibilité.** Le premier est recalculé avec la distance euclidienne, avec le modèle directionnel et sans les positions déduites.
+- **Carte politique** à deux axes :
+  - 16 sujets économiques et 16 sujets de société ;
+  - champs `axe` et `sens` ajoutés dans `questions.json`.
+
 ## 12 décembre 2026 — Version 3.1
 
 - **Nouvelle passe de recherche.**

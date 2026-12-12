@@ -73,6 +73,8 @@ Règles de rédaction, vérifiées en partie par les tests :
 - le titre décrit le sujet, pas une position ;
 - l'aide, si elle existe, est purement factuelle.
 
+**Carte politique.** Si la question oppose clairement plus d'État à plus de marché, ajouter `"axe": "eco"` ; si elle oppose ouverture et libertés à ordre, frontières et traditions, ajouter `"axe": "soc"`. Le champ `"sens"` vaut `1` si la proposition b est du côté droite (axe eco) ou conservateur (axe soc), `-1` dans le cas inverse. Une question qui ne se range pas clairement sur un axe (Europe, défense, énergie, institutions…) n'a ni `axe` ni `sens`. Signaler tout ajout dans le journal : il déplace les candidats sur la carte.
+
 Ensuite, renseigner la position des candidats sur cette question : sans cela, elle compte pour 50 % chez tout le monde et n'apporte rien au classement.
 
 **Nouveau thème.** L'ajouter dans `themes` de `questions.json`, avec au moins une question.
