@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>avote — Quel candidat pour 2027 ?</title>
+  <meta name="description" content="Questionnaire pour comparer vos opinions aux programmes des candidats à l'élection présidentielle française de 2027.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="entete">
+    <a class="logo" href="#accueil" data-nav="accueil">avote<span>2027</span></a>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil" data-nav="accueil">Accueil</a>
+      <a href="#questionnaire" data-nav="questionnaire">Questionnaire</a>
+      <a href="#comparer" data-nav="comparer">Comparer les programmes</a>
+      <a href="#methode" data-nav="methode">Méthode</a>
+    </nav>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <!-- Accueil -->
+    <section id="vue-accueil" class="vue">
+      <div class="carte accueil">
+        <h1>Quel candidat est le plus proche de vos idées ?</h1>
+        <p class="intro">Répondez à <strong data-nb-questions>32</strong> affirmations sur les grands thèmes de la présidentielle 2027. avote compare vos réponses aux positions des <strong data-nb-candidats>22</strong> candidats déclarés, telles qu'elles ressortent de leurs programmes et de leurs déclarations.</p>
+        <ul class="points">
+          <li>Environ 5 minutes. Vous pouvez passer une question ou en marquer une comme importante.</li>
+          <li>Vos réponses restent dans votre navigateur : rien n'est envoyé ni enregistré ailleurs.</li>
+          <li>Le résultat est une aide à la réflexion, pas une consigne de vote. Les positions sont celles connues au <span data-maj></span>.</li>
+        </ul>
+        <div class="actions">
+          <button class="btn principal" id="btn-commencer">Commencer</button>
+          <button class="btn" id="btn-reprendre" hidden>Reprendre où j'en étais</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Questionnaire -->
+    <section id="vue-questionnaire" class="vue" hidden>
+      <div class="progression" aria-hidden="true"><div class="barre" id="barre-progression"></div></div>
+      <p class="compteur" id="compteur" aria-live="polite"></p>
+      <div class="carte question">
+        <p class="theme" id="q-theme"></p>
+        <h2 id="q-texte"></h2>
+        <p class="aide" id="q-aide"></p>
+        <div class="choix" role="radiogroup" aria-labelledby="q-texte" id="q-choix"></div>
+        <label class="important">
+          <input type="checkbox" id="q-important"> Ce sujet compte particulièrement pour moi
+        </label>
+        <div class="nav-question">
+          <button class="btn" id="btn-precedent">← Précédente</button>
+          <button class="btn lien" id="btn-passer">Passer cette question</button>
+          <button class="btn principal" id="btn-resultats-direct" hidden>Voir mes résultats</button>
+        </div>
+      </div>
+      <p class="astuce">Astuce : touches 1 à 5 pour répondre, flèche gauche pour revenir.</p>
+    </section>
+
+    <!-- Résultats -->
+    <section id="vue-resultats" class="vue" hidden>
+      <div class="carte">
+        <h1>Vos résultats</h1>
+        <p class="intro" id="res-intro"></p>
+        <p class="avertissement">Le pourcentage mesure l'accord entre vos réponses et les positions connues de chaque candidat. Quand peu de positions sont connues, le score est ramené vers 50 %. Les positions <span class="badge deduit">déduites</span> viennent de la ligne du parti et non d'une source 2027 : vérifiez sur les sites de campagne.</p>
+        <div class="actions">
+          <button class="btn" id="btn-modifier">Modifier mes réponses</button>
+          <button class="btn" id="btn-recommencer">Recommencer</button>
+        </div>
+      </div>
+      <ol class="classement" id="classement"></ol>
+    </section>
+
+    <!-- Comparer -->
+    <section id="vue-comparer" class="vue" hidden>
+      <div class="carte">
+        <h1>Comparer les programmes</h1>
+        <p class="intro">Positions de chaque candidat sur les affirmations du questionnaire. Choisissez un thème, puis survolez ou touchez une case pour le détail.</p>
+        <div class="filtres" id="filtres-themes" role="group" aria-label="Thèmes"></div>
+        <div class="legende">
+          <span><i class="pastille p2"></i>Tout à fait d'accord</span>
+          <span><i class="pastille p1"></i>Plutôt d'accord</span>
+          <span><i class="pastille p0"></i>Intermédiaire</span>
+          <span><i class="pastille pm1"></i>Plutôt pas d'accord</span>
+          <span><i class="pastille pm2"></i>Pas du tout d'accord</span>
+          <span><i class="pastille pnull"></i>Inconnue</span>
+          <span><i class="pastille p1 hachure"></i>Déduite</span>
+        </div>
+      </div>
+      <div class="tableau-conteneur">
+        <table class="tableau" id="tableau-positions"></table>
+      </div>
+      <h2 class="sous-titre">Résumé des programmes</h2>
+      <div class="resumes" id="resumes"></div>
+    </section>
+
+    <!-- Méthode -->
+    <section id="vue-methode" class="vue" hidden>
+      <div class="carte texte">
+        <h1>Méthode</h1>
+        <h2>D'où viennent les positions ?</h2>
+        <p>Les thèmes de campagne ont été recensés le <span data-maj></span> à partir des sites de campagne des candidats, de la presse nationale et de comparateurs de programmes. Le détail, candidat par candidat, et les sources sont dans le fichier <code>SYNTHESE.md</code> du projet.</p>
+        <p>Chaque position est classée sur une échelle de cinq niveaux, de « pas du tout d'accord » à « tout à fait d'accord ». Deux types de positions coexistent :</p>
+        <ul>
+          <li><strong>sourcée</strong> : trouvée dans le programme, sur le site ou dans une déclaration 2026 du candidat ;</li>
+          <li><strong>déduite</strong> : tirée de la ligne constante du parti ou de prises de position antérieures, faute de source 2027. Elle est signalée partout dans l'application.</li>
+        </ul>
+        <p>Quand aucune information fiable n'a été trouvée, la position est « inconnue » et la question ne compte pas pour ce candidat.</p>
+        <h2>Comment le score est-il calculé ?</h2>
+        <p>Pour chaque question répondue, l'accord vaut 100 % si votre réponse est identique à la position du candidat, 75 % pour un cran d'écart, 50 % pour deux, et ainsi de suite jusqu'à 0 % pour des positions opposées. Les questions marquées importantes comptent double. Les questions passées ne comptent pas.</p>
+        <p>Le score est la moyenne de ces accords, ramenée vers 50 % quand peu de positions sont connues : cela évite qu'un candidat qui ne s'est exprimé que sur deux sujets passe devant les autres sur la base de deux réponses.</p>
+        <h2>Limites</h2>
+        <ul>
+          <li>Les programmes évoluent jusqu'au scrutin, et plusieurs n'étaient pas encore publiés en entier.</li>
+          <li>Résumer un programme en 32 affirmations simplifie forcément. Lisez les programmes avant de vous décider.</li>
+          <li>La liste officielle des candidats sera publiée par le Conseil constitutionnel après la clôture des parrainages, le 12 mars 2027.</li>
+        </ul>
+        <h2>Confidentialité</h2>
+        <p>L'application fonctionne entièrement dans votre navigateur. Vos réponses sont conservées dans le stockage local de ce navigateur pour que vous puissiez reprendre plus tard ; le bouton « Recommencer » les efface.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied">
+    <p>avote — outil indépendant, sans lien avec les candidats. Positions arrêtées au <span data-maj></span>.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="score.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

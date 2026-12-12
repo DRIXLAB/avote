@@ -1,0 +1,168 @@
+# Synthèse des thèmes de campagne — présidentielle 2027
+
+Recherche arrêtée le **12 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
+
+## Méthode et limites
+
+- **D'où viennent les informations.** Les sites de campagne listés dans `candidats_presidentielle_2027.csv` n'étaient pas consultables directement depuis l'environnement de travail. Les positions ont donc été rassemblées par recherche web : extraits des sites de campagne et des partis, presse nationale (LCP, Public Sénat, franceinfo, Ouest-France, CNEWS…), et comparateurs de programmes (votons-2027.fr, France-Vote, MonVote2027, Repère 2027, Concorde 2027…). Les comparateurs se contredisent souvent : en cas de désaccord, la source la plus proche du candidat ou la plus récente a été préférée, et le désaccord est signalé.
+- **Positions sourcées ou déduites.** Dans `app/data.js`, chaque position est soit **sourcée** (trouvée dans une source 2027), soit **déduite** de la ligne du parti ou de prises de position antérieures (liste `deduit`). L'application l'indique.
+- **Positions inconnues.** Si rien de fiable n'a été trouvé, la question est laissée vide pour ce candidat et n'entre pas dans son score.
+- **Programmes en cours.** Plusieurs candidats (Le Pen, Zemmour, Bertrand, Roussel, Batho, Lalanne) n'avaient pas publié de programme complet à cette date.
+
+## Les grands clivages
+
+| Thème | Lignes de partage |
+|---|---|
+| **Retraites** | Retour à 60–62 ans : gauche (LFI, PCF, Écologistes, Ruffin, extrême gauche) et RN. Report à 65 ans et/ou capitalisation : Philippe, Retailleau, Lisnard, Zemmour, Bertrand. Système à points sans âge légal : Villepin. |
+| **Fiscalité** | ISF ou taxe Zucman : toute la gauche, Villepin (ISF oui, Zucman non). Rejet : Le Pen (impôt sur la fortune financière à la place), Attal, Retailleau, Lisnard, Zemmour, Bertrand, Philippe. |
+| **Finances publiques** | Forte baisse de la dépense : Lisnard (sous 50 % du PIB), Retailleau (~200 Md€), Philippe (~150 Md€), Attal (déficit sous 3 %). |
+| **Immigration** | Référendum et fin du droit du sol : Le Pen, Retailleau, Zemmour, Bertrand, Dupont-Aignan. Quotas ou système à points : Philippe, Attal. Réduction marquée des titres : Lisnard (÷8), Philippe (~200 000/an). |
+| **Europe** | Sortie de l'UE : Asselineau, Philippot, Lalanne ; référendum : Dupont-Aignan. Europe fédérale ou plus intégrée : Glucksmann, Attal, Écologistes. |
+| **OTAN / Ukraine** | Sortie du commandement intégré : LFI. Soutien militaire fort : Glucksmann, Philippe, Attal, Retailleau, Lisnard, Villepin. Aide réduite ou refusée : Le Pen (aide financière coupée), Dupont-Aignan, Asselineau. |
+| **Nucléaire** | Relance : RN, PCF, Philippe, Attal, Retailleau, Villepin, Lisnard. Maintien du parc sans relance automatique : Glucksmann. Sortie : LFI, Écologistes, Batho ; Ruffin (par référendum). |
+| **Institutions** | VIe République et RIC : LFI. RIC : large majorité des petits candidats, RN, Reconquête, Écologistes. Contre le RIC : Philippe, Glucksmann, Attal ; Retailleau préfère abaisser les seuils du référendum d'initiative partagée. |
+
+## Candidat par candidat
+
+### Marine Le Pen — Rassemblement national
+- Retraite modulée entre 60 et 62 ans selon l'âge de début de carrière, 40 à 42 annuités ; part de capitalisation (obligatoire ou volontaire selon les sources).
+- Priorité nationale inscrite dans la Constitution, référendum sur l'immigration, quotas votés par le Parlement, fin du droit du sol.
+- Contribution nette au budget de l'UE plafonnée à 5 Md€ ; maintien dans l'OTAN ; aide financière à l'Ukraine coupée, aide matérielle maintenue.
+- Plus de nucléaire, moratoire sur les renouvelables, baisse de la TVA sur l'énergie.
+- Rejet de la taxe Zucman, impôt sur la fortune financière à la place.
+- Programme présidentiel complet non publié à cette date.
+
+### Jean-Luc Mélenchon — La France insoumise
+- « L'Avenir en commun » (1 069 mesures) : SMIC à 1 700 € net, retraite à 60 ans avec 40 annuités, pensions +10 %.
+- ISF climatique, taxe Zucman de 2 % sur les centimillionnaires.
+- Assemblée constituante (VIe République), proportionnelle intégrale, RIC.
+- Planification écologique, sortie du nucléaire, abandon de Cigéo.
+- Sortie du commandement intégré de l'OTAN ; soutien à l'Ukraine sans missiles longue portée ni troupes.
+- Droit à mourir dans la dignité.
+
+### Édouard Philippe — Horizons
+- « Croire en nous » (tome 1) : retraite à 65 ans et 45 annuités.
+- Environ 150 Md€ d'économies, règle d'or (déficit ramené à 2 %), 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides en moins.
+- Quotas d'immigration de travail, titres de séjour ramenés à environ 200 000 par an.
+- Europe « combative », marché unique achevé, maintien dans l'OTAN, soutien militaire à l'Ukraine, défense en forte hausse.
+- Relance du nucléaire ; refus de la légalisation du cannabis ; contre le RIC et la proportionnelle intégrale.
+
+### Gabriel Attal — Renaissance
+- Priorités : école, travail et salaires, frontières, IA.
+- Déficit sous 3 %, pas de hausse d'impôts pendant cinq ans, 100 000 postes publics en moins.
+- « Constitution du travail », 13e mois pour les classes moyennes, réforme de l'assurance chômage.
+- Enseignants +200 à 500 € par mois, moins de 20 élèves par classe en primaire, réseaux sociaux interdits avant 15 ans.
+- Immigration de travail à points, quotas annuels, regroupement familial durci.
+- Journée référendaire annuelle ; Europe plus intégrée ; relance du nucléaire ; ministère de l'Eau.
+
+### Bruno Retailleau — Les Républicains
+- Référendum sur l'immigration après révision constitutionnelle, fin du droit du sol, AME réformée, OQTF appliquées.
+- Près de 200 Md€ d'économies en cinq ans, suppression des impôts de production, baisse des droits de succession, heures supplémentaires défiscalisées.
+- Retraites : part de capitalisation ; l'âge visé diffère selon les sources (63, 64 ou 65 ans).
+- Nucléaire prolongé jusqu'à 80 ans, fin des subventions aux renouvelables.
+- Contre la taxe Zucman et la proportionnelle ; préfère abaisser les seuils du RIP plutôt qu'un RIC.
+
+### François Ruffin — Debout !
+- Cahiers de campagne : statut des travailleurs essentiels, séparation de l'argent et de l'État, logement.
+- Retraite à 60 ans, SMIC à 1 600–1 700 € net, taxe Zucman, taxation des grandes successions.
+- 200 000 logements abordables par an, suppression de Parcoursup.
+- « Travaillisme écologique », sortie progressive du nucléaire par référendum.
+- Souverainisme de gauche, désobéissance aux règles européennes sans sortie de l'UE ni de l'euro.
+
+### Fabien Roussel — Parti communiste français
+- SMIC à 2 200 € brut, salaires et retraites indexés sur l'inflation, retraite à 60 ans.
+- ISF renforcé.
+- Relance du nucléaire public (jusqu'à 20 EPR2 et 12 petits réacteurs d'ici 2050 selon une source).
+- Programme 2027 pas encore arrêté.
+
+### Nicolas Dupont-Aignan — Debout la France
+- Carburant −20 %, gaz −50 %, fonds de relocalisation de 4 Md€ par an, SMIC à 1 600 € net par baisse des cotisations.
+- RIC, moins de parlementaires, suppression des régions.
+- 10 000 policiers et gendarmes, 40 000 places de prison.
+- Contrôle aux frontières, fin du droit du sol par référendum, AME remplacée.
+- Référendum sur l'appartenance à l'UE ; paix négociée en Ukraine, refus de la financer ; contre l'aide à mourir.
+
+### Francis Lalanne (avec Dieudonné) — France Libre
+- Souveraineté nationale, Frexit, sortie de l'OTAN, RIC, réforme de la justice.
+- Peu de mesures chiffrées publiées.
+
+### Raphaël Glucksmann — Place publique (investi par la primaire PS / PP / GRS du 11 octobre 2026)
+- Taxe Zucman (condition de tout accord de gouvernement) et taxation du 1 % des plus gros héritages pour financer 15 Md€ de hausse des salaires nets.
+- Abrogation de la réforme de 2023 et Haut Conseil des retraites piloté par les partenaires sociaux ; l'âge de départ visé varie selon les sources.
+- Fonds européen de défense de 500 Md€ par emprunt commun, fin du droit de veto, dissuasion française étendue à l'UE, aide militaire à l'Ukraine renforcée.
+- Parc nucléaire prolongé ; nouveaux EPR2 seulement après examen par la Cour des comptes.
+
+### Marine Tondelier — Les Écologistes
+- « Pour une prospérité écologique » : neutralité carbone en 2040, sortie progressive du nucléaire, renouvelables, rénovation thermique.
+- ISF climatique, taxe Zucman, TVA verte, avion plus taxé au profit du train.
+- Retour de la retraite à 62 ans ; « République écologique et citoyenne ».
+- Dépénalisation de l'usage personnel des drogues avec vente réglementée, interdiction du tabac.
+- Candidature soumise au référendum interne des 10–13 décembre 2026.
+
+### Delphine Batho — Génération écologie
+- Décroissance : sortie des fossiles, consommation d'énergie divisée par deux, sortie du nucléaire civil vers 2040–2045.
+- Réduction de la production des secteurs les plus polluants, réduction du temps de travail.
+- Sortie des pesticides de synthèse, interdiction du glyphosate et des néonicotinoïdes.
+
+### Éric Zemmour — Reconquête
+- Deux millions d'immigrés en moins sur le quinquennat, référendum sur l'immigration, renvoi des délinquants étrangers.
+- Retraite à 64 puis 65 ans avec capitalisation (chiffres incertains).
+- Rejet de la taxe Zucman, baisse générale des impôts.
+- Programme 2027 détaillé non publié ; plusieurs positions reprises de 2022.
+
+### Nathalie Arthaud — Lutte ouvrière
+- Hausse générale des salaires (minimum de 2 000 à 2 200 € net selon les sources), indexation sur les prix.
+- Interdiction des licenciements, réquisition des entreprises qui passent outre, partage du travail sans perte de salaire.
+
+### Anasse Kazib — Révolution permanente
+- SMIC à 2 000 €, indexation des salaires, retraite à 60 ans.
+- Interdiction des licenciements et suppressions d'emplois ; lutte contre l'impérialisme français.
+
+### Selma Labib — NPA-Révolutionnaires
+- +400 € net pour tous, aucun revenu sous 2 000 € net, échelle mobile des salaires.
+- Interdiction des licenciements.
+
+### Florian Philippot — Les Patriotes
+- Frexit (fin de la contribution nette d'environ 15 Md€ par an).
+- Droits de douane supplémentaires de 10 % visant notamment la Chine et le Mercosur.
+- Retrait annoncé si Philippe de Villiers se présente.
+
+### François Asselineau — Union populaire républicaine
+- Sortie de l'UE (article 50), de l'euro et de l'OTAN, retour au franc.
+- SMIC +24 % sur le quinquennat, police +20 %, défense à 3 % du PIB.
+- Opposé à l'aide à l'Ukraine.
+
+### Xavier Bertrand — Nous France
+- Baisse des impôts de production financée par la baisse des dépenses, refus de l'ISF.
+- Quotas d'immigration votés par le Parlement, référendum constitutionnel, fin du droit du sol, expulsion des étrangers condamnés.
+- Retraite mixte répartition et capitalisation (âge : sources divergentes).
+- Contre la proportionnelle intégrale. Programme complet non publié.
+
+### Dominique de Villepin — La France humaniste
+- « Réussir à nouveau » (258 propositions en 25 chapitres).
+- Retraite à points sans âge légal, trois étages dont une capitalisation publique, référendum en 2028.
+- « Big bang » fiscal (neuf impôts), retour de l'ISF mais pas de taxe Zucman, successions en ligne directe exonérées jusqu'à 1 M€.
+- Réduction de l'immigration légale, loi de programmation migratoire.
+- Pilier européen dans l'OTAN, défense à 3,5 % du PIB, « Buy European Act », soutien à l'Ukraine.
+- EPR2 poursuivis ; autoroutes rendues à l'État ; référendums réguliers, vote à 16 ans, nouvelle élection si 50 % de votes blancs.
+
+### David Lisnard — Nouvelle Énergie
+- Dépense publique sous 50 % du PIB en dix ans (jusqu'à 200 Md€ d'économies par an).
+- Étage de retraite par capitalisation obligatoire, âge légal à 65 ans, pensions élevées désindexées.
+- Suppression des droits de succession entre parents et enfants, forte baisse des impôts sur le travail.
+- Titres de séjour divisés par huit, suppression de l'AME, délit de séjour irrégulier, rétention jusqu'à 24 mois.
+- Défense au-delà de 3 % du PIB, maintien dans l'OTAN, soutien à l'Ukraine.
+- Légalisation encadrée du cannabis ; contre l'aide à mourir.
+
+### Natacha Polony — Nous sommes la France
+- Fonds souverain d'au moins 400 Md€ (épargne fléchée) pour un million d'emplois industriels.
+- Salaires nets +250 € par mois, priorité aux producteurs français dans la commande publique, encadrement et gel des loyers, taxe sur les gains de l'IA et de la robotisation.
+- Recréation des écoles normales, certifications nationales anonymes de la 6e à la terminale.
+- Asile externalisé sur le modèle danois.
+
+## Principales sources
+
+- Sites de campagne : voir `candidats_presidentielle_2027.csv`.
+- Presse : [LCP – programme Mélenchon](https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841), [LCP – programme Villepin](https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de), [Public Sénat – primaire de la gauche](https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66), [CNEWS – programme Dupont-Aignan](https://www.cnews.fr/france/2026-11-12/presidentielle-2027-baisse-des-prix-de-lenergie-entreprises-patriotes-nicolas), [CNEWS – Tondelier et les drogues](https://www.cnews.fr/france/2026-11-13/presidentielle-2027-marine-tondelier-veut-interdire-le-tabac-mais-depenaliser-la), [Le JDD – programme Polony](https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043), [The Local – programme Philippe](https://www.thelocal.fr/20261125/tax-cuts-for-new-parents-and-national-service-edouard-philippes-2027-manifesto), [The Local – fiscalité comparée](https://www.thelocal.fr/20261201/compared-the-french-presidential-candidates-key-policies-around-taxes), [Ouest-France – nucléaire](https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-nouveaux-reacteurs-sortie-quelles-sont-les-positions-des-candidats-sur-le-nucleaire-0218b7f0-ee2e-11f1-abac-4b71c6510ef6), [Sfen – nucléaire](https://www.sfen.org/rgn/presidentielle-2027-au-colloque-de-lufe-les-grands-partis-listent-leurs-positions-sur-le-nucleaire/), [Sud Radio – Ukraine](https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine), [Touteleurope – Glucksmann](https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/), [Touteleurope – Attal](https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/).
+- Sites des candidats : [npolony.fr – 15 mesures](https://www.npolony.fr/projet/mesures), [La France humaniste – Réussir à nouveau](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/), [Nouvelle Énergie – programme 2027](https://www.unenouvelleenergie.fr/notre-programme/), [Révolution permanente – campagne Kazib](https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France), [NPA-R – présidentielles 2027](https://npa-revolutionnaires.org/presidentielles2027/), [Lutte ouvrière – campagne Arthaud](https://lutte-ouvriere.org/portail/journal/presidentielle-2027-soutenez-campagne-nathalie-arthaud-196575.html), [dupontaignan.fr – discours de rentrée](https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/), [delphinebatho.fr](https://www.delphinebatho.fr/), [UPR – Asselineau 2027](https://upr.fr/actualites/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise).
+- Comparateurs (à recouper) : [votons-2027.fr](https://votons-2027.fr/candidats), [France-Vote](https://www.france-vote.fr/), [MonVote2027](https://monvote2027.fr/candidats), [Repère 2027](https://repere2027.fr/programmes/fiscalite/), [Concorde 2027](https://concorde-2027.fr/programmes/sujet/impot-fortune), [isoloir2027 – RIC](https://isoloir2027.fr/positions/ric), [lhemicycle – institutions](https://lhemicycle.com/theme/institutions/).
