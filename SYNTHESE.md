@@ -30,6 +30,49 @@ Certains sites n'ont pas pu être lus :
 
 Les positions de ces candidats restent celles de la première passe.
 
+### Troisième passe : sites ajoutés à l'environnement et mesures relayées (12 décembre 2026)
+
+Les sites manquants ont été ajoutés à l'environnement de recherche, puis lus quand c'était possible :
+- `les-patriotes.fr` (charte et projet de Florian Philippot) et `dieudolalanne2027.com` (programme de Francis Lalanne) ont été lus directement ;
+- `lafrancehumaniste.fr` refuse toujours l'accès automatisé (refus du site lui-même) ;
+- `marinetondelier.fr` reste refusé par le proxy de l'environnement, bien qu'il figure dans la liste des sites autorisés.
+
+Pour les programmes inaccessibles ou publiés en PDF, les mesures ont été relevées via le comparateur votons-2027.fr. Celui-ci cite pour chaque mesure la source officielle (page du parti, programme ou tract). C'est cette source officielle qui est indiquée dans les données ; la note de la position précise « texte relevé via votons-2027.fr ». Ce comparateur n'a servi qu'à retrouver le texte des mesures, jamais pour attribuer une position sans texte du candidat.
+
+Règles suivies :
+- une position déjà sourcée n'a pas été modifiée ;
+- une mesure tirée d'un programme antérieur (européennes 2024 pour Reconquête, présidentielle 2022 pour le PCF et le Parti animaliste) reste marquée **déduite**, avec désormais la source précise ;
+- les sources secondaires de type ElyséeScope, dont les fiches semblent générées automatiquement, n'ont pas été utilisées.
+
+Résultat : 449 positions sourcées sur 790, contre 285 sur 712 auparavant. Principaux apports :
+
+| Candidat | Positions (sourcées) avant | Après |
+|---|---|---|
+| Florian Philippot | 14 (3) | 31 (28) |
+| Marine Tondelier | 46 (9) | 46 (29) |
+| Dominique de Villepin | 14 (13) | 23 (22) |
+| Nicolas Dupont-Aignan | 36 (15) | 40 (31) |
+| Raphaël Glucksmann | 40 (11) | 43 (25) |
+| Marine Le Pen | 47 (16) | 47 (26) |
+| Xavier Bertrand | 25 (10) | 30 (19) |
+| Anasse Kazib | 27 (7) | 29 (18) |
+| Nathalie Arthaud | 30 (4) | 32 (14) |
+| Selma Labib | 26 (6) | 27 (13) |
+| Francis Lalanne | 6 (3) | 12 (10) |
+| Delphine Batho | 11 (6) | 12 (8) |
+
+Quatre candidatures annoncées ont été ajoutées (voir plus bas) : Juan Branco, Antoine Mikolajczak, Mira Markovic et Teddy Riner.
+
+Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
+- Gilles Platret et Olivier Becht, présentés comme indécis par LCP au 3 décembre ;
+- Jean Lassalle, dont la candidature dépend d'une collecte de fonds ;
+- Emmanuel Dubuisson, cité par votons-2027.fr seulement ;
+- les autres candidatures peu documentées listées par LCP (Clara Egger, Augustin Billetdoux, Joël Chevé, Christian Collovati, Sylvain Durif, Jean-François Legendre, Benoît Mathieu, Manolo Mlekuz, Erwan Rohou).
+
+À surveiller :
+- **Marine Tondelier.** Un accord de coalition avec La France insoumise est soumis au vote des militants des Écologistes, avec un résultat attendu le 13 décembre. Il pourrait entraîner son retrait.
+- **François Ruffin.** votons-2027.fr signale un retrait le 21 novembre, mais aucune autre source consultée ne le confirme. Il est donc maintenu.
+
 ### Statut des positions
 
 - **Positions sourcées ou déduites.** Chaque position est soit **sourcée**, c'est-à-dire trouvée dans une source 2027, soit **déduite** de la ligne du parti, de votes ou d'un programme antérieur. L'application l'indique et permet d'exclure les positions déduites du calcul.
@@ -254,6 +297,24 @@ Les positions de ces candidats restent celles de la première passe.
 - Salaires nets +250 € par mois, priorité aux producteurs français dans la commande publique, encadrement et gel des loyers, taxe sur les gains de l'IA et de la robotisation.
 - Recréation des écoles normales, certifications nationales anonymes de la 6e à la terminale.
 - Asile externalisé sur le modèle danois.
+
+### Juan Branco — Les Ruches
+- Sortie de l'UE, de l'euro et de l'OTAN ; nationalisation de la distribution d'électricité, de l'eau et d'un pôle public de l'armement.
+- Rétablissement de l'ISF, droits de succession supprimés pour 90 % des foyers et très lourds au-delà de 40 M€, RSA sans condition dès 18 ans.
+- Prix planchers agricoles, blocage des traités de libre-échange ; 14 EPR2.
+- « Fin du modèle Badinter » (peines réellement exécutées) ; référendums et révocations à l'initiative des citoyens.
+
+### Antoine Mikolajczak — Équinoxe
+- Taxe carbone redistribuée à 80 % aux ménages.
+- Proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux.
+- Prévention en santé, sécurité sociale de l'alimentation.
+
+### Mira Markovic — Parti animaliste
+- Condition animale : sortie de l'élevage intensif, ministère de la Protection animale.
+- Programme 2027 non publié : positions déduites du programme 2022 (pesticides, RIC).
+
+### Teddy Riner — La France qu'on veut
+- Candidature annoncée le 9 novembre 2026 ; programme pas encore publié, aucune position renseignée.
 
 ## Principales sources
 

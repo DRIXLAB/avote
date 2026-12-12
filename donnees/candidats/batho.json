@@ -11,14 +11,23 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "ia": {
-      "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://delphinebatho.fr/priorites/",
+      "note": "Réguler l'intelligence artificielle (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxener": {
       "valeur": -2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "medecins": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://delphinebatho.fr/priorites/",
+      "note": "Loi pour réguler l'installation des médecins (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "frexit": {
       "valeur": -2,
@@ -43,7 +52,9 @@
     "pesti": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://delphinebatho.fr/priorites/",
+      "note": "Retrait immédiat des pesticides cancérigènes et perturbateurs endocriniens, aides agricoles conditionnées au bio (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "zfe": {
       "valeur": -2,

@@ -2,6 +2,17 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 12 décembre 2026 — Version 3.1
+
+- **Nouvelle passe de recherche.**
+  - Lecture des sites ajoutés à l'environnement : les-patriotes.fr et dieudolalanne2027.com.
+  - Les mesures des programmes inaccessibles ou en PDF ont été relevées via votons-2027.fr, avec la source officielle citée.
+  - 164 positions sourcées de plus : 449 sur 790, contre 285 sur 712.
+  - Les mesures tirées d'un programme antérieur (Reconquête 2024, PCF 2022, Parti animaliste 2022) restent déduites, mais citent désormais leur source.
+- **Candidats.** Ajout de Juan Branco, Antoine Mikolajczak, Mira Markovic et Teddy Riner : 26 candidats au total.
+- **Statuts.** Une note signale le vote des militants écologistes sur la coalition avec LFI (Marine Tondelier).
+- **Toujours inaccessibles.** lafrancehumaniste.fr (refus du site) et marinetondelier.fr (refus du proxy).
+
 ## 12 décembre 2026 — Version 3
 
 - **Nouveau format.**

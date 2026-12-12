@@ -1,0 +1,52 @@
+{
+  "id": "mikolajczak",
+  "nom": "Antoine Mikolajczak",
+  "parti": "Équinoxe",
+  "site": "https://parti-equinoxe.fr/",
+  "resume": "Programme 2027 d'Équinoxe : taxe carbone redistribuée à 80 % aux ménages, proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux, « pays » remplaçant départements et intercommunalités, prévention en santé et sécurité sociale de l'alimentation.",
+  "positions": {
+    "protec": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "Clauses de sauvegarde sanitaires, sociales et environnementales pour accéder au marché européen (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "taxener": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "Taxer les énergies fossiles (carburant, fioul, gaz) selon leurs émissions, avec redistribution (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "taxeco": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "Taxe carbone dont 80 % reviennent chaque mois aux ménages (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "pesti": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "Fin des dérogations d'urgence, respect des avis de l'Anses et des interdictions européennes (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "propor": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "Députés élus à la proportionnelle avec ancrage territorial (scrutin mixte) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "voteblanc": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "Vote blanc pris en compte dans la composition de l'Assemblée nationale (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

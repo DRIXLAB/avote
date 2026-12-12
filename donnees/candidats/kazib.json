@@ -18,8 +18,10 @@
     },
     "temps": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Semaine de 28 heures sans baisse de salaire (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "licen": {
       "valeur": 2,
@@ -33,8 +35,10 @@
     },
     "rsa": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Revalorisation de toutes les allocations, allocation universelle au niveau du SMIC (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "r62": {
       "valeur": 2,
@@ -43,13 +47,17 @@
     },
     "capi": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Retraites financées par un impôt sur le grand patronat, pas de capitalisation (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "depense": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Investissements massifs dans les services publics (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "fonct": {
       "valeur": -2,
@@ -58,18 +66,24 @@
     },
     "impent": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Suppression des aides publiques aux grandes entreprises, impôt très progressif sur le capital (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "isf": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Rétablissement de l'impôt sur les grandes fortunes (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "nation": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Expropriation des secteurs stratégiques (énergie, transports, banques, santé) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "loyers": {
       "valeur": 2,
@@ -85,8 +99,10 @@
     },
     "immig": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Liberté de circulation et d'installation (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "sol": {
       "valeur": -2,
@@ -124,6 +140,13 @@
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "cannabis": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Légaliser, sous contrôle de l'État, le cannabis et les autres stupéfiants (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
     "surveil": {
       "valeur": -2,
       "statut": "deduite",
@@ -141,8 +164,17 @@
     },
     "defense": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "« pas un euro pour la guerre » (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "vierep": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://anasse2027.fr/programme",
+      "note": "Fin de la Ve République, assemblée unique (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     }
   },
   "miseAJour": "2026-12-12"

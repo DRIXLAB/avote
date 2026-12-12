@@ -1,0 +1,136 @@
+{
+  "id": "branco",
+  "nom": "Juan Branco",
+  "parti": "Les Ruches",
+  "site": "https://ruches.org/",
+  "resume": "Projet des « Ruches » : sortie de l'Union européenne, de l'euro et de l'OTAN, nationalisation de la distribution d'électricité, de l'eau et d'un pôle public de l'armement, rétablissement de l'ISF, RSA sans condition dès 18 ans, prix planchers agricoles, peines réellement exécutées, référendums et révocation des élus à l'initiative des citoyens.",
+  "positions": {
+    "smic": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "SMIC déconcentré, avec un seuil national relevé à 1 500 € net (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "chomage": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Dégressivité des allocations chômage dès la première année, caisse de sécurité professionnelle (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "rsa": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "RSA sans condition, versé automatiquement et étendu dès 18 ans (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "impent": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Baisse des cotisations sociales sur les salaires financée par une TVA sociale (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "isf": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Rétablissement de l'ISF (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "succ": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Fin des droits de succession pour 90 % des foyers, taxation très forte au-delà de 40 millions d'euros (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "nation": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Nationalisation de la distribution d'électricité et de l'eau, pôle public de l'armement (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "protec": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Blocage des négociations de traités de libre-échange, taxe kilométrique aux frontières (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "prixagri": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Rétablissement des prix planchers garantis (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "marchelec": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Fin de la concurrence dans le secteur énergétique (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "regroup": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Regroupement familial soumis à conditions (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "prisons": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "« fin du modèle Badinter » : peines réelles, exécution des courtes peines (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "cannabis": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Monopoles d'État sur la distribution d'alcool, de tabac et de toute autre drogue (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "frexit": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Sortie de l'Union européenne et de l'euro (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "otan": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Sortie de l'OTAN (commandement intégré ou traité) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "nucle": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Construction de 14 EPR2 (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "pesti": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Interdiction en cinq ans des pesticides cancérogènes de catégorie 1 et des perturbateurs endocriniens (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "ric": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Application publique pour proposer des référendums et des révocations à toutes les échelles (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

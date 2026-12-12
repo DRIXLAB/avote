@@ -462,23 +462,31 @@ window.AVOTE_DATA = {
     },
     "depense": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Budget et dette payés par les profits patronaux, embauches massives dans les services publics (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "fonct": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Des centaines de milliers d'embauches dans les hôpitaux, Ehpad, écoles et transports publics (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "impent": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Faire reposer la fiscalité sur les profits du capital, réquisitionner les profits (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "isf": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Fiscalité reposant exclusivement sur la classe riche (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "succ": {
      "valeur": -2,
@@ -487,8 +495,10 @@ window.AVOTE_DATA = {
     },
     "nation": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Expropriation sans indemnité des grands groupes, à commencer par le pétrole et l'armement (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "protec": {
      "valeur": -2,
@@ -507,8 +517,10 @@ window.AVOTE_DATA = {
     },
     "immig": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Liberté de circulation et d'installation (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "sol": {
      "valeur": -2,
@@ -527,8 +539,10 @@ window.AVOTE_DATA = {
     },
     "regul": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Régularisation de tous les sans-papiers (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regroup": {
      "valeur": -2,
@@ -544,6 +558,20 @@ window.AVOTE_DATA = {
      "valeur": -2,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "cannabis": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Dépénalisation du cannabis (consommateurs et vendeurs) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "finvie": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "Permettre le suicide assisté et l'euthanasie avec garde-fous (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "surveil": {
      "valeur": -2,
@@ -567,8 +595,10 @@ window.AVOTE_DATA = {
     },
     "defense": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+     "note": "« non à la course à l'armement » (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     }
    },
    "miseAJour": "2026-12-12"
@@ -997,14 +1027,23 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "ia": {
-     "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://delphinebatho.fr/priorites/",
+     "note": "Réguler l'intelligence artificielle (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxener": {
      "valeur": -2,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "medecins": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://delphinebatho.fr/priorites/",
+     "note": "Loi pour réguler l'installation des médecins (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "frexit": {
      "valeur": -2,
@@ -1029,7 +1068,9 @@ window.AVOTE_DATA = {
     "pesti": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://delphinebatho.fr/priorites/",
+     "note": "Retrait immédiat des pesticides cancérigènes et perturbateurs endocriniens, aides agricoles conditionnées au bio (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "zfe": {
      "valeur": -2,
@@ -1062,9 +1103,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "temps": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Heures travaillées au-delà de 35 h sans impôt ni charges sociales (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "licen": {
      "valeur": -2,
@@ -1111,6 +1154,13 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
+    "medecins": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Opposé à l'idée de « déplacer » les jeunes médecins ; propose des assistants administratifs financés par le département (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "immig": {
      "valeur": 2,
      "statut": "sourcee",
@@ -1121,6 +1171,13 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
+    "ame": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Supprimer l'AME pour les adultes, limitée aux soins urgents et vitaux (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "prefnat": {
      "valeur": -1,
      "statut": "deduite",
@@ -1128,13 +1185,17 @@ window.AVOTE_DATA = {
     },
     "regul": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Abroger la circulaire de régularisation de 2012 : aucun étranger entré illégalement ne pourra être régularisé (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regroup": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Conditionner la venue du conjoint à un « passeport républicain » (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "refimm": {
      "valeur": 2,
@@ -1147,14 +1208,23 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "mineurs": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Majorité pénale dès 15 ans, avec les mêmes sanctions possibles que pour un adulte (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "cannabis": {
      "valeur": -2,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "finvie": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Appliquer la loi Leonetti et développer les soins palliatifs partout (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "frexit": {
      "valeur": -2,
@@ -1176,10 +1246,160 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "enr": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Limiter le développement des éoliennes, favorable au photovoltaïque hors terres agricoles (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "taxeco": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.nousfrance.fr/vision/",
+     "note": "Transition écologique sans faire payer les classes moyennes et populaires, pas de taxation des voitures électriques (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "propor": {
      "valeur": -2,
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    }
+   },
+   "miseAJour": "2026-12-12"
+  },
+  {
+   "id": "branco",
+   "nom": "Juan Branco",
+   "parti": "Les Ruches",
+   "site": "https://ruches.org/",
+   "resume": "Projet des « Ruches » : sortie de l'Union européenne, de l'euro et de l'OTAN, nationalisation de la distribution d'électricité, de l'eau et d'un pôle public de l'armement, rétablissement de l'ISF, RSA sans condition dès 18 ans, prix planchers agricoles, peines réellement exécutées, référendums et révocation des élus à l'initiative des citoyens.",
+   "positions": {
+    "smic": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "SMIC déconcentré, avec un seuil national relevé à 1 500 € net (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "chomage": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Dégressivité des allocations chômage dès la première année, caisse de sécurité professionnelle (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "rsa": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "RSA sans condition, versé automatiquement et étendu dès 18 ans (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "impent": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Baisse des cotisations sociales sur les salaires financée par une TVA sociale (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "isf": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Rétablissement de l'ISF (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "succ": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Fin des droits de succession pour 90 % des foyers, taxation très forte au-delà de 40 millions d'euros (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "nation": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Nationalisation de la distribution d'électricité et de l'eau, pôle public de l'armement (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "protec": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Blocage des négociations de traités de libre-échange, taxe kilométrique aux frontières (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "prixagri": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Rétablissement des prix planchers garantis (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "marchelec": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Fin de la concurrence dans le secteur énergétique (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "regroup": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Regroupement familial soumis à conditions (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "prisons": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "« fin du modèle Badinter » : peines réelles, exécution des courtes peines (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "cannabis": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Monopoles d'État sur la distribution d'alcool, de tabac et de toute autre drogue (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "frexit": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Sortie de l'Union européenne et de l'euro (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "otan": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Sortie de l'OTAN (commandement intégré ou traité) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "nucle": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Construction de 14 EPR2 (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "pesti": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Interdiction en cinq ans des pesticides cancérogènes de catégorie 1 et des perturbateurs endocriniens (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "ric": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Application publique pour proposer des référendums et des révocations à toutes les échelles (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     }
    },
    "miseAJour": "2026-12-12"
@@ -1211,30 +1431,57 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "capi": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Capital de 10 000 € par nouveau-né, bloqué jusqu'à la retraite dans un fonds public de capitalisation (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "depense": {
-     "valeur": 0,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "40 Md€ d'économies par an (agences, millefeuille administratif) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "impent": {
      "valeur": 1,
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
+    "isf": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Exclure la résidence principale de l'IFI (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "succ": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Supprimer les droits de succession sur la résidence principale, doubler les plafonds de donation (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "nation": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Renationaliser les autoroutes sans indemnité, garder les barrages chez EDF (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "protec": {
      "valeur": 2,
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "ia": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "État stratège pour une IA française, visa « IA et Tech » (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxener": {
      "valeur": 2,
@@ -1250,8 +1497,17 @@ window.AVOTE_DATA = {
     },
     "uniforme": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Uniforme obligatoire (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "parcoursup": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Réformer Parcoursup pour le rendre équitable et transparent (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "immig": {
      "valeur": 2,
@@ -1270,18 +1526,24 @@ window.AVOTE_DATA = {
     },
     "prefnat": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Supprimer les aides sociales non contributives pour les étrangers, préférence nationale dans les marchés publics (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regul": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Supprimer la régularisation des étrangers en situation irrégulière (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regroup": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Limiter strictement le regroupement familial (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "refimm": {
      "valeur": 2,
@@ -1295,8 +1557,10 @@ window.AVOTE_DATA = {
     },
     "mineurs": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Mesures coercitives pour les mineurs délinquants violents (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "finvie": {
      "valeur": -2,
@@ -1314,9 +1578,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "otan": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Sortir du commandement intégré de l'OTAN (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "ukraine": {
      "valeur": -2,
@@ -1330,13 +1596,17 @@ window.AVOTE_DATA = {
     },
     "nucle": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "EPR2 et petits réacteurs accélérés, nucléaire à 70 % minimum (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "enr": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Supprimer les aides à l'éolien et au solaire (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxeco": {
      "valeur": -2,
@@ -1350,8 +1620,10 @@ window.AVOTE_DATA = {
     },
     "zfe": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "Suppression définitive des ZFE (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "ric": {
      "valeur": 2,
@@ -1387,8 +1659,10 @@ window.AVOTE_DATA = {
    "positions": {
     "smic": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "SMIC à 1 600 € net dans les deux ans (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "licen": {
      "valeur": -1,
@@ -1396,9 +1670,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "chomage": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Abroger la réforme de l'assurance chômage (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "rsa": {
      "valeur": -1,
@@ -1422,13 +1698,17 @@ window.AVOTE_DATA = {
     },
     "fonct": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Recruter là où les besoins sont criants, revaloriser les agents (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "impent": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Effort fiscal ciblé sur les grands groupes, suppression des avantages fiscaux injustifiés (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "isf": {
      "valeur": 2,
@@ -1442,13 +1722,17 @@ window.AVOTE_DATA = {
     },
     "protec": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Mesures miroirs aux importations agricoles, opposition au Mercosur (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "prixagri": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Prix planchers rémunérateurs pour les agriculteurs (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "ia": {
      "valeur": 1,
@@ -1468,13 +1752,29 @@ window.AVOTE_DATA = {
     },
     "marchelec": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Fixer une partie de la facture sur le coût de production français, dans le cadre européen (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "medecins": {
      "valeur": 1,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "parcoursup": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Repenser Parcoursup par une concertation (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "immig": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Créer des voies légales d'immigration de travail (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "sol": {
      "valeur": -2,
@@ -1492,9 +1792,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "regul": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Faciliter la régularisation des travailleurs sans papiers (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regroup": {
      "valeur": -1,
@@ -1505,6 +1807,13 @@ window.AVOTE_DATA = {
      "valeur": -2,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prisons": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Lutter contre la surpopulation carcérale en adaptant les peines, prisons dignes (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "mineurs": {
      "valeur": -1,
@@ -1553,8 +1862,10 @@ window.AVOTE_DATA = {
     },
     "enr": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Grand plan d'investissement dans toutes les énergies renouvelables (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxeco": {
      "valeur": 2,
@@ -1563,9 +1874,11 @@ window.AVOTE_DATA = {
      "note": "Fin des exonérations kérosène vols intérieurs, taxe billets d'avion."
     },
     "pesti": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Interdire les pesticides les plus néfastes, dont le glyphosate (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "zfe": {
      "valeur": -1,
@@ -1573,9 +1886,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "vierep": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "note": "Convention citoyenne préparant une assemblée constituante pour changer la Constitution (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "ric": {
      "valeur": -2,
@@ -1610,8 +1925,10 @@ window.AVOTE_DATA = {
     },
     "temps": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Semaine de 28 heures sans baisse de salaire (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "licen": {
      "valeur": 2,
@@ -1625,8 +1942,10 @@ window.AVOTE_DATA = {
     },
     "rsa": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Revalorisation de toutes les allocations, allocation universelle au niveau du SMIC (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "r62": {
      "valeur": 2,
@@ -1635,13 +1954,17 @@ window.AVOTE_DATA = {
     },
     "capi": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Retraites financées par un impôt sur le grand patronat, pas de capitalisation (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "depense": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Investissements massifs dans les services publics (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "fonct": {
      "valeur": -2,
@@ -1650,18 +1973,24 @@ window.AVOTE_DATA = {
     },
     "impent": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Suppression des aides publiques aux grandes entreprises, impôt très progressif sur le capital (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "isf": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Rétablissement de l'impôt sur les grandes fortunes (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "nation": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Expropriation des secteurs stratégiques (énergie, transports, banques, santé) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "loyers": {
      "valeur": 2,
@@ -1677,8 +2006,10 @@ window.AVOTE_DATA = {
     },
     "immig": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Liberté de circulation et d'installation (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "sol": {
      "valeur": -2,
@@ -1716,6 +2047,13 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "cannabis": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Légaliser, sous contrôle de l'État, le cannabis et les autres stupéfiants (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "surveil": {
      "valeur": -2,
      "statut": "deduite",
@@ -1733,8 +2071,17 @@ window.AVOTE_DATA = {
     },
     "defense": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "« pas un euro pour la guerre » (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "vierep": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Fin de la Ve République, assemblée unique (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     }
    },
    "miseAJour": "2026-12-12"
@@ -1759,8 +2106,10 @@ window.AVOTE_DATA = {
     },
     "temps": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "note": "Réduction du temps de travail sans perte de salaire (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "licen": {
      "valeur": 2,
@@ -1799,23 +2148,36 @@ window.AVOTE_DATA = {
     },
     "impent": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "note": "Suppression des allègements de cotisations des entreprises, impôt fortement progressif sur les bénéfices (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "isf": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "note": "Suppression des niches pour les grandes fortunes, impôt fortement progressif (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "nation": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "note": "Socialisation des grandes entreprises et des banques, sans indemnité (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "loyers": {
      "valeur": 2,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "taxener": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "note": "Suppression de la TVA et des taxes sur les carburants (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "parcoursup": {
      "valeur": 1,
@@ -1825,8 +2187,10 @@ window.AVOTE_DATA = {
     },
     "immig": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "note": "Ouverture des frontières, liberté de circulation et d'installation (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "sol": {
      "valeur": -2,
@@ -1861,8 +2225,10 @@ window.AVOTE_DATA = {
     },
     "surveil": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+     "note": "Arrêt du fichage et des technologies de surveillance (drones, analyse automatique des comportements) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "otan": {
      "valeur": 2,
@@ -1889,30 +2255,80 @@ window.AVOTE_DATA = {
    "site": "https://dieudolalanne2027.com/",
    "resume": "Souveraineté nationale, Frexit, sortie de l'OTAN, référendum d'initiative citoyenne et démocratie plus directe, réforme de la justice. Peu de mesures précises publiées.",
    "positions": {
+    "impent": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Baisse drastique des charges des TPE, PME et artisans.",
+     "date": "2026-12-12"
+    },
+    "nation": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Nationalisations, récupération du patrimoine national cédé au privé.",
+     "date": "2026-12-12"
+    },
+    "taxener": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Baisse radicale des impôts et surtout des taxes sur les carburants.",
+     "date": "2026-12-12"
+    },
+    "surveil": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Refus du contrôle social et du « flicage systématique ».",
+     "date": "2026-12-12"
+    },
     "frexit": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Frexit organisé, sortie de l'Union européenne.",
+     "date": "2026-12-12"
     },
     "eurofed": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Sortie de l'Union européenne et retour au franc.",
+     "date": "2026-12-12"
     },
     "otan": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Sortie de l'OTAN.",
+     "date": "2026-12-12"
+    },
+    "ukraine": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Fin des subventions aux pays en guerre.",
+     "date": "2026-12-12"
     },
     "enr": {
      "valeur": 1,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "vierep": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "Création d'une assemblée constituante.",
+     "date": "2026-12-12"
+    },
     "ric": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://dieudolalanne2027.com/programme/",
+     "note": "RIC en toutes matières inscrit dans la Constitution.",
+     "date": "2026-12-12"
     },
     "voteblanc": {
      "valeur": 2,
@@ -1931,8 +2347,10 @@ window.AVOTE_DATA = {
    "positions": {
     "smic": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Pas de hausse imposée du SMIC : exonérer de cotisations patronales une hausse de 10 % des salaires jusqu'à 3 SMIC (page « 22 mesures » du RN) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "indexsal": {
      "valeur": -1,
@@ -1976,8 +2394,10 @@ window.AVOTE_DATA = {
     },
     "impent": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Supprimer la CFE et les impôts de production, pas d'impôt sur les sociétés pendant 5 ans pour les entrepreneurs de moins de 30 ans (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "isf": {
      "valeur": 0,
@@ -1985,14 +2405,18 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "succ": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Supprimer les impôts sur l'héritage direct pour les familles modestes et moyennes, exonérer les donations jusqu'à 100 000 € par enfant tous les dix ans (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "nation": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Renationaliser les autoroutes (mais privatiser l'audiovisuel public) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "protec": {
      "valeur": 2,
@@ -2002,8 +2426,10 @@ window.AVOTE_DATA = {
     },
     "prixagri": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Garantir aux paysans des prix respectueux de leur travail et mettre fin aux marges abusives de la grande distribution (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "ia": {
      "valeur": -1,
@@ -2024,13 +2450,17 @@ window.AVOTE_DATA = {
     },
     "medecins": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Déserts médicaux : incitations financières fortes et maisons de santé, pas de régulation de l'installation annoncée (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "uniforme": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Uniforme au primaire et au collège (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "immig": {
      "valeur": 2,
@@ -2054,13 +2484,17 @@ window.AVOTE_DATA = {
     },
     "regul": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Expulser systématiquement les clandestins (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regroup": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Mettre fin au regroupement familial (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "refimm": {
      "valeur": 2,
@@ -2069,8 +2503,10 @@ window.AVOTE_DATA = {
     },
     "prisons": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "Rétablir les peines planchers, supprimer réductions et aménagements de peine (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "mineurs": {
      "valeur": 2,
@@ -2371,6 +2807,30 @@ window.AVOTE_DATA = {
    "miseAJour": "2026-12-12"
   },
   {
+   "id": "markovic",
+   "nom": "Mira Markovic",
+   "parti": "Parti animaliste",
+   "site": "https://parti-animaliste.fr/mira-markovic-2027",
+   "resume": "Candidate du Parti animaliste, centré sur la condition animale (sortie de l'élevage intensif, ministère de la Protection animale). Programme 2027 non publié à la date du relevé : les positions viennent du programme national de 2022.",
+   "positions": {
+    "pesti": {
+     "valeur": 2,
+     "statut": "deduite",
+     "source": "https://parti-animaliste.fr/wp-content/uploads/2022/03/programme-national-2022.pdf",
+     "note": "Programme national 2022 du Parti animaliste : interdiction des pesticides à moins d'un kilomètre des habitations, aides agricoles réservées aux exploitations sans pesticides (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "ric": {
+     "valeur": 2,
+     "statut": "deduite",
+     "source": "https://parti-animaliste.fr/wp-content/uploads/2022/03/programme-national-2022.pdf",
+     "note": "Programme national 2022 : RIC législatif et abrogatoire en toutes matières (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    }
+   },
+   "miseAJour": "2026-12-12"
+  },
+  {
    "id": "melenchon",
    "nom": "Jean-Luc Mélenchon",
    "parti": "La France insoumise",
@@ -2641,6 +3101,58 @@ window.AVOTE_DATA = {
    "miseAJour": "2026-12-12"
   },
   {
+   "id": "mikolajczak",
+   "nom": "Antoine Mikolajczak",
+   "parti": "Équinoxe",
+   "site": "https://parti-equinoxe.fr/",
+   "resume": "Programme 2027 d'Équinoxe : taxe carbone redistribuée à 80 % aux ménages, proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux, « pays » remplaçant départements et intercommunalités, prévention en santé et sécurité sociale de l'alimentation.",
+   "positions": {
+    "protec": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/programme-2027/",
+     "note": "Clauses de sauvegarde sanitaires, sociales et environnementales pour accéder au marché européen (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "taxener": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/programme-2027/",
+     "note": "Taxer les énergies fossiles (carburant, fioul, gaz) selon leurs émissions, avec redistribution (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "taxeco": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/programme-2027/",
+     "note": "Taxe carbone dont 80 % reviennent chaque mois aux ménages (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "pesti": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/programme-2027/",
+     "note": "Fin des dérogations d'urgence, respect des avis de l'Anses et des interdictions européennes (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "propor": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/programme-2027/",
+     "note": "Députés élus à la proportionnelle avec ancrage territorial (scrutin mixte) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "voteblanc": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/programme-2027/",
+     "note": "Vote blanc pris en compte dans la composition de l'Assemblée nationale (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    }
+   },
+   "miseAJour": "2026-12-12"
+  },
+  {
    "id": "philippe",
    "nom": "Édouard Philippe",
    "parti": "Horizons",
@@ -2894,10 +3406,75 @@ window.AVOTE_DATA = {
    "site": "https://les-patriotes.fr/",
    "resume": "Frexit (fin de la contribution nette à l'UE, environ 15 Md€ par an), droits de douane supplémentaires de 10 % visant notamment la Chine et le Mercosur. Retrait annoncé si Philippe de Villiers se présente.",
    "positions": {
+    "licen": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Abrogation des dernières lois Travail (point 11).",
+     "date": "2026-12-12"
+    },
+    "chomage": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Supprimer les réformes qui rabotent les indemnités chômage.",
+     "date": "2026-12-12"
+    },
+    "r62": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Baisser l'âge de départ à la retraite si les Français le désirent.",
+     "date": "2026-12-12"
+    },
+    "capi": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Pérenniser la retraite par répartition (point 11).",
+     "date": "2026-12-12"
+    },
+    "impent": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Allègement fiscal des PME, pénalisation des grands groupes (point 22).",
+     "date": "2026-12-12"
+    },
+    "isf": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Rétablissement de l'ISF, hausse d'impôt pour les plus riches (point 22).",
+     "date": "2026-12-12"
+    },
+    "nation": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Empêcher la privatisation des barrages, nationaliser les données sensibles.",
+     "date": "2026-12-12"
+    },
     "protec": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Mettre fin aux accords de libre-échange, protectionnisme intelligent.",
+     "date": "2026-12-12"
+    },
+    "prixagri": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Rétablir les prix planchers pour les agriculteurs.",
+     "date": "2026-12-12"
+    },
+    "ia": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Faire de la France une grande puissance de l'intelligence artificielle.",
+     "date": "2026-12-12"
     },
     "taxener": {
      "valeur": 1,
@@ -2906,53 +3483,127 @@ window.AVOTE_DATA = {
     },
     "marchelec": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Quitter le marché européen de l'électricité.",
+     "date": "2026-12-12"
     },
     "immig": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Revenir à des flux extrêmement limités, fin de l'immigration de travail.",
+     "date": "2026-12-12"
+    },
+    "sol": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Citoyenneté par filiation ou naturalisation au mérite (point 21).",
+     "date": "2026-12-12"
+    },
+    "ame": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "AME supprimée, remplacée par la prise en charge des urgences vitales (point 25).",
+     "date": "2026-12-12"
     },
     "refimm": {
      "valeur": 1,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "prisons": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Places de prison, peines planchers, sanctions dès la première infraction.",
+     "date": "2026-12-12"
+    },
+    "mineurs": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Responsabiliser les parents de mineurs récidivistes.",
+     "date": "2026-12-12"
+    },
+    "finvie": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Refuser toute incitation à l'euthanasie des personnes handicapées.",
+     "date": "2026-12-12"
+    },
+    "surveil": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Contre la surveillance de masse et le traçage des populations (point 2).",
+     "date": "2026-12-12"
+    },
     "frexit": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Frexit organisé par l'article 50 (charte, point 1).",
+     "date": "2026-12-12"
     },
     "eurofed": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Refus de toute armée européenne, Frexit (points 1 et 29).",
+     "date": "2026-12-12"
     },
     "otan": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Sortir de l'OTAN (point 29).",
+     "date": "2026-12-12"
     },
     "ukraine": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/soldats-francais-en-ukraine-le-peuple-doit-sexprimer/",
+     "note": "Arrêt de tout soutien militaire et financier à l'Ukraine.",
+     "date": "2026-12-12"
+    },
+    "defense": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "3 % du PIB immédiatement, tendre vers 4 % (point 29).",
+     "date": "2026-12-12"
     },
     "nucle": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "Investir massivement dans le nucléaire.",
+     "date": "2026-12-12"
     },
     "enr": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "En finir avec les éoliennes terrestres et en mer.",
+     "date": "2026-12-12"
     },
     "ric": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "RIC sur tout sujet inscrit dans la Constitution.",
+     "date": "2026-12-12"
+    },
+    "propor": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Scrutin proportionnel généralisé (point 4).",
+     "date": "2026-12-12"
     },
     "voteblanc": {
      "valeur": 2,
@@ -2960,9 +3611,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "nbparl": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+     "note": "Réduction du nombre d'élus rémunérés, suppression du Sénat (point 4).",
+     "date": "2026-12-12"
     }
    },
    "miseAJour": "2026-12-12"
@@ -3308,6 +3961,15 @@ window.AVOTE_DATA = {
    "miseAJour": "2026-12-12"
   },
   {
+   "id": "riner",
+   "nom": "Teddy Riner",
+   "parti": "La France qu'on veut",
+   "site": "https://www.teddyriner.com/",
+   "resume": "Judoka, candidature annoncée le 9 novembre 2026. Programme pas encore publié à la date du relevé : aucune position n'est renseignée.",
+   "positions": {},
+   "miseAJour": "2026-12-12"
+  },
+  {
    "id": "roussel",
    "nom": "Fabien Roussel",
    "parti": "Parti communiste français",
@@ -3326,9 +3988,11 @@ window.AVOTE_DATA = {
      "note": "Indexation des salaires et des retraites."
     },
     "temps": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme présidentiel 2022 : semaine de 32 heures sans diminution de salaire (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "licen": {
      "valeur": 1,
@@ -3338,12 +4002,16 @@ window.AVOTE_DATA = {
     "chomage": {
      "valeur": -2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme 2022 : abroger les réformes de l'assurance chômage (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "rsa": {
      "valeur": -2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme 2022 : hausse des minima sociaux, RSA ouvert aux moins de 25 ans (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "r62": {
      "valeur": 2,
@@ -3383,12 +4051,16 @@ window.AVOTE_DATA = {
     "nation": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme 2022 : nationaliser TotalEnergies, Engie et les grandes banques (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "protec": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme 2022 : remettre en cause les accords de libre-échange (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "prixagri": {
      "valeur": 2,
@@ -3396,9 +4068,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "loyers": {
-     "valeur": 2,
+     "valeur": 1,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme 2022 : plan national de baisse des loyers (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxener": {
      "valeur": 2,
@@ -3453,6 +4127,13 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "prisons": {
+     "valeur": -1,
+     "statut": "deduite",
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme 2022 : rendre l'institution carcérale plus humaine (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "mineurs": {
      "valeur": -1,
      "statut": "deduite",
@@ -3482,6 +4163,13 @@ window.AVOTE_DATA = {
      "valeur": 2,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "defense": {
+     "valeur": -2,
+     "statut": "deduite",
+     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+     "note": "Programme 2022 : transférer 3,5 Md€ du budget de la défense vers l'école (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "nucle": {
      "valeur": 2,
@@ -3748,12 +4436,14 @@ window.AVOTE_DATA = {
    "nom": "Marine Tondelier",
    "parti": "Les Écologistes",
    "site": "https://marinetondelier.fr/",
-   "resume": "« Pour une prospérité écologique » : neutralité carbone en 2040, sortie progressive du nucléaire, renouvelables et sobriété. ISF climatique, taxe Zucman, TVA verte, avion plus taxé au profit du train. Retour de la retraite à 62 ans. « République écologique et citoyenne ». Dépénalisation de l'usage des drogues avec vente réglementée. Candidature soumise au référendum interne des adhérents du 10 au 13 décembre 2026.",
+   "resume": "« Pour une prospérité écologique » : neutralité carbone en 2040, sortie progressive du nucléaire, renouvelables et sobriété. ISF climatique, taxe Zucman, TVA verte, avion plus taxé au profit du train. Retour de la retraite à 62 ans. « République écologique et citoyenne ». Dépénalisation de l'usage des drogues avec vente réglementée. Candidature soumise au référendum interne des adhérents du 10 au 13 décembre 2026. Statut au 12 décembre 2026 : un accord de coalition avec La France insoumise est soumis au vote des militants des Écologistes (résultat attendu le 13 décembre), ce qui pourrait entraîner son retrait.",
    "positions": {
     "smic": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "SMIC à 2 000 € brut par mois dès 2027 (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "indexsal": {
      "valeur": 1,
@@ -3762,8 +4452,10 @@ window.AVOTE_DATA = {
     },
     "temps": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Nouvelle étape de diminution du temps de travail (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "chomage": {
      "valeur": -2,
@@ -3772,13 +4464,17 @@ window.AVOTE_DATA = {
     },
     "rsa": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Garantie d'autonomie respectant les droits des allocataires, à la place du RSA (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "r62": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Retour immédiat à 62 ans, viser 60 ans (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "capi": {
      "valeur": -2,
@@ -3792,8 +4488,10 @@ window.AVOTE_DATA = {
     },
     "fonct": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "9 000 magistrats et 17 000 greffiers et attachés, point d'indice indexé (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "impent": {
      "valeur": -1,
@@ -3803,12 +4501,16 @@ window.AVOTE_DATA = {
     "isf": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Rétablir la fiscalité sur la grande fortune (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "succ": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Fiscalité de l'héritage simplifiée et rendue progressive (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "protec": {
      "valeur": 1,
@@ -3827,8 +4529,10 @@ window.AVOTE_DATA = {
     },
     "loyers": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Généralisation et pérennisation de l'encadrement des loyers (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxener": {
      "valeur": -2,
@@ -3836,9 +4540,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "marchelec": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Découpler le prix de l'électricité de celui des énergies fossiles (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "medecins": {
      "valeur": 1,
@@ -3851,24 +4557,32 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "parcoursup": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Remplacer Parcoursup et MonMaster par une plateforme d'orientation sans sélection sur dossier (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "immig": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Voies légales et sûres d'immigration (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "sol": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Droit du sol garanti quelle que soit la situation des parents (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "ame": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Accès à l'AME et à la PUMa garanti (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "prefnat": {
      "valeur": -2,
@@ -3876,9 +4590,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "regul": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Arrêter la « fabrique juridique des sans-papiers » (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regroup": {
      "valeur": -2,
@@ -3891,29 +4607,39 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "prisons": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Numerus clausus carcéral, priorité à la réinsertion (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "mineurs": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Primauté de l'éducatif sur le répressif pour les mineurs (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "cannabis": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Légaliser et encadrer production, vente et consommation de cannabis (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "finvie": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Droit à mourir dans la dignité (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "surveil": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Encadrer la vidéosurveillance, renforcer la présence humaine (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "frexit": {
      "valeur": -2,
@@ -3931,9 +4657,11 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "ukraine": {
-     "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Soutien politique et économique à l'Ukraine (fin des importations russes) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "defense": {
      "valeur": 0,
@@ -3948,22 +4676,30 @@ window.AVOTE_DATA = {
     "enr": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Autonomie énergétique fondée sur les renouvelables (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxeco": {
-     "valeur": 2,
+     "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Principe pollueur-payeur appliqué systématiquement (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "pesti": {
-     "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Sortie progressive des pesticides de synthèse d'ici 2050 (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "zfe": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Améliorer la qualité de l'air en modifiant les conditions des ZFE (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "vierep": {
      "valeur": 1,
@@ -3977,8 +4713,10 @@ window.AVOTE_DATA = {
     },
     "propor": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+     "note": "Proportionnelle intégrale aux législatives (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     }
    },
    "miseAJour": "2026-12-12"
@@ -3990,6 +4728,13 @@ window.AVOTE_DATA = {
    "site": "https://villepin.fr/",
    "resume": "« Réussir à nouveau » (258 propositions) : retraite à points sans âge légal à trois étages, dont une capitalisation publique, avec référendum en 2028. « Big bang » fiscal (neuf impôts au lieu de plus de 400), retour de l'ISF mais pas de taxe Zucman, successions en ligne directe exonérées jusqu'à 1 M€. Réduction de l'immigration légale. Pilier européen dans l'OTAN, défense à 3,5 % du PIB, « Buy European Act », soutien à l'Ukraine. Poursuite des EPR2. Autoroutes rendues à l'État, référendums réguliers.",
    "positions": {
+    "chomage": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Sécurité sociale professionnelle avec revenu de transition (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "r62": {
      "valeur": 0,
      "statut": "sourcee",
@@ -3998,22 +4743,51 @@ window.AVOTE_DATA = {
     "capi": {
      "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Retraite à trois étages obligatoires, dont un étage d'épargne (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
-    "isf": {
+    "depense": {
      "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Loi organique de réduction des déficits, sous 3 % en 2031 (mesures 1 et 2) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "fonct": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Stabiliser strictement le nombre de fonctionnaires, réindexer le point d'indice (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "impent": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Supprimer les impôts de production (mesure 65) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "isf": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Rétablir l'ISF sur un barème proche de 2016, dans un impôt unique sur le patrimoine (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "succ": {
-     "valeur": 0,
+     "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Successions en ligne directe exonérées jusqu'à 1 M€, « solidarité pour les gros » (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "nation": {
      "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Nationaliser les autoroutes à la fin des concessions (mesure 59) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "protec": {
      "valeur": 1,
@@ -4025,6 +4799,20 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
+    "refimm": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Politique migratoire fixée par un livre blanc, une convention citoyenne et le Parlement (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "prisons": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Plus de peine sans exécution, incarcérations courtes systématisées (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
     "frexit": {
      "valeur": -2,
      "statut": "deduite",
@@ -4033,7 +4821,9 @@ window.AVOTE_DATA = {
     "eurofed": {
      "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Pacte de souveraineté et conseil de sécurité européen entre États volontaires (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "otan": {
      "valeur": -1,
@@ -4041,24 +4831,53 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "ukraine": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Pérenniser le soutien financier et de défense à l'Ukraine (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "defense": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Prochaine programmation militaire visant 3,5 % du PIB (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "nucle": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "« nucléaire et renouvelable contre les énergies fossiles » (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "enr": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "« nucléaire et renouvelable », électrification des usages (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "taxeco": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Fixer un prix du carbone et encadrer fiscalement le prix des produits fossiles (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "ric": {
      "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Référendum citoyen sur pétition dans le champ de l'article 11 (mesure 26) (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
+    },
+    "voteblanc": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "note": "Vote blanc reconnu et comptabilisé, nouvelle élection s'il atteint 50 % (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     }
    },
    "miseAJour": "2026-12-12"
@@ -4141,9 +4960,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "protec": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 de Reconquête : moratoire sur les accords de libre-échange, droits de douane relevés (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "loyers": {
      "valeur": -2,
@@ -4153,12 +4974,16 @@ window.AVOTE_DATA = {
     "taxener": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : réduire les taxes sur l'énergie (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "marchelec": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : supprimer les règles de concurrence du marché européen de l'électricité (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "uniforme": {
      "valeur": 2,
@@ -4178,12 +5003,16 @@ window.AVOTE_DATA = {
     "ame": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : supprimer l'AME, aide médicale d'urgence seulement (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "prefnat": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : préférence nationale et communautaire (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "regul": {
      "valeur": 2,
@@ -4193,7 +5022,9 @@ window.AVOTE_DATA = {
     "regroup": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : supprimer la directive sur le regroupement familial (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "refimm": {
      "valeur": 2,
@@ -4255,12 +5086,16 @@ window.AVOTE_DATA = {
     "nucle": {
      "valeur": 2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : plan de relance du nucléaire (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "enr": {
      "valeur": -2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : supprimer les financements de l'éolien (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "taxeco": {
      "valeur": -2,
@@ -4270,7 +5105,9 @@ window.AVOTE_DATA = {
     "pesti": {
      "valeur": -2,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme des européennes 2024 : stopper les interdictions de produits phytosanitaires sans alternative, supprimer Ecophyto (texte relevé via votons-2027.fr).",
+     "date": "2026-12-12"
     },
     "zfe": {
      "valeur": 2,

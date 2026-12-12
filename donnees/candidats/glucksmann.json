@@ -7,8 +7,10 @@
   "positions": {
     "smic": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "SMIC à 1 600 € net dans les deux ans (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "licen": {
       "valeur": -1,
@@ -16,9 +18,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "chomage": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Abroger la réforme de l'assurance chômage (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "rsa": {
       "valeur": -1,
@@ -42,13 +46,17 @@
     },
     "fonct": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Recruter là où les besoins sont criants, revaloriser les agents (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "impent": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Effort fiscal ciblé sur les grands groupes, suppression des avantages fiscaux injustifiés (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "isf": {
       "valeur": 2,
@@ -62,13 +70,17 @@
     },
     "protec": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Mesures miroirs aux importations agricoles, opposition au Mercosur (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "prixagri": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Prix planchers rémunérateurs pour les agriculteurs (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "ia": {
       "valeur": 1,
@@ -88,13 +100,29 @@
     },
     "marchelec": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Fixer une partie de la facture sur le coût de production français, dans le cadre européen (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "medecins": {
       "valeur": 1,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "parcoursup": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Repenser Parcoursup par une concertation (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "immig": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Créer des voies légales d'immigration de travail (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "sol": {
       "valeur": -2,
@@ -112,9 +140,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "regul": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Faciliter la régularisation des travailleurs sans papiers (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regroup": {
       "valeur": -1,
@@ -125,6 +155,13 @@
       "valeur": -2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prisons": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Lutter contre la surpopulation carcérale en adaptant les peines, prisons dignes (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "mineurs": {
       "valeur": -1,
@@ -173,8 +210,10 @@
     },
     "enr": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Grand plan d'investissement dans toutes les énergies renouvelables (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxeco": {
       "valeur": 2,
@@ -183,9 +222,11 @@
       "note": "Fin des exonérations kérosène vols intérieurs, taxe billets d'avion."
     },
     "pesti": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Interdire les pesticides les plus néfastes, dont le glyphosate (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "zfe": {
       "valeur": -1,
@@ -193,9 +234,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "vierep": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+      "note": "Convention citoyenne préparant une assemblée constituante pour changer la Constitution (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "ric": {
       "valeur": -2,

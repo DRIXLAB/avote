@@ -5,30 +5,80 @@
   "site": "https://dieudolalanne2027.com/",
   "resume": "Souveraineté nationale, Frexit, sortie de l'OTAN, référendum d'initiative citoyenne et démocratie plus directe, réforme de la justice. Peu de mesures précises publiées.",
   "positions": {
+    "impent": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Baisse drastique des charges des TPE, PME et artisans.",
+      "date": "2026-12-12"
+    },
+    "nation": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Nationalisations, récupération du patrimoine national cédé au privé.",
+      "date": "2026-12-12"
+    },
+    "taxener": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Baisse radicale des impôts et surtout des taxes sur les carburants.",
+      "date": "2026-12-12"
+    },
+    "surveil": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Refus du contrôle social et du « flicage systématique ».",
+      "date": "2026-12-12"
+    },
     "frexit": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Frexit organisé, sortie de l'Union européenne.",
+      "date": "2026-12-12"
     },
     "eurofed": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Sortie de l'Union européenne et retour au franc.",
+      "date": "2026-12-12"
     },
     "otan": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Sortie de l'OTAN.",
+      "date": "2026-12-12"
+    },
+    "ukraine": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Fin des subventions aux pays en guerre.",
+      "date": "2026-12-12"
     },
     "enr": {
       "valeur": 1,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "vierep": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "Création d'une assemblée constituante.",
+      "date": "2026-12-12"
+    },
     "ric": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://dieudolalanne2027.com/programme/",
+      "note": "RIC en toutes matières inscrit dans la Constitution.",
+      "date": "2026-12-12"
     },
     "voteblanc": {
       "valeur": 2,

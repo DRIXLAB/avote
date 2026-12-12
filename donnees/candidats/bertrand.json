@@ -11,9 +11,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "temps": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Heures travaillées au-delà de 35 h sans impôt ni charges sociales (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "licen": {
       "valeur": -2,
@@ -60,6 +62,13 @@
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
+    "medecins": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Opposé à l'idée de « déplacer » les jeunes médecins ; propose des assistants administratifs financés par le département (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
     "immig": {
       "valeur": 2,
       "statut": "sourcee",
@@ -70,6 +79,13 @@
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
+    "ame": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Supprimer l'AME pour les adultes, limitée aux soins urgents et vitaux (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
     "prefnat": {
       "valeur": -1,
       "statut": "deduite",
@@ -77,13 +93,17 @@
     },
     "regul": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Abroger la circulaire de régularisation de 2012 : aucun étranger entré illégalement ne pourra être régularisé (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regroup": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Conditionner la venue du conjoint à un « passeport républicain » (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "refimm": {
       "valeur": 2,
@@ -96,14 +116,23 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "mineurs": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Majorité pénale dès 15 ans, avec les mêmes sanctions possibles que pour un adulte (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "cannabis": {
       "valeur": -2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "finvie": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Appliquer la loi Leonetti et développer les soins palliatifs partout (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "frexit": {
       "valeur": -2,
@@ -124,6 +153,20 @@
       "valeur": 2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "enr": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Limiter le développement des éoliennes, favorable au photovoltaïque hors terres agricoles (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "taxeco": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.nousfrance.fr/vision/",
+      "note": "Transition écologique sans faire payer les classes moyennes et populaires, pas de taxation des voitures électriques (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "propor": {
       "valeur": -2,

@@ -7,8 +7,10 @@
   "positions": {
     "smic": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Pas de hausse imposée du SMIC : exonérer de cotisations patronales une hausse de 10 % des salaires jusqu'à 3 SMIC (page « 22 mesures » du RN) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "indexsal": {
       "valeur": -1,
@@ -52,8 +54,10 @@
     },
     "impent": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Supprimer la CFE et les impôts de production, pas d'impôt sur les sociétés pendant 5 ans pour les entrepreneurs de moins de 30 ans (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "isf": {
       "valeur": 0,
@@ -61,14 +65,18 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "succ": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Supprimer les impôts sur l'héritage direct pour les familles modestes et moyennes, exonérer les donations jusqu'à 100 000 € par enfant tous les dix ans (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "nation": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Renationaliser les autoroutes (mais privatiser l'audiovisuel public) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "protec": {
       "valeur": 2,
@@ -78,8 +86,10 @@
     },
     "prixagri": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Garantir aux paysans des prix respectueux de leur travail et mettre fin aux marges abusives de la grande distribution (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "ia": {
       "valeur": -1,
@@ -100,13 +110,17 @@
     },
     "medecins": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Déserts médicaux : incitations financières fortes et maisons de santé, pas de régulation de l'installation annoncée (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "uniforme": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Uniforme au primaire et au collège (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "immig": {
       "valeur": 2,
@@ -130,13 +144,17 @@
     },
     "regul": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Expulser systématiquement les clandestins (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regroup": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Mettre fin au regroupement familial (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "refimm": {
       "valeur": 2,
@@ -145,8 +163,10 @@
     },
     "prisons": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "Rétablir les peines planchers, supprimer réductions et aménagements de peine (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "mineurs": {
       "valeur": 2,

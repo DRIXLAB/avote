@@ -18,8 +18,10 @@
     },
     "temps": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+      "note": "Réduction du temps de travail sans perte de salaire (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "licen": {
       "valeur": 2,
@@ -58,23 +60,36 @@
     },
     "impent": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+      "note": "Suppression des allègements de cotisations des entreprises, impôt fortement progressif sur les bénéfices (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "isf": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+      "note": "Suppression des niches pour les grandes fortunes, impôt fortement progressif (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "nation": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+      "note": "Socialisation des grandes entreprises et des banques, sans indemnité (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "loyers": {
       "valeur": 2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "taxener": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+      "note": "Suppression de la TVA et des taxes sur les carburants (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "parcoursup": {
       "valeur": 1,
@@ -84,8 +99,10 @@
     },
     "immig": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+      "note": "Ouverture des frontières, liberté de circulation et d'installation (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "sol": {
       "valeur": -2,
@@ -120,8 +137,10 @@
     },
     "surveil": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://npa-revolutionnaires.org/articles/intervention-de-selma-labib-a-la-fete-de-lhumanite-2026",
+      "note": "Arrêt du fichage et des technologies de surveillance (drones, analyse automatique des comportements) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "otan": {
       "valeur": 2,

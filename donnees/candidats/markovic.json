@@ -1,0 +1,24 @@
+{
+  "id": "markovic",
+  "nom": "Mira Markovic",
+  "parti": "Parti animaliste",
+  "site": "https://parti-animaliste.fr/mira-markovic-2027",
+  "resume": "Candidate du Parti animaliste, centré sur la condition animale (sortie de l'élevage intensif, ministère de la Protection animale). Programme 2027 non publié à la date du relevé : les positions viennent du programme national de 2022.",
+  "positions": {
+    "pesti": {
+      "valeur": 2,
+      "statut": "deduite",
+      "source": "https://parti-animaliste.fr/wp-content/uploads/2022/03/programme-national-2022.pdf",
+      "note": "Programme national 2022 du Parti animaliste : interdiction des pesticides à moins d'un kilomètre des habitations, aides agricoles réservées aux exploitations sans pesticides (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "ric": {
+      "valeur": 2,
+      "statut": "deduite",
+      "source": "https://parti-animaliste.fr/wp-content/uploads/2022/03/programme-national-2022.pdf",
+      "note": "Programme national 2022 : RIC législatif et abrogatoire en toutes matières (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

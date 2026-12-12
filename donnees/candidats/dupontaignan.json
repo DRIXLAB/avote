@@ -25,30 +25,57 @@
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "capi": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Capital de 10 000 € par nouveau-né, bloqué jusqu'à la retraite dans un fonds public de capitalisation (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
     "depense": {
-      "valeur": 0,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "40 Md€ d'économies par an (agences, millefeuille administratif) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "impent": {
       "valeur": 1,
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
+    "isf": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Exclure la résidence principale de l'IFI (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
     "succ": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Supprimer les droits de succession sur la résidence principale, doubler les plafonds de donation (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "nation": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Renationaliser les autoroutes sans indemnité, garder les barrages chez EDF (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "protec": {
       "valeur": 2,
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "ia": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "État stratège pour une IA française, visa « IA et Tech » (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxener": {
       "valeur": 2,
@@ -64,8 +91,17 @@
     },
     "uniforme": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Uniforme obligatoire (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "parcoursup": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Réformer Parcoursup pour le rendre équitable et transparent (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "immig": {
       "valeur": 2,
@@ -84,18 +120,24 @@
     },
     "prefnat": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Supprimer les aides sociales non contributives pour les étrangers, préférence nationale dans les marchés publics (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regul": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Supprimer la régularisation des étrangers en situation irrégulière (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regroup": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Limiter strictement le regroupement familial (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "refimm": {
       "valeur": 2,
@@ -109,8 +151,10 @@
     },
     "mineurs": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Mesures coercitives pour les mineurs délinquants violents (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "finvie": {
       "valeur": -2,
@@ -128,9 +172,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "otan": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Sortir du commandement intégré de l'OTAN (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "ukraine": {
       "valeur": -2,
@@ -144,13 +190,17 @@
     },
     "nucle": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "EPR2 et petits réacteurs accélérés, nucléaire à 70 % minimum (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "enr": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Supprimer les aides à l'éolien et au solaire (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxeco": {
       "valeur": -2,
@@ -164,8 +214,10 @@
     },
     "zfe": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "Suppression définitive des ZFE (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "ric": {
       "valeur": 2,

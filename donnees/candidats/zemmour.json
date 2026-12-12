@@ -76,9 +76,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "protec": {
-      "valeur": 1,
+      "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 de Reconquête : moratoire sur les accords de libre-échange, droits de douane relevés (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "loyers": {
       "valeur": -2,
@@ -88,12 +90,16 @@
     "taxener": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : réduire les taxes sur l'énergie (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "marchelec": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : supprimer les règles de concurrence du marché européen de l'électricité (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "uniforme": {
       "valeur": 2,
@@ -113,12 +119,16 @@
     "ame": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : supprimer l'AME, aide médicale d'urgence seulement (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "prefnat": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : préférence nationale et communautaire (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regul": {
       "valeur": 2,
@@ -128,7 +138,9 @@
     "regroup": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : supprimer la directive sur le regroupement familial (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "refimm": {
       "valeur": 2,
@@ -190,12 +202,16 @@
     "nucle": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : plan de relance du nucléaire (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "enr": {
       "valeur": -2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : supprimer les financements de l'éolien (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxeco": {
       "valeur": -2,
@@ -205,7 +221,9 @@
     "pesti": {
       "valeur": -2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme des européennes 2024 : stopper les interdictions de produits phytosanitaires sans alternative, supprimer Ecophyto (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "zfe": {
       "valeur": 2,

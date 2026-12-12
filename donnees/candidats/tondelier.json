@@ -3,12 +3,14 @@
   "nom": "Marine Tondelier",
   "parti": "Les Écologistes",
   "site": "https://marinetondelier.fr/",
-  "resume": "« Pour une prospérité écologique » : neutralité carbone en 2040, sortie progressive du nucléaire, renouvelables et sobriété. ISF climatique, taxe Zucman, TVA verte, avion plus taxé au profit du train. Retour de la retraite à 62 ans. « République écologique et citoyenne ». Dépénalisation de l'usage des drogues avec vente réglementée. Candidature soumise au référendum interne des adhérents du 10 au 13 décembre 2026.",
+  "resume": "« Pour une prospérité écologique » : neutralité carbone en 2040, sortie progressive du nucléaire, renouvelables et sobriété. ISF climatique, taxe Zucman, TVA verte, avion plus taxé au profit du train. Retour de la retraite à 62 ans. « République écologique et citoyenne ». Dépénalisation de l'usage des drogues avec vente réglementée. Candidature soumise au référendum interne des adhérents du 10 au 13 décembre 2026. Statut au 12 décembre 2026 : un accord de coalition avec La France insoumise est soumis au vote des militants des Écologistes (résultat attendu le 13 décembre), ce qui pourrait entraîner son retrait.",
   "positions": {
     "smic": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "SMIC à 2 000 € brut par mois dès 2027 (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "indexsal": {
       "valeur": 1,
@@ -17,8 +19,10 @@
     },
     "temps": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Nouvelle étape de diminution du temps de travail (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "chomage": {
       "valeur": -2,
@@ -27,13 +31,17 @@
     },
     "rsa": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Garantie d'autonomie respectant les droits des allocataires, à la place du RSA (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "r62": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Retour immédiat à 62 ans, viser 60 ans (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "capi": {
       "valeur": -2,
@@ -47,8 +55,10 @@
     },
     "fonct": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "9 000 magistrats et 17 000 greffiers et attachés, point d'indice indexé (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "impent": {
       "valeur": -1,
@@ -58,12 +68,16 @@
     "isf": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Rétablir la fiscalité sur la grande fortune (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "succ": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Fiscalité de l'héritage simplifiée et rendue progressive (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "protec": {
       "valeur": 1,
@@ -82,8 +96,10 @@
     },
     "loyers": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Généralisation et pérennisation de l'encadrement des loyers (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxener": {
       "valeur": -2,
@@ -91,9 +107,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "marchelec": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Découpler le prix de l'électricité de celui des énergies fossiles (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "medecins": {
       "valeur": 1,
@@ -106,24 +124,32 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "parcoursup": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Remplacer Parcoursup et MonMaster par une plateforme d'orientation sans sélection sur dossier (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "immig": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Voies légales et sûres d'immigration (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "sol": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Droit du sol garanti quelle que soit la situation des parents (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "ame": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Accès à l'AME et à la PUMa garanti (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "prefnat": {
       "valeur": -2,
@@ -131,9 +157,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "regul": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Arrêter la « fabrique juridique des sans-papiers » (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regroup": {
       "valeur": -2,
@@ -146,29 +174,39 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "prisons": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Numerus clausus carcéral, priorité à la réinsertion (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "mineurs": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Primauté de l'éducatif sur le répressif pour les mineurs (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "cannabis": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Légaliser et encadrer production, vente et consommation de cannabis (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "finvie": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Droit à mourir dans la dignité (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "surveil": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Encadrer la vidéosurveillance, renforcer la présence humaine (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "frexit": {
       "valeur": -2,
@@ -186,9 +224,11 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "ukraine": {
-      "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Soutien politique et économique à l'Ukraine (fin des importations russes) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "defense": {
       "valeur": 0,
@@ -203,22 +243,30 @@
     "enr": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Autonomie énergétique fondée sur les renouvelables (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxeco": {
-      "valeur": 2,
+      "valeur": 1,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Principe pollueur-payeur appliqué systématiquement (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "pesti": {
-      "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Sortie progressive des pesticides de synthèse d'ici 2050 (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "zfe": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Améliorer la qualité de l'air en modifiant les conditions des ZFE (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "vierep": {
       "valeur": 1,
@@ -232,8 +280,10 @@
     },
     "propor": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Proportionnelle intégrale aux législatives (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     }
   },
   "miseAJour": "2026-12-12"

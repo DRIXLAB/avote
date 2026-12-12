@@ -48,23 +48,31 @@
     },
     "depense": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Budget et dette payés par les profits patronaux, embauches massives dans les services publics (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "fonct": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Des centaines de milliers d'embauches dans les hôpitaux, Ehpad, écoles et transports publics (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "impent": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Faire reposer la fiscalité sur les profits du capital, réquisitionner les profits (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "isf": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Fiscalité reposant exclusivement sur la classe riche (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "succ": {
       "valeur": -2,
@@ -73,8 +81,10 @@
     },
     "nation": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Expropriation sans indemnité des grands groupes, à commencer par le pétrole et l'armement (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "protec": {
       "valeur": -2,
@@ -93,8 +103,10 @@
     },
     "immig": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Liberté de circulation et d'installation (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "sol": {
       "valeur": -2,
@@ -113,8 +125,10 @@
     },
     "regul": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Régularisation de tous les sans-papiers (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "regroup": {
       "valeur": -2,
@@ -130,6 +144,20 @@
       "valeur": -2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "cannabis": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Dépénalisation du cannabis (consommateurs et vendeurs) (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
+    "finvie": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "Permettre le suicide assisté et l'euthanasie avec garde-fous (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "surveil": {
       "valeur": -2,
@@ -153,8 +181,10 @@
     },
     "defense": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
+      "note": "« non à la course à l'armement » (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     }
   },
   "miseAJour": "2026-12-12"

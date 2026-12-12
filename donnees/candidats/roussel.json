@@ -17,9 +17,11 @@
       "note": "Indexation des salaires et des retraites."
     },
     "temps": {
-      "valeur": 1,
+      "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme présidentiel 2022 : semaine de 32 heures sans diminution de salaire (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "licen": {
       "valeur": 1,
@@ -29,12 +31,16 @@
     "chomage": {
       "valeur": -2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme 2022 : abroger les réformes de l'assurance chômage (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "rsa": {
       "valeur": -2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme 2022 : hausse des minima sociaux, RSA ouvert aux moins de 25 ans (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "r62": {
       "valeur": 2,
@@ -74,12 +80,16 @@
     "nation": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme 2022 : nationaliser TotalEnergies, Engie et les grandes banques (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "protec": {
       "valeur": 2,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme 2022 : remettre en cause les accords de libre-échange (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "prixagri": {
       "valeur": 2,
@@ -87,9 +97,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "loyers": {
-      "valeur": 2,
+      "valeur": 1,
       "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme 2022 : plan national de baisse des loyers (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "taxener": {
       "valeur": 2,
@@ -144,6 +156,13 @@
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "prisons": {
+      "valeur": -1,
+      "statut": "deduite",
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme 2022 : rendre l'institution carcérale plus humaine (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
+    },
     "mineurs": {
       "valeur": -1,
       "statut": "deduite",
@@ -173,6 +192,13 @@
       "valeur": 2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "defense": {
+      "valeur": -2,
+      "statut": "deduite",
+      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
+      "note": "Programme 2022 : transférer 3,5 Md€ du budget de la défense vers l'école (texte relevé via votons-2027.fr).",
+      "date": "2026-12-12"
     },
     "nucle": {
       "valeur": 2,

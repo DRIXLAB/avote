@@ -5,10 +5,75 @@
   "site": "https://les-patriotes.fr/",
   "resume": "Frexit (fin de la contribution nette à l'UE, environ 15 Md€ par an), droits de douane supplémentaires de 10 % visant notamment la Chine et le Mercosur. Retrait annoncé si Philippe de Villiers se présente.",
   "positions": {
+    "licen": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Abrogation des dernières lois Travail (point 11).",
+      "date": "2026-12-12"
+    },
+    "chomage": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Supprimer les réformes qui rabotent les indemnités chômage.",
+      "date": "2026-12-12"
+    },
+    "r62": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Baisser l'âge de départ à la retraite si les Français le désirent.",
+      "date": "2026-12-12"
+    },
+    "capi": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Pérenniser la retraite par répartition (point 11).",
+      "date": "2026-12-12"
+    },
+    "impent": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Allègement fiscal des PME, pénalisation des grands groupes (point 22).",
+      "date": "2026-12-12"
+    },
+    "isf": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Rétablissement de l'ISF, hausse d'impôt pour les plus riches (point 22).",
+      "date": "2026-12-12"
+    },
+    "nation": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Empêcher la privatisation des barrages, nationaliser les données sensibles.",
+      "date": "2026-12-12"
+    },
     "protec": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Mettre fin aux accords de libre-échange, protectionnisme intelligent.",
+      "date": "2026-12-12"
+    },
+    "prixagri": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Rétablir les prix planchers pour les agriculteurs.",
+      "date": "2026-12-12"
+    },
+    "ia": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Faire de la France une grande puissance de l'intelligence artificielle.",
+      "date": "2026-12-12"
     },
     "taxener": {
       "valeur": 1,
@@ -17,53 +82,127 @@
     },
     "marchelec": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Quitter le marché européen de l'électricité.",
+      "date": "2026-12-12"
     },
     "immig": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Revenir à des flux extrêmement limités, fin de l'immigration de travail.",
+      "date": "2026-12-12"
+    },
+    "sol": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Citoyenneté par filiation ou naturalisation au mérite (point 21).",
+      "date": "2026-12-12"
+    },
+    "ame": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "AME supprimée, remplacée par la prise en charge des urgences vitales (point 25).",
+      "date": "2026-12-12"
     },
     "refimm": {
       "valeur": 1,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
+    "prisons": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Places de prison, peines planchers, sanctions dès la première infraction.",
+      "date": "2026-12-12"
+    },
+    "mineurs": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Responsabiliser les parents de mineurs récidivistes.",
+      "date": "2026-12-12"
+    },
+    "finvie": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Refuser toute incitation à l'euthanasie des personnes handicapées.",
+      "date": "2026-12-12"
+    },
+    "surveil": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Contre la surveillance de masse et le traçage des populations (point 2).",
+      "date": "2026-12-12"
+    },
     "frexit": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Frexit organisé par l'article 50 (charte, point 1).",
+      "date": "2026-12-12"
     },
     "eurofed": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Refus de toute armée européenne, Frexit (points 1 et 29).",
+      "date": "2026-12-12"
     },
     "otan": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Sortir de l'OTAN (point 29).",
+      "date": "2026-12-12"
     },
     "ukraine": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/soldats-francais-en-ukraine-le-peuple-doit-sexprimer/",
+      "note": "Arrêt de tout soutien militaire et financier à l'Ukraine.",
+      "date": "2026-12-12"
+    },
+    "defense": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "3 % du PIB immédiatement, tendre vers 4 % (point 29).",
+      "date": "2026-12-12"
     },
     "nucle": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "Investir massivement dans le nucléaire.",
+      "date": "2026-12-12"
     },
     "enr": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "En finir avec les éoliennes terrestres et en mer.",
+      "date": "2026-12-12"
     },
     "ric": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "RIC sur tout sujet inscrit dans la Constitution.",
+      "date": "2026-12-12"
+    },
+    "propor": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Scrutin proportionnel généralisé (point 4).",
+      "date": "2026-12-12"
     },
     "voteblanc": {
       "valeur": 2,
@@ -71,9 +210,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "nbparl": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
+      "note": "Réduction du nombre d'élus rémunérés, suppression du Sénat (point 4).",
+      "date": "2026-12-12"
     }
   },
   "miseAJour": "2026-12-12"
