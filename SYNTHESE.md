@@ -63,10 +63,24 @@ Résultat : 449 positions sourcées sur 790, contre 285 sur 712 auparavant. Prin
 
 Quatre candidatures annoncées ont été ajoutées (voir plus bas) : Juan Branco, Antoine Mikolajczak, Mira Markovic et Teddy Riner.
 
+### Quatrième passe : vérification de la liste des candidats (12 décembre 2026)
+
+- **Ajoutés.** Trois candidatures déclarées manquaient :
+  - Olivier Becht, déclaré le 24 septembre 2026 ([Ouest-France](https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-olivier-becht-ancien-ministre-du-commerce-exterieur-est-candidat-a-lelection-21252890-b800-11f1-b8f7-5b3ca074ea4b)) ;
+  - Gilles Platret, déclaré le 8 octobre 2026 ([France 3](https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html)) ;
+  - Emmanuel Dubuisson, déclaré le 18 juin 2026, avec un site et un projet publiés.
+
+  La passe précédente avait lu à tort Platret et Becht comme indécis : LCP les range bien parmi les candidatures déclarées.
+- **Sites de campagne.**
+  - Les 20 sites accessibles répondent.
+  - marinetondelier.fr redirige désormais vers pourlecologie.fr.
+  - glucks2027.fr ne répond pas à notre outil.
+  - delphinebatho.fr refuse les accès automatisés.
+  - votons-2027.fr ne relaie aucune nouvelle mesure depuis la troisième passe.
+
 Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
-- Gilles Platret et Olivier Becht, présentés comme indécis par LCP au 3 décembre ;
-- Jean Lassalle, dont la candidature dépend d'une collecte de fonds ;
-- Emmanuel Dubuisson, cité par votons-2027.fr seulement ;
+- Jean Lassalle, dont la candidature dépend d'une collecte de fonds (100 000 euros visés en juillet 2026) ;
+- Bernard Cazeneuve, qui a dit sa « volonté » d'être candidat sans l'officialiser et n'apparaît pas dans la liste de LCP ;
 - les autres candidatures peu documentées listées par LCP (Clara Egger, Augustin Billetdoux, Joël Chevé, Christian Collovati, Sylvain Durif, Jean-François Legendre, Benoît Mathieu, Manolo Mlekuz, Erwan Rohou).
 
 À surveiller :
@@ -303,6 +317,20 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 
 ### Teddy Riner — La France qu'on veut
 - Candidature annoncée le 9 novembre 2026 ; programme pas encore publié, aucune position renseignée.
+
+### Olivier Becht — Le Projet France
+- Député du Haut-Rhin, ancien ministre du Commerce extérieur, « à l'extrême centre ».
+- Confédération européenne à 6–10 États, CDI universel remplaçant chômage et RSA, retraite à points, RIC et vote blanc reconnu, immigration choisie votée chaque année par le Parlement.
+- 16 positions relevées dans son livre-programme via votons-2027.fr.
+
+### Gilles Platret — divers droite
+- Maire de Chalon-sur-Saône, ex-vice-président des Républicains.
+- Fin des 35 heures, rétablissement des frontières, titres de séjour plus restrictifs, dette sous 100 % du PIB.
+- Aucun site ni programme détaillé trouvé : 3 positions relevées dans la presse.
+
+### Emmanuel Dubuisson — sans étiquette
+- Programme surtout méthodologique (salaire net, participation, probité publique, consultation des Français).
+- 3 positions relevées.
 
 ## Principales sources
 

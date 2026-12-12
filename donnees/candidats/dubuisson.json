@@ -1,0 +1,31 @@
+{
+  "id": "dubuisson",
+  "nom": "Emmanuel Dubuisson",
+  "parti": "Sans étiquette",
+  "site": "https://dubuisson2027.fr/",
+  "resume": "Chef d'entreprise, candidat sans étiquette déclaré en juin 2026 (« La paix pour les Français »). Programme surtout méthodologique : hausse du salaire net et participation étendue à tous les salariés, allègement des charges en échange de la suppression des aides publiques aux entreprises, administration simplifiée, parquet national de probité publique, consultation des Français sur les décisions essentielles. Peu de positions précises sur les sujets du questionnaire.",
+  "miseAJour": "2026-12-12",
+  "positions": {
+    "impent": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://dubuisson2027.fr/projet",
+      "note": "Allègement des charges fiscales et sociales, en contrepartie de la suppression des aides publiques aux entreprises ; « fiscalité faible » (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "fonct": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://dubuisson2027.fr/projet",
+      "note": "« Réorganiser le travail public, pas le casser » : retirer les tâches inutiles plutôt que réduire les effectifs (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "ric": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://dubuisson2027.fr/projet",
+      "note": "Inscrire dans la Constitution un outil pour redonner la parole aux Français sur les décisions essentielles et obliger les assemblées à appliquer leur choix ; l'initiative citoyenne n'est pas précisée (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    }
+  }
+}

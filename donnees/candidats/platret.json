@@ -1,0 +1,30 @@
+{
+  "id": "platret",
+  "nom": "Gilles Platret",
+  "parti": "Divers droite (ex-Les Républicains)",
+  "resume": "Maire de Chalon-sur-Saône, ancien vice-président des Républicains, candidat déclaré le 8 octobre 2026. Ligne très ferme sur l'immigration, l'islamisme et la sécurité : rétablissement des frontières, titres de séjour beaucoup plus restrictifs, fin des 35 heures, dette publique ramenée sous 100 % du PIB. Pas de site ni de programme détaillé trouvés : positions relevées dans la presse.",
+  "miseAJour": "2026-12-12",
+  "positions": {
+    "temps": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-gilles-platret-maire-de-chalon-sur-saone-annonce/",
+      "note": "Abolir les 35 heures, retour à la semaine de 39 heures (presse : France 3, Entrevue, octobre 2026)",
+      "date": "2026-10-08"
+    },
+    "immig": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html",
+      "note": "Rétablissement des frontières et délivrance des titres de séjour beaucoup plus restrictive (presse, octobre 2026)",
+      "date": "2026-10-08"
+    },
+    "depense": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-gilles-platret-maire-de-chalon-sur-saone-annonce/",
+      "note": "Ramener la dette publique sous 100 % du PIB (presse, octobre 2026)",
+      "date": "2026-10-08"
+    }
+  }
+}

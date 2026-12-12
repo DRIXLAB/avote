@@ -2,6 +2,26 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 12 décembre 2026 — Liste des candidats, sites de campagne et nouveau design (version 4.2)
+
+- **Trois candidats ajoutés** (28 au total) :
+  - Olivier Becht (Le Projet France), déclaré le 24 septembre 2026 : 16 positions relevées dans son livre-programme via votons-2027.fr ;
+  - Gilles Platret (divers droite), déclaré le 8 octobre 2026 : aucun site trouvé, 3 positions relevées dans la presse ;
+  - Emmanuel Dubuisson (sans étiquette), déclaré le 18 juin 2026 : 3 positions.
+
+  Becht et Platret avaient été écartés à tort lors de la passe précédente : LCP les range parmi les candidatures déclarées.
+- **Non ajoutés** : Jean Lassalle (candidature suspendue à une collecte de fonds) et Bernard Cazeneuve (intention annoncée, candidature non officialisée).
+- **Sites de campagne vérifiés.**
+  - marinetondelier.fr redirige vers pourlecologie.fr.
+  - glucks2027.fr ne répond pas.
+  - delphinebatho.fr refuse les accès automatisés.
+  - Aucune nouvelle mesure relayée par votons-2027.fr.
+- Le champ `site` devient facultatif ; l'application affiche « Pas de site de campagne trouvé » quand il manque.
+- **Application.**
+  - Page « Comparer » supprimée ; l'ancienne adresse `#comparer` mène à l'accueil.
+  - Nouveau design, plus sobre : bleu ardoise, sauge et mauve pour les propositions A et B, titres en Source Serif 4.
+  - « Site de campagne de Olivier… » corrigé en « d'Olivier… ».
+
 ## 12 décembre 2026 — Revue du code (version 4.1)
 
 Aucune donnée modifiée. Corrections dans l'application :

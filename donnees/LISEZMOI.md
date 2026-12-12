@@ -54,7 +54,7 @@ Pour relire la formulation exacte des propositions a et b d'une question, voir `
 
 **Une position déduite est confirmée ou contredite par le programme.** Même chose : une source récente remplace toujours une déduction.
 
-**Nouveau candidat.** Copier un fichier existant sous `candidats/<id>.json` : l'id contient seulement des minuscules, sans accent, et doit correspondre au nom du fichier. Remplir `nom`, `parti`, `site` (en https), `resume`, `miseAJour` et les positions connues. Penser aussi à `candidats_presidentielle_2027.csv` à la racine du projet.
+**Nouveau candidat.** Copier un fichier existant sous `candidats/<id>.json` : l'id contient seulement des minuscules, sans accent, et doit correspondre au nom du fichier. Remplir `nom`, `parti`, `site` (en https ; à omettre si aucun site n'existe), `resume`, `miseAJour` et les positions connues. Penser aussi à `candidats_presidentielle_2027.csv` à la racine du projet.
 
 **Retrait d'un candidat.** Supprimer son fichier (l'historique Git le conserve) et le noter dans le journal.
 

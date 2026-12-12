@@ -1,0 +1,122 @@
+{
+  "id": "becht",
+  "nom": "Olivier Becht",
+  "parti": "Le Projet France (sans étiquette)",
+  "site": "https://becht2027.fr/",
+  "resume": "Député du Haut-Rhin et ancien ministre du Commerce extérieur, candidat déclaré le 24 septembre 2026, « à l'extrême centre ». Propose une Confédération européenne de 6 à 10 États (défense, diplomatie, budget propre), un fonds souverain « Fonds Marianne », un « CDI universel » remplaçant assurance chômage, RSA et aides au logement, une retraite à points avec âge de départ choisi, le remplacement de Parcoursup par une épreuve d'entrée, un référendum d'initiative citoyenne et la reconnaissance du vote blanc, une immigration choisie avec un nombre de titres fixé chaque année par le Parlement.",
+  "miseAJour": "2026-12-12",
+  "positions": {
+    "r62": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Retraite à points : chacun choisit l'âge de son départ après un nombre de trimestres ; « allongement inévitable de la vie active » compensé par 12 mois sabbatiques (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "impent": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "« Le taux des impôts n'augmentera pas, mais ne baissera pas non plus » (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "depense": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Rabot de 50 milliards sur toutes les dépenses et retour à l'équilibre en moins de 7 ans (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "protec": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Mesures miroirs : tout produit importé doit respecter les normes imposées aux producteurs français ; rachat des entreprises stratégiques par des puissances étrangères interdit (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "parcoursup": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Parcoursup supprimé mais remplacé par une épreuve propre à chaque spécialité conditionnant l'entrée dans le supérieur, places ajustées aux besoins de l'emploi : la sélection demeure (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "medecins": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Une faculté de médecine dans presque chaque département pour fixer les médecins là où ils étudient, plutôt que de les contraindre (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "immig": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Critères resserrés et nombre limité de titres fixé chaque année par le Parlement ; agence de recrutement des talents (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "regroup": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Titres de vie familiale encadrés, regroupement familial limité hors Union européenne (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "prisons": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Peines de prison courtes, petites prisons modulaires, remises de peine réformées, centres de redressement encadrés par des militaires (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "eurofed": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Confédération européenne de 6 à 10 États avec défense, diplomatie commune, budget propre et Parlement élu à la proportionnelle (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "defense": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Armée de Terre portée à 150 000 hommes, 300 avions de combat, deuxième porte-avions (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "nucle": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Développement massif de la production électrique, nucléaire et renouvelable, 150 milliards d'investissement (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "enr": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Développement massif de la production électrique, nucléaire et renouvelable (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "pesti": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Plan « Ambition Phyto Zéro » avec les agriculteurs pour se passer des pesticides d'ici 10 ans (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "ric": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Référendum d'initiative citoyenne sur tout sujet de l'article 34, à partir des signatures de 2 % du corps électoral (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    },
+    "voteblanc": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/le-livre/",
+      "note": "Vote blanc reconnu : s'il atteint la moitié des votants, l'élection est annulée et rejouée (texte relevé via votons-2027.fr)",
+      "date": "2026-12-12"
+    }
+  }
+}

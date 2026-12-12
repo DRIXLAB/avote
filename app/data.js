@@ -1155,6 +1155,128 @@ window.AVOTE_DATA = {
    "miseAJour": "2026-12-12"
   },
   {
+   "id": "becht",
+   "nom": "Olivier Becht",
+   "parti": "Le Projet France (sans étiquette)",
+   "site": "https://becht2027.fr/",
+   "resume": "Député du Haut-Rhin et ancien ministre du Commerce extérieur, candidat déclaré le 24 septembre 2026, « à l'extrême centre ». Propose une Confédération européenne de 6 à 10 États (défense, diplomatie, budget propre), un fonds souverain « Fonds Marianne », un « CDI universel » remplaçant assurance chômage, RSA et aides au logement, une retraite à points avec âge de départ choisi, le remplacement de Parcoursup par une épreuve d'entrée, un référendum d'initiative citoyenne et la reconnaissance du vote blanc, une immigration choisie avec un nombre de titres fixé chaque année par le Parlement.",
+   "miseAJour": "2026-12-12",
+   "positions": {
+    "r62": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Retraite à points : chacun choisit l'âge de son départ après un nombre de trimestres ; « allongement inévitable de la vie active » compensé par 12 mois sabbatiques (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "impent": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "« Le taux des impôts n'augmentera pas, mais ne baissera pas non plus » (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "depense": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Rabot de 50 milliards sur toutes les dépenses et retour à l'équilibre en moins de 7 ans (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "protec": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Mesures miroirs : tout produit importé doit respecter les normes imposées aux producteurs français ; rachat des entreprises stratégiques par des puissances étrangères interdit (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "parcoursup": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Parcoursup supprimé mais remplacé par une épreuve propre à chaque spécialité conditionnant l'entrée dans le supérieur, places ajustées aux besoins de l'emploi : la sélection demeure (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "medecins": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Une faculté de médecine dans presque chaque département pour fixer les médecins là où ils étudient, plutôt que de les contraindre (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "immig": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Critères resserrés et nombre limité de titres fixé chaque année par le Parlement ; agence de recrutement des talents (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "regroup": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Titres de vie familiale encadrés, regroupement familial limité hors Union européenne (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "prisons": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Peines de prison courtes, petites prisons modulaires, remises de peine réformées, centres de redressement encadrés par des militaires (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "eurofed": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Confédération européenne de 6 à 10 États avec défense, diplomatie commune, budget propre et Parlement élu à la proportionnelle (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "defense": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Armée de Terre portée à 150 000 hommes, 300 avions de combat, deuxième porte-avions (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "nucle": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Développement massif de la production électrique, nucléaire et renouvelable, 150 milliards d'investissement (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "enr": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Développement massif de la production électrique, nucléaire et renouvelable (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "pesti": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Plan « Ambition Phyto Zéro » avec les agriculteurs pour se passer des pesticides d'ici 10 ans (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "ric": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Référendum d'initiative citoyenne sur tout sujet de l'article 34, à partir des signatures de 2 % du corps électoral (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "voteblanc": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/le-livre/",
+     "note": "Vote blanc reconnu : s'il atteint la moitié des votants, l'élection est annulée et rejouée (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    }
+   }
+  },
+  {
    "id": "bertrand",
    "nom": "Xavier Bertrand",
    "parti": "Nous France",
@@ -1467,6 +1589,37 @@ window.AVOTE_DATA = {
     }
    },
    "miseAJour": "2026-12-12"
+  },
+  {
+   "id": "dubuisson",
+   "nom": "Emmanuel Dubuisson",
+   "parti": "Sans étiquette",
+   "site": "https://dubuisson2027.fr/",
+   "resume": "Chef d'entreprise, candidat sans étiquette déclaré en juin 2026 (« La paix pour les Français »). Programme surtout méthodologique : hausse du salaire net et participation étendue à tous les salariés, allègement des charges en échange de la suppression des aides publiques aux entreprises, administration simplifiée, parquet national de probité publique, consultation des Français sur les décisions essentielles. Peu de positions précises sur les sujets du questionnaire.",
+   "miseAJour": "2026-12-12",
+   "positions": {
+    "impent": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://dubuisson2027.fr/projet",
+     "note": "Allègement des charges fiscales et sociales, en contrepartie de la suppression des aides publiques aux entreprises ; « fiscalité faible » (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "fonct": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://dubuisson2027.fr/projet",
+     "note": "« Réorganiser le travail public, pas le casser » : retirer les tâches inutiles plutôt que réduire les effectifs (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    },
+    "ric": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://dubuisson2027.fr/projet",
+     "note": "Inscrire dans la Constitution un outil pour redonner la parole aux Français sur les décisions essentielles et obliger les assemblées à appliquer leur choix ; l'initiative citoyenne n'est pas précisée (texte relevé via votons-2027.fr)",
+     "date": "2026-12-12"
+    }
+   }
   },
   {
    "id": "dupontaignan",
@@ -3683,6 +3836,36 @@ window.AVOTE_DATA = {
     }
    },
    "miseAJour": "2026-12-12"
+  },
+  {
+   "id": "platret",
+   "nom": "Gilles Platret",
+   "parti": "Divers droite (ex-Les Républicains)",
+   "resume": "Maire de Chalon-sur-Saône, ancien vice-président des Républicains, candidat déclaré le 8 octobre 2026. Ligne très ferme sur l'immigration, l'islamisme et la sécurité : rétablissement des frontières, titres de séjour beaucoup plus restrictifs, fin des 35 heures, dette publique ramenée sous 100 % du PIB. Pas de site ni de programme détaillé trouvés : positions relevées dans la presse.",
+   "miseAJour": "2026-12-12",
+   "positions": {
+    "temps": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-gilles-platret-maire-de-chalon-sur-saone-annonce/",
+     "note": "Abolir les 35 heures, retour à la semaine de 39 heures (presse : France 3, Entrevue, octobre 2026)",
+     "date": "2026-10-08"
+    },
+    "immig": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html",
+     "note": "Rétablissement des frontières et délivrance des titres de séjour beaucoup plus restrictive (presse, octobre 2026)",
+     "date": "2026-10-08"
+    },
+    "depense": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-gilles-platret-maire-de-chalon-sur-saone-annonce/",
+     "note": "Ramener la dette publique sous 100 % du PIB (presse, octobre 2026)",
+     "date": "2026-10-08"
+    }
+   }
   },
   {
    "id": "polony",

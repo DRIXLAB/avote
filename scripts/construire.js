@@ -67,7 +67,7 @@ function charger() {
     const c = lireJSON(path.join(dossierCandidats, f));
     const ou = "candidats/" + f;
     if (c.id + ".json" !== f) err(ou + " : l'id « " + c.id + " » ne correspond pas au nom du fichier");
-    ["nom", "parti", "site", "resume", "miseAJour"].forEach((k) => { if (!c[k]) err(ou + " : champ « " + k + " » manquant"); });
+    ["nom", "parti", "resume", "miseAJour"].forEach((k) => { if (!c[k]) err(ou + " : champ « " + k + " » manquant"); });
     if (c.site && !/^https:\/\//.test(c.site)) err(ou + " : le site doit commencer par https://");
     if (c.miseAJour && !/^\d{4}-\d{2}-\d{2}$/.test(c.miseAJour)) err(ou + " : miseAJour doit être au format AAAA-MM-JJ");
     Object.entries(c.positions || {}).forEach(([q, p]) => {

@@ -5,7 +5,6 @@
   var Score = window.AvoteScore;
   var CLE = "avote2027-reponses";
   var LIBELLES_ECHELLE = ["Tout à fait A", "Plutôt A", "Entre les deux", "Plutôt B", "Tout à fait B"];
-  var COLONNES = ["Proposition A", "Plutôt A", "Entre les deux", "Plutôt B", "Proposition B"];
 
   var themesParId = {}, questionsParId = {};
   D.themes.forEach(function (t) { themesParId[t.id] = t; });
@@ -81,7 +80,7 @@
   var CHEVRON = '<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   // ---------- Navigation ----------
-  var VUES = ["accueil", "questionnaire", "resultats", "comparer", "methode"];
+  var VUES = ["accueil", "questionnaire", "resultats", "methode"];
   function afficher(vue) {
     finirAvance();
     if (VUES.indexOf(vue) === -1) vue = "accueil";
@@ -98,7 +97,6 @@
     if (vue === "accueil") rendreAccueil();
     if (vue === "questionnaire") rendreQuestion();
     if (vue === "resultats") rendreResultats();
-    if (vue === "comparer") rendreComparer();
     window.scrollTo(0, 0);
   }
   function aller(vue) { if (location.hash === "#" + vue) afficher(vue); else location.hash = vue; }
@@ -256,6 +254,8 @@
   function pluriel(n, mot) { return n + " " + mot + (n > 1 ? "s" : ""); }
   function pct(x) { return Math.round(100 * x) + " %"; }
   function nomDe(id) { var c = D.candidats.find(function (x) { return x.id === id; }); return c ? c.nom : id; }
+  // « de » ou « d' » selon la première lettre : « d'Olivier Becht », « de Marine Le Pen ».
+  function de(nom) { return (/^[aeiouyhàâéèêëîïôöûüAEIOUYHÀÂÉÈÊËÎÏÔÖÛÜ]/.test(nom) ? "d'" : "de ") + nom; }
   function nomCourt(nom) { var n = nom.replace(/\s*\(.*\)/, "").trim().split(" "); return n.length > 1 ? n.slice(1).join(" ") : n[0]; }
 
   function optionsCalcul() {
@@ -473,9 +473,9 @@
 
     conteneur.appendChild(el("h3", { text: "Sujet par sujet" }));
     conteneur.appendChild(el("div", { "class": "legende-piste" }, [
-      el("span", null, [el("i", { style: "background:var(--encre)" }), "Vous"]),
-      el("span", null, [el("i", { style: "background:var(--rose)" }), c.nom]),
-      el("span", null, [el("i", { style: "background:repeating-linear-gradient(45deg,var(--rose) 0 3px,#ffb3cd 3px 6px)" }), "position déduite"]),
+      el("span", null, [el("i", { "class": "l-vous-piste" }), "Vous"]),
+      el("span", null, [el("i", { "class": "l-lui" }), c.nom]),
+      el("span", null, [el("i", { "class": "l-lui deduit" }), "position déduite"]),
       el("span", { text: "A à gauche, B à droite, comme dans le questionnaire" })
     ]));
     conteneur.appendChild(el("ul", { "class": "sujets-detail" }, res.details.map(function (d) {
@@ -505,7 +505,7 @@
       ]);
     })));
     conteneur.appendChild(el("p", { "class": "lien-site" }, [
-      el("a", { href: c.site, target: "_blank", rel: "noopener noreferrer", text: "Site de campagne de " + c.nom + " ↗" }),
+      c.site ? el("a", { href: c.site, target: "_blank", rel: "noopener noreferrer", text: "Site de campagne " + de(c.nom) + " ↗" }) : "Pas de site de campagne trouvé",
       " · positions mises à jour le " + c.miseAJour.split("-").reverse().join("/")
     ]));
   }
@@ -663,70 +663,6 @@
     b.textContent = "Cliquez encore pour tout effacer";
     attente = setTimeout(function () { attente = null; b.textContent = "Recommencer"; }, 4000);
   });
-
-  // ---------- Comparer ----------
-  var themeActif = D.themes[0].id;
-  var sujetActif = D.questions[0].id;
-
-  function rendreComparer() {
-    var filtres = $("filtres-themes");
-    filtres.innerHTML = "";
-    D.themes.forEach(function (t) {
-      filtres.appendChild(el("button", {
-        "class": "filtre", "aria-pressed": t.id === themeActif ? "true" : "false",
-        onclick: function () {
-          themeActif = t.id;
-          sujetActif = D.questions.filter(function (q) { return q.theme === t.id; })[0].id;
-          rendreComparer();
-        }
-      }, [t.nom]));
-    });
-    var sujets = $("sujets");
-    sujets.innerHTML = "";
-    D.questions.filter(function (q) { return q.theme === themeActif; }).forEach(function (q) {
-      sujets.appendChild(el("button", {
-        "class": "sujet", "aria-pressed": q.id === sujetActif ? "true" : "false",
-        onclick: function () { sujetActif = q.id; rendreComparer(); }
-      }, [q.titre]));
-    });
-
-    var q = questionsParId[sujetActif];
-    var textes = textesAffiches(q);
-    var cols = [[], [], [], [], []], inconnus = [];
-    D.candidats.forEach(function (c) {
-      var p = c.positions[q.id];
-      if (!p) { inconnus.push(c.nom); return; }
-      cols[versIndex(q.id, p.valeur)].push(c);
-    });
-    var axe = $("axe");
-    axe.innerHTML = "";
-    axe.appendChild(el("div", { "class": "propositions" }, [
-      el("div", { "class": "proposition gauche" }, [el("span", { "class": "lettre", text: "A" }), el("p", { text: textes[0] })]),
-      el("div", { "class": "proposition droite" }, [el("span", { "class": "lettre", text: "B" }), el("p", { text: textes[1] })])
-    ]));
-    axe.appendChild(el("div", { "class": "colonnes" }, cols.map(function (liste, i) {
-      return el("div", { "class": "colonne" }, [el("h3", { text: COLONNES[i] })].concat(liste.map(function (c) {
-        var p = c.positions[q.id];
-        var deduit = p.statut === "deduite";
-        var titre = deduit ? "Position déduite de la ligne du parti" : "Position sourcée" + (p.note ? " : " + p.note : "");
-        var contenu = [c.nom, el("small", { text: c.parti + (deduit ? " · déduite" : "") })];
-        return p.source && !deduit
-          ? el("a", { "class": "puce", href: p.source, target: "_blank", rel: "noopener noreferrer", title: titre + " (ouvrir la source)" }, contenu)
-          : el("span", { "class": "puce" + (deduit ? " deduit" : ""), title: titre }, contenu);
-      })));
-    })));
-    if (inconnus.length) axe.appendChild(el("p", { "class": "inconnus", text: "Position inconnue : " + inconnus.join(", ") + "." }));
-
-    var resumes = $("resumes");
-    if (!resumes.childElementCount) {
-      D.candidats.slice().sort(function (a, b) { return a.nom.localeCompare(b.nom, "fr"); }).forEach(function (c) {
-        resumes.appendChild(el("article", { "class": "resume-candidat" }, [
-          el("h3", { text: c.nom }), el("p", { "class": "parti", text: c.parti }), el("p", { text: c.resume }),
-          el("a", { href: c.site, target: "_blank", rel: "noopener noreferrer", text: "Site de campagne ↗" })
-        ]));
-      });
-    }
-  }
 
   // ---------- Démarrage ----------
   document.querySelectorAll("[data-maj]").forEach(function (n) { n.textContent = D.miseAJour; });
