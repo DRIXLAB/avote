@@ -1,0 +1,247 @@
+{
+  "id": "philippe",
+  "nom": "Édouard Philippe",
+  "parti": "Horizons",
+  "site": "https://www.edouardphilippe.fr/",
+  "resume": "« Croire en nous » : retraite à 65 ans et 45 annuités, environ 150 Md€ d'économies, règle d'or budgétaire, 50 Md€ d'impôts de production en moins contre 50 Md€ d'aides en moins. Quotas d'immigration de travail et retour à environ 200 000 titres de séjour par an. Europe « combative », maintien dans l'OTAN, soutien militaire à l'Ukraine, relance du nucléaire. Contre la légalisation du cannabis et contre le RIC.",
+  "positions": {
+    "smic": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "indexsal": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "temps": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "licen": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "chomage": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/comptes-publics",
+      "note": "Limiter l'indemnisation à 12 mois pour les moins de 50 ans."
+    },
+    "rsa": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/comptes-publics",
+      "note": "-30 % d'allocataires du RSA."
+    },
+    "r62": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capi": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "depense": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "fonct": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "impent": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "isf": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "succ": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "nation": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "protec": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prixagri": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ia": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/intelligence-artificielle",
+      "note": "Leader européen de la puissance de calcul."
+    },
+    "loyers": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/logement",
+      "note": "Laisser aux maires le choix."
+    },
+    "taxener": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "marchelec": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "medecins": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/sante",
+      "note": "Une semaine par an obligatoire en zone sous-dotée."
+    },
+    "uniforme": {
+      "valeur": 0,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/ecole",
+      "note": "Laissé au choix des chefs d'établissement."
+    },
+    "parcoursup": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "immig": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme",
+      "note": "Division par deux de l'immigration légale."
+    },
+    "sol": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prefnat": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "regul": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/immigration",
+      "note": "Pas de régularisation massive, verrou Schengen."
+    },
+    "regroup": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme",
+      "note": "Moratoire sur le regroupement familial."
+    },
+    "refimm": {
+      "valeur": 0,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prisons": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme",
+      "note": "Peines planchers, 30 000 places de prison."
+    },
+    "mineurs": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/justice",
+      "note": "Excuse de minorité levée pour le narcotrafic."
+    },
+    "cannabis": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "surveil": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/securite",
+      "note": "Oui de façon ciblée (narcotrafic, émeutes)."
+    },
+    "frexit": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "eurofed": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "otan": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "ukraine": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "defense": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "nucle": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "enr": {
+      "valeur": 0,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "taxeco": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "pesti": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "vierep": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ric": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "propor": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

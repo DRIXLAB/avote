@@ -82,8 +82,8 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--rose); outline-
 /* Questionnaire */
 #vue-questionnaire { max-width: 880px; margin: 0 auto; padding: 1.25rem clamp(1rem, 4vw, 2rem) 3rem; }
 .parcours { margin-bottom: 1.25rem; }
-.etapes-themes { list-style: none; padding: 0; margin: 0 0 .6rem; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .35rem; }
-.etapes-themes li { font-size: .78rem; color: var(--doux); text-align: center; line-height: 1.2; }
+.etapes-themes { list-style: none; padding: 0; margin: 0 0 .6rem; display: grid; grid-template-columns: repeat(var(--n, 11), minmax(0, 1fr)); gap: .35rem; }
+.etapes-themes li { font-size: 0; color: var(--doux); text-align: center; line-height: 1.2; }
 .etapes-themes li::before { content: ""; display: block; height: 6px; border-radius: 3px; background: var(--bord); margin-bottom: .4rem; }
 .etapes-themes li.fait::before { background: var(--violet); }
 .etapes-themes li.actuel { color: var(--encre); font-weight: 700; }
@@ -157,11 +157,25 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--rose); outline-
 .detail .resume { color: var(--doux); margin: 1rem 0; }
 .detail h3 { font-size: 1.05rem; margin: 1.25rem 0 .6rem; }
 .par-theme { display: grid; gap: .45rem; }
-.par-theme div { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr) 3rem; gap: .75rem; align-items: center; font-size: .9rem; }
+.par-theme div { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 7.5rem; gap: .75rem; align-items: center; font-size: .9rem; }
 .par-theme .mini { height: 8px; background: var(--surface); border-radius: 4px; overflow: hidden; }
 .par-theme .mini i { display: block; height: 100%; background: var(--violet); border-radius: 4px; }
 .par-theme b { text-align: right; font-variant-numeric: tabular-nums; }
-.par-theme .vide { color: var(--doux); }
+.par-theme .vide { color: var(--doux); font-weight: 500; font-style: italic; font-size: .82rem; }
+.par-theme small { display: block; color: var(--doux); font-size: .75rem; }
+.reglages { margin-bottom: 1.25rem; }
+.reglages .note { margin-bottom: .6rem; }
+.interrupteur { display: flex; gap: .6rem; align-items: center; font-size: .9rem; cursor: pointer; }
+.interrupteur input { width: 1.15rem; height: 1.15rem; accent-color: var(--violet); flex: none; }
+.titre-section { font-size: 1.2rem; margin: 2.5rem 0 .5rem; }
+.fiab .niv { font-weight: 700; }
+.fiab .niv.elevee { color: light-dark(#167a4a, #6be3a4); }
+.fiab .niv.moyenne { color: light-dark(#7a5a00, #ffd36b); }
+.fiab .niv.faible { color: light-dark(#a8460b, #ffab6b); }
+.chiffres { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 0 0 1rem; font-size: .9rem; color: var(--doux); }
+.chiffres b { color: var(--encre); }
+.sujet-ligne .titre-sujet small { display: block; color: var(--doux); font-size: .78rem; margin-top: .15rem; }
+.sujet-ligne .titre-sujet a { color: var(--violet); }
 .sujets-detail { list-style: none; padding: 0; margin: 0; display: grid; gap: .25rem; }
 .sujet-ligne { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); gap: 1rem; align-items: center; padding: .55rem 0; border-bottom: 1px solid var(--bord); font-size: .92rem; }
 .sujet-ligne .inconnue { color: var(--doux); font-style: italic; font-size: .85rem; text-align: center; }
@@ -216,7 +230,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--rose); outline-
   .hero-image { order: -1; }
   .urne { max-width: 220px; }
   .propositions { grid-template-columns: 1fr; gap: .6rem; }
-  .etapes-themes { grid-template-columns: repeat(7, minmax(0, 1fr)); }
   .etapes-themes li { font-size: 0; }
   .entete { position: static; flex-wrap: nowrap; padding-block: .5rem; }
   .entete nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
@@ -244,3 +257,6 @@ button:focus-visible, a:focus-visible { outline: 3px solid var(--rose); outline-
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+a.puce { color: inherit; text-decoration: none; }
+a.puce:hover, a.puce:focus-visible { border-color: var(--violet); }
+a.puce small::after { content: " · source ↗"; color: var(--violet); }

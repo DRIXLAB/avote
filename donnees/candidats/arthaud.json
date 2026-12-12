@@ -1,0 +1,161 @@
+{
+  "id": "arthaud",
+  "nom": "Nathalie Arthaud",
+  "parti": "Lutte ouvrière",
+  "site": "https://www.nathalie-arthaud.info/",
+  "resume": "« Le camp des travailleurs » : hausse générale des salaires (minimum de 2 000 à 2 200 € net selon les sources), salaires, pensions et allocations indexés sur les prix, interdiction des licenciements sous peine de réquisition, partage du travail entre tous sans perte de salaire.",
+  "positions": {
+    "smic": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "indexsal": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.nathalie-arthaud.info/",
+      "note": "Salaires, pensions et allocations indexés sur les prix."
+    },
+    "temps": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "licen": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "chomage": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "rsa": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "r62": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "capi": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "depense": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "fonct": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "impent": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "isf": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "succ": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "nation": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "protec": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "loyers": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "parcoursup": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "immig": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "sol": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ame": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prefnat": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "regul": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "regroup": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "refimm": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prisons": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "surveil": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "frexit": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "otan": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ukraine": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "defense": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

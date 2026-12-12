@@ -1,0 +1,270 @@
+{
+  "id": "melenchon",
+  "nom": "Jean-Luc Mélenchon",
+  "parti": "La France insoumise",
+  "site": "https://melenchon2027.fr/",
+  "resume": "« L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
+  "positions": {
+    "smic": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "indexsal": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "note": "Indexer les salaires sur l'inflation."
+    },
+    "temps": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "licen": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "chomage": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "note": "Rétablir une assurance chômage protectrice."
+    },
+    "rsa": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "r62": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capi": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "depense": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "fonct": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "impent": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "isf": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "succ": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "nation": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "protec": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prixagri": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "note": "Prix planchers pour les agriculteurs."
+    },
+    "ia": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "loyers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+      "note": "Geler les loyers, encadrement partout."
+    },
+    "taxener": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "marchelec": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "note": "Tarifs réglementés calculés sur coûts de production."
+    },
+    "medecins": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
+      "note": "Réguler l'installation des médecins."
+    },
+    "uniforme": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+      "note": "Mettre fin à l'expérimentation de l'uniforme."
+    },
+    "parcoursup": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "note": "Abrogerons Parcoursup et Mon Master."
+    },
+    "immig": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "sol": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "note": "Rétablirons le droit du sol."
+    },
+    "ame": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prefnat": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "regul": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "note": "Régulariserons travailleurs, étudiants, parents."
+    },
+    "regroup": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "refimm": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prisons": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "mineurs": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+      "note": "Primauté de l'éducatif (ordonnance de 1945)."
+    },
+    "cannabis": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "finvie": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "surveil": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
+      "note": "Fin des expérimentations comme la reconnaissance faciale."
+    },
+    "frexit": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "eurofed": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "otan": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "ukraine": {
+      "valeur": 0,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "defense": {
+      "valeur": 0,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "nucle": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "enr": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "taxeco": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+      "note": "Fin des niches sur le kérosène, taxe kilométrique."
+    },
+    "pesti": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "zfe": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "note": "Moratoire sur les ZFE dans leur conception actuelle."
+    },
+    "vierep": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "ric": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "propor": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "voteblanc": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "note": "Reconnaître le vote blanc, vote obligatoire."
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

@@ -22,17 +22,18 @@
     if (!e || typeof e !== "object") e = {};
     e.reponses = e.reponses || {};
     e.index = e.index || 0;
-    if (!e.inverse) e.inverse = tirerCotes();
+    e.inverse = tirerCotes(e.inverse);
     return e;
   }
-  function tirerCotes() {
-    var inv = {};
-    D.questions.forEach(function (q) { if (Math.random() < 0.5) inv[q.id] = true; });
+  // Tire au sort le côté de chaque question qui n'a pas encore été tirée (nouvelles questions comprises).
+  function tirerCotes(inv) {
+    inv = inv || {};
+    D.questions.forEach(function (q) { if (!(q.id in inv)) inv[q.id] = Math.random() < 0.5; });
     return inv;
   }
   function sauver() { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* ignoré */ } }
   function effacer() {
-    etat = { reponses: {}, index: 0, inverse: tirerCotes() };
+    etat = { reponses: {}, index: 0, inverse: tirerCotes(), sansDeduites: etat && etat.sansDeduites };
     sauver();
   }
   function nbRepondues() { return Object.keys(etat.reponses).length; }
@@ -119,10 +120,11 @@
   function rendreEtapes(q) {
     var ol = $("etapes-themes");
     ol.innerHTML = "";
+    ol.style.setProperty("--n", D.themes.length);
     var themeIdx = D.themes.findIndex(function (t) { return t.id === q.theme; });
     D.themes.forEach(function (t, i) {
       var qs = D.questions.filter(function (x) { return x.theme === t.id; });
-      var li = el("li", { "class": i < themeIdx ? "fait" : i === themeIdx ? "actuel" : null, text: t.nom });
+      var li = el("li", { "class": i < themeIdx ? "fait" : i === themeIdx ? "actuel" : null, text: t.nom, title: t.nom });
       if (i === themeIdx) {
         var pos = qs.findIndex(function (x) { return x.id === q.id; });
         li.style.setProperty("--p", Math.round(pos / qs.length * 100) + "%");
@@ -143,7 +145,8 @@
     rendreEtapes(q);
     var carte = $("carte-question");
     carte.style.animation = "none"; void carte.offsetWidth; carte.style.animation = "";
-    $("q-theme").textContent = themesParId[q.theme].nom;
+    var numTheme = D.themes.findIndex(function (t) { return t.id === q.theme; }) + 1;
+    $("q-theme").textContent = "Thème " + numTheme + "/" + D.themes.length + " · " + themesParId[q.theme].nom;
     $("compteur").textContent = (etat.index + 1) + " / " + total;
     $("q-titre").textContent = q.titre;
     $("q-aide").textContent = q.aide || "";
@@ -222,38 +225,42 @@
   });
 
   // ---------- Résultats ----------
-  function scoresParTheme(res) {
-    var acc = {};
-    res.details.forEach(function (d) {
-      if (d.accord === null) return;
-      var t = questionsParId[d.question].theme;
-      var w = etat.reponses[d.question].important ? Score.POIDS_IMPORTANT : 1;
-      acc[t] = acc[t] || { s: 0, w: 0 };
-      acc[t].s += w * d.accord; acc[t].w += w;
-    });
-    return acc;
-  }
+  var NIVEAUX = { elevee: "Fiabilité élevée", moyenne: "Fiabilité moyenne", faible: "Fiabilité faible" };
+  function pluriel(n, mot) { return n + " " + mot + (n > 1 ? "s" : ""); }
 
   function rendreResultats() {
     var reps = reponsesValides();
     var nb = Object.keys(reps).length;
-    var resultats = Score.calculer(D, reps);
-    var premier = resultats[0];
+    $("opt-deduites").checked = !etat.sansDeduites;
+    var resultats = Score.calculer(D, reps, { sansDeduites: !!etat.sansDeduites });
+    var classes = resultats.filter(function (r) { return r.classe; });
+    var autres = resultats.filter(function (r) { return !r.classe; });
+    var premier = classes[0] || resultats[0];
     $("res-titre").textContent = "Le plus proche de vous : " + premier.candidat.nom + ", " + premier.score + " %";
-    $("res-intro").textContent = "Classement des " + resultats.length + " candidats à partir de vos " + nb +
-      " réponse" + (nb > 1 ? "s" : "") + " sur " + D.questions.length + " sujets. Ouvrez une ligne pour le détail.";
+    $("res-intro").textContent = "Classement établi à partir de vos " + pluriel(nb, "réponse") + " sur " + D.questions.length +
+      " sujets. Ouvrez une ligne pour voir le détail, thème par thème et sujet par sujet, avec les sources.";
     var liste = $("classement");
     liste.innerHTML = "";
-    resultats.forEach(function (res, i) { liste.appendChild(ligneResultat(res, i + 1)); });
+    classes.forEach(function (res, i) { liste.appendChild(ligneResultat(res, i + 1)); });
+    var liste2 = $("insuffisants");
+    liste2.innerHTML = "";
+    autres.forEach(function (res) { liste2.appendChild(ligneResultat(res, null)); });
+    $("bloc-insuffisants").hidden = autres.length === 0;
   }
+  $("opt-deduites").addEventListener("change", function () {
+    etat.sansDeduites = !this.checked;
+    sauver();
+    rendreResultats();
+  });
 
   function ligneResultat(res, rang) {
     var c = res.candidat;
     var id = "detail-" + c.id;
-    var faible = res.connues < Math.max(3, res.repondues / 3);
-    var fiab = res.connues + " sujet" + (res.connues > 1 ? "s" : "") + " comparé" + (res.connues > 1 ? "s" : "") +
-      " sur " + res.repondues + (res.deduites ? ", dont " + res.deduites + " position" + (res.deduites > 1 ? "s" : "") + " déduite" + (res.deduites > 1 ? "s" : "") : "") +
-      (faible ? " · peu de positions connues, score indicatif" : "");
+    var fiab = el("span", { "class": "fiab" }, [
+      el("span", { "class": "niv " + res.fiabilite, text: NIVEAUX[res.fiabilite] }),
+      " · position connue sur " + res.connues + " de vos " + pluriel(res.repondues, "réponse") + " (couverture " + res.couverture + " %)" +
+      (res.deduites ? ", dont " + pluriel(res.deduites, "déduite") : "")
+    ]);
 
     var detail = el("div", { "class": "detail", id: id, hidden: true });
     var bouton = el("button", {
@@ -265,32 +272,35 @@
         detail.hidden = ouvert;
       }
     }, [
-      el("span", { "class": "rang", text: String(rang) }),
+      el("span", { "class": "rang", text: rang === null ? "–" : String(rang) }),
       el("span", { "class": "avatar", "aria-hidden": "true", text: initiales(c.nom) }),
       el("span", { "class": "nom" }, [el("strong", { text: c.nom }), el("small", { text: c.parti })]),
       el("span", { "class": "jauge", "aria-hidden": "true" }, [el("div", { style: "width:" + res.score + "%" })]),
-      el("span", { "class": "score", text: res.score + " %" }),
-      null,
-      el("span", { "class": "fiab" + (faible ? " faible" : ""), text: fiab })
+      el("span", { "class": "score", text: res.score + " %" })
     ]);
     bouton.insertAdjacentHTML("beforeend", CHEVRON);
-    bouton.appendChild(bouton.querySelector(".fiab"));
+    bouton.appendChild(fiab);
     return el("li", { "class": "resultat" + (rang === 1 ? " premier" : "") }, [bouton, detail]);
   }
 
   function remplirDetail(conteneur, res) {
     var c = res.candidat;
     conteneur.appendChild(el("p", { "class": "resume", text: c.resume }));
+    conteneur.appendChild(el("p", { "class": "chiffres" }, [
+      el("span", null, ["Score global ", el("b", { text: res.score + " %" })]),
+      el("span", null, ["Accord sur les sujets connus ", el("b", { text: res.accordConnu === null ? "aucun sujet connu" : res.accordConnu + " %" })]),
+      el("span", null, ["Couverture ", el("b", { text: res.couverture + " %" })])
+    ]));
 
-    var parTheme = scoresParTheme(res);
     conteneur.appendChild(el("h3", { text: "Accord par thème" }));
     conteneur.appendChild(el("div", { "class": "par-theme" }, D.themes.map(function (t) {
-      var v = parTheme[t.id];
-      var pct = v ? Math.round(v.s / v.w * 100) : null;
+      var v = res.themes[t.id];
+      if (!v) return null;
+      var pct = v.accord;
       return el("div", null, [
-        el("span", { text: t.nom }),
+        el("span", null, [t.nom, el("small", { text: v.connues + " sujet" + (v.connues > 1 ? "s" : "") + " connu" + (v.connues > 1 ? "s" : "") + " sur " + v.repondues })]),
         el("span", { "class": "mini" }, [pct === null ? null : el("i", { style: "width:" + pct + "%" })]),
-        el("b", { "class": pct === null ? "vide" : null, text: pct === null ? "—" : pct + " %" })
+        el("b", { "class": pct === null ? "vide" : null, text: pct === null ? "Positions inconnues" : pct + " %" })
       ]);
     })));
 
@@ -306,9 +316,9 @@
       var textes = textesAffiches(q);
       var info = "A : " + textes[0] + "\nB : " + textes[1];
       var vous = versIndex(q.id, d.reponse);
-      var droite;
+      var droite, precision = null;
       if (d.position === null) {
-        droite = el("span", { "class": "inconnue", text: "Position inconnue" });
+        droite = el("span", { "class": "inconnue", text: "Position inconnue (compte pour 50 %)" });
       } else {
         var lui = versIndex(q.id, d.position);
         droite = el("div", { "class": "piste", role: "img",
@@ -316,14 +326,19 @@
         for (var i = 0; i < 5; i++) droite.appendChild(el("span", { "class": "cran", style: "left:calc(10px + " + i + " * (100% - 20px) / 4)" }));
         droite.appendChild(el("span", { "class": "marque lui" + (d.deduit ? " deduit" : ""), style: "left:calc(10px + " + lui + " * (100% - 20px) / 4)" }));
         droite.appendChild(el("span", { "class": "marque vous" + (lui === vous ? " ensemble" : ""), style: "left:calc(10px + " + vous + " * (100% - 20px) / 4)" }));
+        precision = el("small", null, [
+          d.deduit ? "Position déduite. " : (d.note ? d.note + " " : ""),
+          d.source ? el("a", { href: d.source, target: "_blank", rel: "noopener noreferrer", text: "Source ↗" }) : null
+        ]);
       }
       return el("li", { "class": "sujet-ligne", title: info }, [
-        el("span", null, [q.titre, etat.reponses[q.id].important ? " ★" : ""]),
+        el("span", { "class": "titre-sujet" }, [q.titre, d.important ? " ★" : "", precision]),
         droite
       ]);
     })));
     conteneur.appendChild(el("p", { "class": "lien-site" }, [
-      el("a", { href: c.site, target: "_blank", rel: "noopener noreferrer", text: "Site de campagne de " + c.nom + " ↗" })
+      el("a", { href: c.site, target: "_blank", rel: "noopener noreferrer", text: "Site de campagne de " + c.nom + " ↗" }),
+      " · positions mises à jour le " + c.miseAJour.split("-").reverse().join("/")
     ]));
   }
 
@@ -370,9 +385,9 @@
     var textes = textesAffiches(q);
     var cols = [[], [], [], [], []], inconnus = [];
     D.candidats.forEach(function (c) {
-      var p = c.pos[q.id];
-      if (typeof p !== "number") { inconnus.push(c.nom); return; }
-      cols[versIndex(q.id, p)].push(c);
+      var p = c.positions[q.id];
+      if (!p) { inconnus.push(c.nom); return; }
+      cols[versIndex(q.id, p.valeur)].push(c);
     });
     var axe = $("axe");
     axe.innerHTML = "";
@@ -382,9 +397,13 @@
     ]));
     axe.appendChild(el("div", { "class": "colonnes" }, cols.map(function (liste, i) {
       return el("div", { "class": "colonne" }, [el("h3", { text: COLONNES[i] })].concat(liste.map(function (c) {
-        var deduit = (c.deduit || []).indexOf(q.id) !== -1;
-        return el("span", { "class": "puce" + (deduit ? " deduit" : ""), title: deduit ? "Position déduite de la ligne du parti" : "Position sourcée" },
-          [c.nom, el("small", { text: c.parti + (deduit ? " · déduite" : "") })]);
+        var p = c.positions[q.id];
+        var deduit = p.statut === "deduite";
+        var titre = deduit ? "Position déduite de la ligne du parti" : "Position sourcée" + (p.note ? " : " + p.note : "");
+        var contenu = [c.nom, el("small", { text: c.parti + (deduit ? " · déduite" : "") })];
+        return p.source && !deduit
+          ? el("a", { "class": "puce", href: p.source, target: "_blank", rel: "noopener noreferrer", title: titre + " (ouvrir la source)" }, contenu)
+          : el("span", { "class": "puce" + (deduit ? " deduit" : ""), title: titre }, contenu);
       })));
     })));
     if (inconnus.length) axe.appendChild(el("p", { "class": "inconnus", text: "Position inconnue : " + inconnus.join(", ") + "." }));

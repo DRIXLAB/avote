@@ -1,0 +1,90 @@
+{
+  "id": "polony",
+  "nom": "Natacha Polony",
+  "parti": "Nous sommes la France",
+  "site": "https://www.npolony.fr/",
+  "resume": "Fonds souverain d'au moins 400 Md€ alimenté par l'épargne pour un million d'emplois industriels. Salaires nets +250 € par mois, priorité aux producteurs français dans la commande publique, encadrement et gel des loyers, taxe sur les gains de l'IA et de la robotisation. Recréation des écoles normales et certifications nationales anonymes. Asile externalisé sur le modèle danois.",
+  "positions": {
+    "smic": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "nation": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "protec": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "ia": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "note": "Taxer les gains de l'IA et de la robotisation."
+    },
+    "loyers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "note": "Encadrement et gel des loyers."
+    },
+    "taxener": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet",
+      "note": "Taxe flottante sur les carburants."
+    },
+    "medecins": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet",
+      "note": "Service territorial obligatoire de 3 ans."
+    },
+    "immig": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "note": "Grand plan immigration inspiré du Danemark, délit de séjour irrégulier."
+    },
+    "regul": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/outre-mer",
+      "note": "Fin des régularisations massives."
+    },
+    "regroup": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "note": "Après 5 ans de résidence et 2 SMIC bruts."
+    },
+    "prisons": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "note": "Peines planchers de prison ferme dès la première condamnation."
+    },
+    "frexit": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet",
+      "note": "Pas question de sortir de l'euro."
+    },
+    "eurofed": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ric": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/mesures",
+      "note": "RIC sur le modèle suisse (mesure 9)."
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

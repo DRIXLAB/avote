@@ -1,0 +1,237 @@
+{
+  "id": "zemmour",
+  "nom": "Éric Zemmour",
+  "parti": "Reconquête",
+  "site": "https://www.ericzemmour.fr/",
+  "resume": "Objectif de deux millions d'immigrés en moins sur le quinquennat et référendum sur la politique migratoire, renvoi des délinquants étrangers. Retraite : départ porté à 64 puis 65 ans avec une part de capitalisation (chiffres incertains). Rejet de la taxe Zucman et baisse générale des impôts. Programme 2027 détaillé pas encore publié : plusieurs positions viennent de 2022.",
+  "positions": {
+    "smic": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "indexsal": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "temps": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "licen": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "chomage": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "rsa": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "r62": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capi": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "depense": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "fonct": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "impent": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "isf": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "succ": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "nation": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "protec": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "loyers": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "taxener": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "marchelec": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "uniforme": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "immig": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "sol": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ame": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prefnat": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "regul": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "regroup": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "refimm": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "prisons": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/",
+      "note": "Peines plancher, 100 000 places de prison."
+    },
+    "mineurs": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/",
+      "note": "Fin de l'excuse de minorité."
+    },
+    "cannabis": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "finvie": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "surveil": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "frexit": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "eurofed": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "otan": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ukraine": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "defense": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "nucle": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "enr": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "taxeco": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "pesti": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "zfe": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "vierep": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "ric": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "propor": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "nbparl": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A voté — présidentielle 2027</title>
   <meta name="claude:search" content="Questionnaire interactif qui compare vos opinions aux positions des candidats à l'élection présidentielle française de 2027. Pour chaque sujet, on se situe entre deux propositions sur une échelle de cinq points, puis on obtient la liste des candidats classés par score de proximité, avec le détail par thème. Proche d'une boussole électorale ou d'un test politique.">
-  <meta name="description" content="Situez-vous sur 32 sujets et découvrez quels candidats à la présidentielle 2027 sont les plus proches de vos idées.">
+  <meta name="description" content="Situez-vous sur 50 sujets et découvrez quels candidats à la présidentielle 2027 sont les plus proches de vos idées.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap">
@@ -29,7 +29,7 @@
         <div class="hero-texte">
           <p class="surtitre">Présidentielle 2027</p>
           <h1>Quels candidats pensent comme vous&nbsp;?</h1>
-          <p class="chapo">Situez-vous entre deux propositions sur <strong data-nb-questions>32</strong> sujets. A voté compare vos réponses aux programmes des <strong data-nb-candidats>22</strong> candidats déclarés et vous donne un score de proximité pour chacun.</p>
+          <p class="chapo">Situez-vous entre deux propositions sur <strong data-nb-questions>50</strong> sujets. A voté compare vos réponses aux programmes des <strong data-nb-candidats>22</strong> candidats déclarés et vous donne un score de proximité pour chacun.</p>
           <div class="actions">
             <button class="btn principal grand" id="btn-commencer">Commencer le questionnaire</button>
             <button class="btn clair grand" id="btn-reprendre" hidden>Reprendre</button>
@@ -116,8 +116,19 @@
         </div>
       </div>
       <div class="conteneur">
-        <p class="note">Le score mesure l'accord entre vos réponses et les positions connues de chaque candidat. Quand peu de positions sont connues, il est ramené vers 50 %. Une position <span class="badge">déduite</span> vient de la ligne du parti, faute de source 2027.</p>
+        <div class="reglages">
+          <p class="note">Le score compare vos réponses aux positions des candidats. Un sujet où la position d'un candidat est inconnue compte pour 50 % : il ne le favorise ni ne le pénalise. La <strong>couverture</strong> indique la part de vos réponses pour lesquelles sa position est connue. <a href="#methode">Détail du calcul</a></p>
+          <label class="interrupteur">
+            <input type="checkbox" id="opt-deduites" checked>
+            <span>Tenir compte des positions <span class="badge">déduites</span> (ligne du parti, faute de source 2027)</span>
+          </label>
+        </div>
         <ol class="classement" id="classement"></ol>
+        <div id="bloc-insuffisants" hidden>
+          <h2 class="titre-section">Positions trop peu connues pour être classés</h2>
+          <p class="note">Pour ces candidats, moins de 40 % de vos réponses peuvent être comparées à une position connue. Leur score reste proche de 50 % faute d'information : il ne dit pas qu'ils sont d'accord ou en désaccord avec vous.</p>
+          <ol class="classement" id="insuffisants"></ol>
+        </div>
       </div>
     </section>
 
@@ -141,18 +152,28 @@
         <h2>Des questions aussi neutres que possible</h2>
         <p>Chaque sujet oppose deux propositions écrites de la même manière, chacune avec sa justification. Aucune ne reprend le nom d'un candidat, d'un parti ou d'une mesure emblématique. Le côté où s'affiche chaque proposition est tiré au sort pour chaque personne, pour qu'aucun camp ne soit toujours à gauche ou à droite de l'écran.</p>
         <h2>D'où viennent les positions des candidats ?</h2>
-        <p>Les thèmes de campagne ont été recensés le <span data-maj></span> à partir des sites de campagne, de la presse nationale et de comparateurs de programmes. Le détail et les sources sont dans le fichier <code>SYNTHESE.md</code> du projet. Chaque position est :</p>
+        <p>Les positions ont été relevées en dernier lieu le <span data-maj></span>, d'abord sur les sites de campagne (programmes, pages de mesures, discours), puis dans la presse nationale quand un site ne disait rien. Chaque position est :</p>
         <ul>
-          <li><strong>sourcée</strong> : trouvée dans le programme, sur le site ou dans une déclaration récente du candidat ;</li>
-          <li><strong>déduite</strong> : tirée de la ligne constante du parti ou de prises de position antérieures, faute de source 2027 ;</li>
-          <li><strong>inconnue</strong> : rien de fiable n'a été trouvé, le sujet ne compte pas pour ce candidat.</li>
+          <li><strong>sourcée</strong> : trouvée dans le programme, sur le site ou dans une déclaration du candidat. Le lien vers la page source est donné dans le détail des résultats quand il existe ;</li>
+          <li><strong>déduite</strong> : tirée de la ligne constante du parti, de votes ou d'un programme antérieur, faute de source 2027. Vous pouvez les exclure du calcul dans la page des résultats ;</li>
+          <li><strong>inconnue</strong> : rien de fiable n'a été trouvé.</li>
         </ul>
         <h2>Le calcul du score</h2>
-        <p>Pour chaque sujet, l'accord vaut 100 % si vous êtes au même point de l'échelle que le candidat, 75 % à un cran d'écart, et ainsi de suite jusqu'à 0 % aux deux extrémités opposées. Les sujets marqués importants comptent double, les sujets passés ne comptent pas. Le score est la moyenne de ces accords, ramenée vers 50 % quand peu de positions sont connues : un candidat qui ne s'est exprimé que sur deux sujets ne peut pas passer en tête sur deux réponses.</p>
+        <p>Pour chaque sujet, l'accord vaut 100 % si vous êtes au même point de l'échelle que le candidat, 75 % à un cran d'écart, et ainsi de suite jusqu'à 0 % aux deux extrémités opposées. Les sujets marqués importants comptent double ; les sujets passés ne comptent pas.</p>
+        <p>Quand la position d'un candidat est inconnue sur un sujet auquel vous avez répondu, ce sujet compte pour 50 %, c'est-à-dire « ni d'accord ni en désaccord ». Ainsi, un candidat dont on connaît peu de positions ne peut ni passer en tête grâce à deux ou trois sujets, ni être relégué en bas du classement par manque d'information. Le score est la moyenne de ces accords sur toutes vos réponses.</p>
+        <p>À côté du score, la <strong>couverture</strong> donne la part de vos réponses pour lesquelles la position du candidat est connue :</p>
+        <ul>
+          <li><strong>fiabilité élevée</strong> à partir de 70 % ;</li>
+          <li><strong>moyenne</strong> entre 40 et 70 % ;</li>
+          <li><strong>faible</strong> en dessous de 40 % : le candidat est alors présenté à part, sous le classement.</li>
+        </ul>
+        <p>Le détail de chaque candidat donne aussi l'accord mesuré sur les seuls sujets connus, et l'accord thème par thème, avec le nombre de sujets connus dans chaque thème.</p>
+        <h2>Mises à jour</h2>
+        <p>Les données sont rangées dans des fichiers séparés, un par candidat, avec pour chaque position sa valeur, son statut, sa source et sa date. Elles seront mises à jour au fil de la campagne, à mesure que les programmes se précisent : nouvelles positions, nouveaux sujets, candidats qui entrent ou se retirent. La date de la dernière mise à jour figure en bas de chaque page.</p>
         <h2>Limites</h2>
         <ul>
           <li>Les programmes évoluent jusqu'au scrutin, et plusieurs n'étaient pas encore publiés en entier.</li>
-          <li>Résumer un programme en 32 sujets simplifie forcément. Ce résultat est une aide à la réflexion, pas une consigne de vote.</li>
+          <li>Résumer un programme en <span data-nb-questions></span> sujets simplifie forcément. Ce résultat est une aide à la réflexion, pas une consigne de vote.</li>
           <li>La liste officielle des candidats sera publiée par le Conseil constitutionnel après la clôture des parrainages, le 12 mars 2027.</li>
         </ul>
         <h2>Confidentialité</h2>

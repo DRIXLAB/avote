@@ -8,10 +8,14 @@ Questionnaire en ligne pour comparer ses opinions aux positions des candidats à
 |---|---|
 | `candidats_presidentielle_2027.csv` | Liste des candidats et liens vers leurs sites de campagne |
 | `SYNTHESE.md` | Synthèse des thèmes de campagne, candidat par candidat, avec les sources |
-| `app/` | Application web (HTML, CSS et JavaScript, sans dépendance ni étape de build) |
-| `app/data.js` | Questions et positions des candidats (sourcées ou déduites) |
+| `donnees/questions.json` | Les 11 thèmes et 50 questions |
+| `donnees/candidats/*.json` | Un fichier par candidat : résumé et positions, chacune avec son statut, sa source et une note |
+| `donnees/LISEZMOI.md` | Guide pour mettre à jour les données au fil de la campagne |
+| `donnees/journal.md` | Historique des mises à jour |
+| `scripts/construire.js` | Vérifie les données et génère `app/data.js` |
+| `app/` | Application web (HTML, CSS et JavaScript, sans dépendance) |
 | `app/score.js` | Calcul de proximité |
-| `tests/donnees.test.js` | Vérifie la cohérence des données et le calcul |
+| `tests/donnees.test.js` | Vérifie les données, la neutralité des questions et le calcul |
 
 ## Utiliser l'application
 
@@ -23,12 +27,23 @@ python3 -m http.server -d app 8000
 
 puis aller sur http://localhost:8000.
 
-## Tester
+## Mettre à jour les données
+
+Modifier les fichiers de `donnees/` (voir `donnees/LISEZMOI.md`), puis :
+
+```bash
+node scripts/construire.js
+```
 
 ```bash
 node tests/donnees.test.js
 ```
 
-## Mettre à jour les positions
+`app/data.js` est généré : ne pas le modifier à la main.
 
-Les questions et positions sont dans `app/data.js`. Chaque question oppose deux propositions `a` et `b` ; les positions vont de −2 (proposition a) à 2 (proposition b). Le test vérifie qu'aucune question ne cite un candidat, un parti ou une mesure emblématique. Une question absente de `pos` est une position inconnue. Ajouter l'identifiant de la question à `deduit` quand la position ne vient pas d'une source 2027. Mettre à jour `SYNTHESE.md` et `miseAJour` en même temps.
+## Calcul du score
+
+- **Accord sur un sujet.** Il vaut 100 % quand la réponse et la position du candidat sont identiques, et 0 % quand elles sont opposées.
+- **Position inconnue.** Elle compte pour 50 %, ce qui reste neutre : un candidat peu documenté n'est ni avantagé ni pénalisé.
+- **Couverture.** C'est la part des réponses pour lesquelles la position du candidat est connue. En dessous de 40 %, le candidat est présenté à part, hors classement.
+- **Positions déduites.** On peut les exclure du calcul depuis la page des résultats.

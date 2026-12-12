@@ -4,10 +4,105 @@ Recherche arrêtée le **12 décembre 2026**. Premier tour prévu le 18 avril 20
 
 ## Méthode et limites
 
-- **D'où viennent les informations.** Les sites de campagne listés dans `candidats_presidentielle_2027.csv` n'étaient pas consultables directement depuis l'environnement de travail. Les positions ont donc été rassemblées par recherche web : extraits des sites de campagne et des partis, presse nationale (LCP, Public Sénat, franceinfo, Ouest-France, CNEWS…), et comparateurs de programmes (votons-2027.fr, France-Vote, MonVote2027, Repère 2027, Concorde 2027…). Les comparateurs se contredisent souvent : en cas de désaccord, la source la plus proche du candidat ou la plus récente a été préférée, et le désaccord est signalé.
-- **Positions sourcées ou déduites.** Dans `app/data.js`, chaque position est soit **sourcée** (trouvée dans une source 2027), soit **déduite** de la ligne du parti ou de prises de position antérieures (liste `deduit`). L'application l'indique.
-- **Positions inconnues.** Si rien de fiable n'a été trouvé, la question est laissée vide pour ce candidat et n'entre pas dans son score.
-- **Programmes en cours.** Plusieurs candidats (Le Pen, Zemmour, Bertrand, Roussel, Batho, Lalanne) n'avaient pas publié de programme complet à cette date.
+Il y a eu deux passes de recherche.
+
+### Première passe : recherche web
+
+Les positions ont d'abord été rassemblées par recherche web, faute d'accès direct aux sites. Les sources étaient :
+- des extraits des sites de campagne et des partis ;
+- la presse nationale (LCP, Public Sénat, franceinfo, Ouest-France, CNEWS…) ;
+- des comparateurs de programmes (votons-2027.fr, France-Vote, MonVote2027, Repère 2027, Concorde 2027…).
+
+En cas de désaccord entre sources, la plus proche du candidat ou la plus récente a été préférée.
+
+### Seconde passe : lecture des sites de campagne (version 3)
+
+Les sites de campagne ont ensuite été lus directement : 18 sites, environ 700 pages de programme, de mesures, de questions-réponses et de discours. Cette lecture a permis :
+- d'ajouter 18 questions ;
+- de rattacher la plupart des nouvelles positions à la page qui les justifie.
+
+Les sources de chaque position sont dans `donnees/candidats/<id>.json` (champs `source` et `note`). L'application les affiche dans le détail des résultats.
+
+Certains sites n'ont pas pu être lus :
+- `marinetondelier.fr` était inaccessible ;
+- `delphinebatho.fr` a refusé l'accès automatisé ;
+- `les-patriotes.fr`, le site de Francis Lalanne et `lafrancehumaniste.fr` (programme détaillé de Dominique de Villepin) n'étaient pas autorisés dans l'environnement de recherche.
+
+Les positions de ces candidats restent celles de la première passe.
+
+### Statut des positions
+
+- **Positions sourcées ou déduites.** Chaque position est soit **sourcée**, c'est-à-dire trouvée dans une source 2027, soit **déduite** de la ligne du parti, de votes ou d'un programme antérieur. L'application l'indique et permet d'exclure les positions déduites du calcul.
+- **Positions inconnues.** Si rien de fiable n'a été trouvé, la position reste vide. Dans le score, elle compte pour 50 %, ce qui est neutre, et la couverture du candidat baisse d'autant.
+- **Programmes en cours.** Plusieurs candidats (Le Pen, Zemmour, Bertrand, Roussel, Batho, Lalanne, Polony) n'avaient pas publié de programme complet à cette date. Polony annonce son programme chiffré pour janvier 2027.
+
+### Apports de la seconde passe, par candidat
+
+- **Édouard Philippe**
+  - Immigration légale divisée par deux, moratoire sur le regroupement familial.
+  - Rétablissement des peines planchers, 30 000 places de prison.
+  - Service national obligatoire.
+  - Une semaine par an de consultations obligatoires dans les déserts médicaux.
+  - Indemnisation chômage limitée à 12 mois avant 50 ans.
+  - Reconnaissance faciale ciblée.
+  - Encadrement des loyers laissé aux maires.
+- **Gabriel Attal**
+  - Refus du traité Mercosur, prix planchers agricoles.
+  - Uniforme au collège et au lycée.
+  - Réseaux sociaux interdits aux moins de 15 ans par référendum.
+  - Fin de l'excuse de minorité automatique.
+  - Réduction du nombre de parlementaires.
+  - Regroupement familial durci.
+  - Réforme de l'assurance chômage.
+- **Bruno Retailleau**
+  - Suppression de l'encadrement des loyers.
+  - Aides sociales plafonnées à 70 % du SMIC, allocations chômage plafonnées.
+  - Uniforme au collège.
+  - Régulation de l'installation des médecins.
+  - Data centers souverains.
+- **Jean-Luc Mélenchon**
+  - Gel puis encadrement des loyers partout, échelle mobile des salaires.
+  - Régulation de l'installation des médecins.
+  - Moratoire sur les zones à faibles émissions.
+  - Fin des expérimentations de reconnaissance faciale.
+  - Abrogation de Parcoursup.
+  - Vote blanc reconnu et vote obligatoire.
+  - Prix planchers agricoles.
+- **François Ruffin**
+  - Plafonnement des loyers partout, indexation des salaires.
+  - Fin de Parcoursup.
+  - Critique d'une intelligence artificielle « à marche forcée » et des data centers imposés aux territoires.
+  - Taxe flottante sur les carburants.
+- **Fabien Roussel**
+  - Indexation des salaires et des pensions.
+  - Carburant plafonné à 1,60 €, TVA à 5,5 % sur le gaz et l'électricité.
+  - Sortie du marché européen de l'électricité.
+  - Abrogation de Parcoursup.
+- **Marine Le Pen**
+  - Prix intérieur de l'électricité fixé par la France, TVA à 5,5 % sur l'énergie.
+  - Priorité nationale dans la commande publique, rejet du Mercosur.
+- **Natacha Polony** (15 premières mesures)
+  - Référendum d'initiative citoyenne sur le modèle suisse.
+  - Plan immigration inspiré du Danemark : regroupement familial après cinq ans et deux SMIC, délit de séjour irrégulier.
+  - Peines de prison dès la première condamnation pour violence.
+  - Service territorial obligatoire de trois ans pour les nouveaux médecins.
+  - Encadrement et gel des loyers.
+  - Taxe sur les gains de l'intelligence artificielle.
+  - Pas de sortie de l'euro.
+- **François Asselineau** (programme de l'UPR en ligne)
+  - Retraite par répartition inscrite dans la Constitution.
+  - Renationalisations.
+  - Interdiction du glyphosate.
+  - Peines planchers.
+  - Référendum sur le regroupement familial et le droit du sol.
+  - Vote blanc reconnu, réduction de 35 % du nombre de parlementaires.
+- **David Lisnard**
+  - Suppression des zones à faibles émissions et des régularisations après entrée clandestine.
+  - Réforme de l'assurance chômage.
+- **Extrême gauche (Kazib, Labib, Arthaud)**
+  - Régularisation de tous les sans-papiers.
+  - Gel des loyers, abrogation de Parcoursup.
+  - Échelle mobile des salaires.
 
 ## Les grands clivages
 

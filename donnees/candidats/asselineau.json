@@ -1,0 +1,156 @@
+{
+  "id": "asselineau",
+  "nom": "François Asselineau",
+  "parti": "Union populaire républicaine",
+  "site": "https://upr.fr/",
+  "resume": "Sortie immédiate de l'UE par l'article 50, de l'euro et de l'OTAN, retour au franc. SMIC augmenté de 24 % sur le quinquennat. Budget de la police +20 %, défense à 3 % du PIB. Opposé à l'aide à l'Ukraine.",
+  "positions": {
+    "smic": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "chomage": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Sanctionner l'inactivité choisie."
+    },
+    "r62": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "capi": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Répartition inscrite dans la Constitution (programme 2022, toujours en ligne)."
+    },
+    "depense": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "27 Md€ d'économies par an sans toucher aux prestations."
+    },
+    "impent": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Charges patronales des PME -50 %."
+    },
+    "succ": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Droits de succession -5 points sous 300 000 €."
+    },
+    "nation": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Renationalisation de grandes entreprises (énergie, autoroutes…)."
+    },
+    "protec": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "prixagri": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2017",
+      "note": "Prix minimum de viabilité (programme 2017)."
+    },
+    "taxener": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Critique des impôts indirects (TVA, TICPE)."
+    },
+    "marchelec": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "medecins": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Majoration de 20 % des actes en désert médical."
+    },
+    "immig": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Coup d'arrêt à l'immigration subie, sortie de Schengen."
+    },
+    "regroup": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Regroupement familial soumis à référendum."
+    },
+    "refimm": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Référendum sur regroupement familial et droit du sol."
+    },
+    "prisons": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Peines planchers pour récidivistes."
+    },
+    "frexit": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "eurofed": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "otan": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "ukraine": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "defense": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "pesti": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "Interdire le glyphosate."
+    },
+    "ric": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "voteblanc": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/",
+      "note": "La reconnaissance du vote blanc."
+    },
+    "nbparl": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://upr.fr/notre-programme/programme-2022",
+      "note": "-35 % de parlementaires."
+    }
+  },
+  "miseAJour": "2026-12-12"
+}

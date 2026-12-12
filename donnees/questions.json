@@ -1,0 +1,409 @@
+{
+  "themes": [
+    {
+      "id": "travail",
+      "nom": "Travail et retraites"
+    },
+    {
+      "id": "economie",
+      "nom": "Finances publiques et impôts"
+    },
+    {
+      "id": "industrie",
+      "nom": "Industrie, commerce et agriculture"
+    },
+    {
+      "id": "vie",
+      "nom": "Logement, énergie et pouvoir d'achat"
+    },
+    {
+      "id": "services",
+      "nom": "Santé et éducation"
+    },
+    {
+      "id": "immigration",
+      "nom": "Immigration"
+    },
+    {
+      "id": "securite",
+      "nom": "Sécurité et justice"
+    },
+    {
+      "id": "societe",
+      "nom": "Société et libertés"
+    },
+    {
+      "id": "monde",
+      "nom": "Europe, défense et international"
+    },
+    {
+      "id": "environnement",
+      "nom": "Environnement"
+    },
+    {
+      "id": "democratie",
+      "nom": "Démocratie et institutions"
+    }
+  ],
+  "questions": [
+    {
+      "id": "smic",
+      "theme": "travail",
+      "titre": "Salaire minimum",
+      "a": "Le SMIC devrait continuer d'évoluer au rythme actuel, pour préserver l'emploi.",
+      "b": "Le SMIC devrait être nettement augmenté, pour améliorer le pouvoir d'achat."
+    },
+    {
+      "id": "indexsal",
+      "theme": "travail",
+      "titre": "Évolution des salaires",
+      "a": "Les salaires devraient être fixés par la négociation dans les entreprises et les branches, sans indexation automatique.",
+      "b": "Les salaires devraient être automatiquement indexés sur la hausse des prix."
+    },
+    {
+      "id": "temps",
+      "theme": "travail",
+      "titre": "Durée du travail",
+      "a": "La durée du travail devrait rester la même ou augmenter, pour produire davantage.",
+      "b": "La durée du travail devrait baisser sans perte de salaire, pour mieux partager l'emploi."
+    },
+    {
+      "id": "licen",
+      "theme": "travail",
+      "titre": "Licenciements",
+      "a": "Les entreprises devraient pouvoir licencier dans le cadre du droit actuel, pour s'adapter.",
+      "b": "Les licenciements devraient être interdits dans les entreprises qui font des bénéfices, pour protéger l'emploi."
+    },
+    {
+      "id": "chomage",
+      "theme": "travail",
+      "titre": "Assurance chômage",
+      "a": "L'assurance chômage devrait être plus protectrice : durées et montants d'indemnisation rétablis ou améliorés.",
+      "b": "Les règles de l'assurance chômage devraient être durcies (durées plus courtes, allocations plafonnées), pour inciter à reprendre un emploi."
+    },
+    {
+      "id": "rsa",
+      "theme": "travail",
+      "titre": "Minima sociaux",
+      "aide": "Le RSA est le principal minimum social pour les personnes sans revenu.",
+      "a": "Les minima sociaux devraient être revalorisés et versés sans contrepartie d'activité.",
+      "b": "Les minima sociaux devraient être conditionnés à une activité et plafonnés, pour que le travail rapporte toujours davantage."
+    },
+    {
+      "id": "r62",
+      "theme": "travail",
+      "titre": "Âge de départ à la retraite",
+      "aide": "Il est fixé à 64 ans depuis la réforme de 2023.",
+      "a": "L'âge de départ devrait rester à 64 ans ou être reculé, pour équilibrer le système.",
+      "b": "L'âge de départ devrait revenir à 62 ans ou moins, pour partir plus tôt."
+    },
+    {
+      "id": "capi",
+      "theme": "travail",
+      "titre": "Financement des retraites",
+      "a": "Les retraites devraient rester financées par les cotisations des actifs (répartition).",
+      "b": "Une part de chaque retraite devrait être obligatoirement épargnée et placée (capitalisation)."
+    },
+    {
+      "id": "depense",
+      "theme": "economie",
+      "titre": "Dépenses publiques",
+      "a": "L'État devrait maintenir ou augmenter ses dépenses, pour financer les services publics.",
+      "b": "L'État devrait réduire fortement ses dépenses, pour diminuer la dette."
+    },
+    {
+      "id": "fonct",
+      "theme": "economie",
+      "titre": "Agents publics",
+      "a": "Le nombre d'agents publics devrait être maintenu ou augmenté, pour renforcer les services.",
+      "b": "Le nombre d'agents publics devrait diminuer, pour alléger les dépenses."
+    },
+    {
+      "id": "impent",
+      "theme": "economie",
+      "titre": "Impôts des entreprises",
+      "a": "Les impôts et cotisations des entreprises devraient être maintenus, pour financer l'action publique.",
+      "b": "Les impôts et cotisations des entreprises devraient baisser fortement, pour soutenir l'activité."
+    },
+    {
+      "id": "isf",
+      "theme": "economie",
+      "titre": "Imposition du patrimoine",
+      "a": "La fiscalité du patrimoine devrait être maintenue ou allégée, pour encourager l'investissement.",
+      "b": "Les patrimoines les plus élevés devraient être davantage imposés, pour réduire les inégalités."
+    },
+    {
+      "id": "succ",
+      "theme": "economie",
+      "titre": "Héritage",
+      "a": "Les droits de succession devraient être maintenus, voire augmentés sur les plus gros héritages.",
+      "b": "Les droits de succession devraient être allégés, notamment entre parents et enfants."
+    },
+    {
+      "id": "nation",
+      "theme": "industrie",
+      "titre": "Secteurs stratégiques",
+      "a": "Des secteurs comme l'énergie, les autoroutes ou les banques peuvent être gérés par le privé, sous contrôle de l'État.",
+      "b": "L'État devrait reprendre le contrôle direct de secteurs comme l'énergie, les autoroutes ou les banques."
+    },
+    {
+      "id": "protec",
+      "theme": "industrie",
+      "titre": "Commerce international",
+      "a": "La France devrait continuer à commercer librement et à signer des accords de libre-échange.",
+      "b": "La France devrait protéger davantage sa production : droits de douane, refus de nouveaux accords."
+    },
+    {
+      "id": "prixagri",
+      "theme": "industrie",
+      "titre": "Revenus agricoles",
+      "a": "Les prix agricoles devraient rester fixés par le marché et la négociation entre producteurs et distributeurs.",
+      "b": "L'État devrait garantir aux agriculteurs des prix planchers couvrant leurs coûts de production."
+    },
+    {
+      "id": "ia",
+      "theme": "industrie",
+      "titre": "Intelligence artificielle",
+      "a": "Le développement de l'intelligence artificielle et des centres de données devrait être fortement encouragé, pour ne pas prendre de retard.",
+      "b": "Le développement de l'intelligence artificielle et des centres de données devrait être davantage encadré ou taxé, pour ses effets sur l'emploi, l'énergie et l'eau."
+    },
+    {
+      "id": "loyers",
+      "theme": "vie",
+      "titre": "Loyers",
+      "aide": "Aujourd'hui, l'encadrement des loyers existe dans certaines villes volontaires.",
+      "a": "Le contrôle des loyers devrait être supprimé, ou laissé au choix des villes, pour encourager l'offre de logements.",
+      "b": "Les loyers devraient être encadrés, voire gelés, sur tout le territoire."
+    },
+    {
+      "id": "taxener",
+      "theme": "vie",
+      "titre": "Taxes sur l'énergie",
+      "a": "Les taxes sur l'électricité, le gaz et les carburants devraient être maintenues, pour financer le budget et la transition.",
+      "b": "Les taxes sur l'électricité, le gaz et les carburants devraient baisser nettement, pour le pouvoir d'achat."
+    },
+    {
+      "id": "marchelec",
+      "theme": "vie",
+      "titre": "Prix de l'électricité",
+      "aide": "Le prix de l'électricité dépend en partie d'un marché commun aux pays européens.",
+      "a": "La France devrait rester dans le marché européen de l'électricité, en le réformant avec ses partenaires si besoin.",
+      "b": "La France devrait fixer elle-même ses prix de l'électricité, selon ses propres coûts de production, quitte à sortir du marché européen."
+    },
+    {
+      "id": "medecins",
+      "theme": "services",
+      "titre": "Accès aux médecins",
+      "a": "Les médecins devraient rester libres de s'installer où ils le souhaitent, avec des incitations dans les zones qui en manquent.",
+      "b": "L'installation des médecins devrait être régulée, ou des années d'exercice imposées dans les zones qui en manquent."
+    },
+    {
+      "id": "uniforme",
+      "theme": "services",
+      "titre": "Tenue à l'école",
+      "a": "La tenue des élèves devrait rester libre, dans le respect du règlement intérieur.",
+      "b": "Une tenue commune (uniforme) devrait être généralisée à l'école."
+    },
+    {
+      "id": "parcoursup",
+      "theme": "services",
+      "titre": "Accès à l'enseignement supérieur",
+      "aide": "Parcoursup est la plateforme nationale d'admission dans l'enseignement supérieur.",
+      "a": "La sélection à l'entrée de l'enseignement supérieur (Parcoursup) devrait être conservée, quitte à l'améliorer.",
+      "b": "Parcoursup devrait être supprimé, avec davantage de places pour que chaque bachelier accède à la filière de son choix."
+    },
+    {
+      "id": "immig",
+      "theme": "immigration",
+      "titre": "Niveau d'immigration",
+      "a": "L'immigration légale devrait rester à son niveau actuel, ou être facilitée là où l'économie en a besoin.",
+      "b": "L'immigration légale devrait être fortement réduite."
+    },
+    {
+      "id": "sol",
+      "theme": "immigration",
+      "titre": "Accès à la nationalité",
+      "aide": "Aujourd'hui, un enfant né en France de parents étrangers peut devenir français à sa majorité, sous conditions de résidence.",
+      "a": "Être né et avoir grandi en France devrait continuer de permettre de devenir français.",
+      "b": "Être né en France ne devrait plus suffire pour devenir français (fin du droit du sol)."
+    },
+    {
+      "id": "ame",
+      "theme": "immigration",
+      "titre": "Soins des étrangers sans titre de séjour",
+      "aide": "L'Aide médicale d'État prend en charge les soins des étrangers en situation irrégulière.",
+      "a": "L'Aide médicale d'État devrait être maintenue.",
+      "b": "L'Aide médicale d'État devrait être supprimée ou limitée aux urgences."
+    },
+    {
+      "id": "prefnat",
+      "theme": "immigration",
+      "titre": "Logement social et aides",
+      "a": "Les étrangers en situation régulière devraient avoir les mêmes droits que les Français.",
+      "b": "Les Français devraient être prioritaires sur les étrangers."
+    },
+    {
+      "id": "regul",
+      "theme": "immigration",
+      "titre": "Étrangers sans titre de séjour",
+      "a": "Les étrangers sans titre de séjour qui travaillent, étudient ou ont des enfants scolarisés devraient pouvoir être régularisés.",
+      "b": "Les régularisations d'étrangers entrés ou restés illégalement devraient être supprimées ou rester très exceptionnelles."
+    },
+    {
+      "id": "regroup",
+      "theme": "immigration",
+      "titre": "Regroupement familial",
+      "aide": "Le regroupement familial permet à un étranger installé en France de faire venir son conjoint et ses enfants.",
+      "a": "Le regroupement familial devrait être maintenu dans ses conditions actuelles, voire facilité.",
+      "b": "Le regroupement familial devrait être fortement restreint ou suspendu."
+    },
+    {
+      "id": "refimm",
+      "theme": "immigration",
+      "titre": "Décider de la politique migratoire",
+      "a": "Elle devrait être décidée par le Parlement et le gouvernement, comme les autres politiques.",
+      "b": "Elle devrait être soumise directement aux citoyens par référendum."
+    },
+    {
+      "id": "prisons",
+      "theme": "securite",
+      "titre": "Réponse aux délits et aux crimes",
+      "a": "La priorité devrait aller à la prévention, à la réinsertion et aux peines alternatives.",
+      "b": "La priorité devrait aller à des peines plus sévères et à davantage de places de prison."
+    },
+    {
+      "id": "mineurs",
+      "theme": "securite",
+      "titre": "Mineurs délinquants",
+      "a": "La justice des mineurs devrait rester distincte de celle des adultes et privilégier l'éducation.",
+      "b": "Les mineurs délinquants devraient être jugés plus vite et plus sévèrement, avec moins d'atténuation de peine liée à l'âge."
+    },
+    {
+      "id": "cannabis",
+      "theme": "societe",
+      "titre": "Cannabis",
+      "a": "Le cannabis devrait rester interdit.",
+      "b": "Le cannabis devrait être légalisé, avec une vente encadrée par l'État."
+    },
+    {
+      "id": "finvie",
+      "theme": "societe",
+      "titre": "Fin de vie",
+      "a": "La loi ne devrait pas autoriser l'aide active à mourir ; la priorité doit aller aux soins palliatifs.",
+      "b": "Un malade en fin de vie devrait pouvoir demander une aide active à mourir, sous conditions strictes."
+    },
+    {
+      "id": "surveil",
+      "theme": "societe",
+      "titre": "Surveillance de l'espace public",
+      "a": "La reconnaissance faciale devrait être interdite dans l'espace public, pour protéger les libertés.",
+      "b": "La police devrait pouvoir utiliser la reconnaissance faciale dans l'espace public, au moins dans certaines situations."
+    },
+    {
+      "id": "frexit",
+      "theme": "monde",
+      "titre": "Union européenne",
+      "a": "La France devrait rester membre de l'Union européenne.",
+      "b": "La France devrait quitter l'Union européenne, ou consulter les Français sur une sortie."
+    },
+    {
+      "id": "eurofed",
+      "theme": "monde",
+      "titre": "Avenir de l'Europe",
+      "a": "Les États devraient garder la main et l'Union européenne avoir moins de pouvoirs.",
+      "b": "L'Union européenne devrait être plus intégrée : défense commune, emprunt commun, décisions à la majorité."
+    },
+    {
+      "id": "otan",
+      "theme": "monde",
+      "titre": "OTAN",
+      "a": "La France devrait rester pleinement membre de l'OTAN.",
+      "b": "La France devrait quitter l'OTAN, ou au moins son commandement militaire intégré."
+    },
+    {
+      "id": "ukraine",
+      "theme": "monde",
+      "titre": "Guerre en Ukraine",
+      "a": "La France devrait réduire son aide militaire et pousser avant tout à une négociation.",
+      "b": "La France devrait maintenir ou renforcer son aide militaire à l'Ukraine."
+    },
+    {
+      "id": "defense",
+      "theme": "monde",
+      "titre": "Budget des armées",
+      "a": "Le budget des armées devrait rester proche de son niveau actuel.",
+      "b": "Le budget des armées devrait atteindre 3 % de la richesse nationale ou plus."
+    },
+    {
+      "id": "nucle",
+      "theme": "environnement",
+      "titre": "Nucléaire",
+      "a": "La France devrait réduire progressivement la part du nucléaire.",
+      "b": "La France devrait construire de nouveaux réacteurs nucléaires."
+    },
+    {
+      "id": "enr",
+      "theme": "environnement",
+      "titre": "Éolien et solaire",
+      "a": "L'éolien et le solaire devraient être limités, en raison de leur coût et de leur impact sur les paysages.",
+      "b": "L'éolien et le solaire devraient être développés massivement."
+    },
+    {
+      "id": "taxeco",
+      "theme": "environnement",
+      "titre": "Fiscalité écologique",
+      "a": "Les taxes sur les activités polluantes ne devraient pas augmenter, pour préserver le pouvoir d'achat.",
+      "b": "Les activités les plus polluantes devraient être davantage taxées, pour réduire les émissions."
+    },
+    {
+      "id": "pesti",
+      "theme": "environnement",
+      "titre": "Pesticides",
+      "a": "Les pesticides autorisés devraient le rester tant qu'il n'existe pas d'alternative pour les agriculteurs.",
+      "b": "Le glyphosate devrait être interdit et l'agriculture sortir des pesticides de synthèse."
+    },
+    {
+      "id": "zfe",
+      "theme": "environnement",
+      "titre": "Circulation dans les grandes villes",
+      "aide": "Les zones à faibles émissions (ZFE) limitent l'accès des véhicules les plus polluants à certaines agglomérations.",
+      "a": "Les zones à faibles émissions devraient être maintenues, pour réduire la pollution de l'air.",
+      "b": "Les zones à faibles émissions devraient être supprimées ou suspendues, car elles pénalisent les ménages qui ne peuvent pas changer de véhicule."
+    },
+    {
+      "id": "vierep",
+      "theme": "democratie",
+      "titre": "Constitution",
+      "a": "La Constitution actuelle devrait être conservée, quitte à la modifier sur certains points.",
+      "b": "Une nouvelle Constitution devrait être rédigée."
+    },
+    {
+      "id": "ric",
+      "theme": "democratie",
+      "titre": "Référendum",
+      "a": "Les référendums devraient rester à l'initiative du président ou des parlementaires, comme aujourd'hui.",
+      "b": "Les citoyens devraient pouvoir déclencher eux-mêmes un référendum, par pétition."
+    },
+    {
+      "id": "propor",
+      "theme": "democratie",
+      "titre": "Élection des députés",
+      "a": "Les députés devraient rester élus au scrutin majoritaire, un par circonscription.",
+      "b": "Les députés devraient être élus à la proportionnelle, au moins en partie."
+    },
+    {
+      "id": "voteblanc",
+      "theme": "democratie",
+      "titre": "Vote blanc",
+      "a": "Les votes blancs devraient continuer à être comptés à part, sans effet sur le résultat.",
+      "b": "Le vote blanc devrait être reconnu comme un suffrage exprimé."
+    },
+    {
+      "id": "nbparl",
+      "theme": "democratie",
+      "titre": "Nombre de parlementaires",
+      "a": "Le nombre de députés et de sénateurs devrait être maintenu, pour bien représenter les territoires.",
+      "b": "Le nombre de parlementaires devrait être réduit."
+    }
+  ]
+}

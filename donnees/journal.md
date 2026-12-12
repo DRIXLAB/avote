@@ -1,0 +1,38 @@
+# Journal des mises à jour des données
+
+Ajouter les entrées les plus récentes en haut.
+
+## 12 décembre 2026 — Version 3
+
+- **Nouveau format.**
+  - Les données sont réparties en un fichier par candidat, avec pour chaque position son statut, sa source et une note.
+  - `app/data.js` est désormais généré par `scripts/construire.js`.
+- **Questions.**
+  - Le questionnaire passe de 7 à 11 thèmes et de 32 à 50 questions.
+  - Les 18 nouvelles questions sont : indexation des salaires, assurance chômage, minima sociaux, revenus agricoles, intelligence artificielle, loyers, taxes sur l'énergie, prix de l'électricité, accès aux médecins, tenue à l'école, accès à l'enseignement supérieur, étrangers sans titre de séjour, regroupement familial, mineurs délinquants, surveillance de l'espace public, zones à faibles émissions, vote blanc et nombre de parlementaires.
+- **Sources.**
+  - Les sites de campagne ont fait l'objet d'une nouvelle passe : 18 sites lus (environ 700 pages).
+  - 243 positions ont été ajoutées ou précisées, dont la plupart avec un lien vers la page source.
+  - Corrections notables :
+    - Philippe : immigration légale divisée par deux ;
+    - Attal : refus du traité Mercosur ;
+    - Polony : référendum d'initiative citoyenne, plan immigration, peines planchers ;
+    - Asselineau : programme de l'UPR en ligne (retraite par répartition, renationalisations, glyphosate).
+- **Calcul.**
+  - Une position inconnue compte désormais pour 50 % (neutre), au lieu d'être écartée puis compensée par un lissage.
+  - Chaque candidat affiche sa couverture, c'est-à-dire la part de vos réponses où sa position est connue, et un niveau de fiabilité.
+  - Sous 40 % de couverture, le candidat est présenté à part, hors classement.
+  - Les positions déduites peuvent être exclues du calcul.
+- **Sites non consultés.**
+  - Le site de Marine Tondelier n'a pas pu être lu.
+  - Le site de Delphine Batho a refusé l'accès automatisé.
+  - Les sites de Florian Philippot (les-patriotes.fr), de Francis Lalanne et la page programme de Dominique de Villepin (lafrancehumaniste.fr) n'étaient pas accessibles depuis l'environnement de recherche.
+  - Leurs positions restent celles de la recherche initiale (presse).
+
+## 12 décembre 2026 — Version 2
+
+- Les questions ont été réécrites en paires de propositions neutres et regroupées en 7 thèmes.
+
+## 12 décembre 2026 — Version 1
+
+- Première recherche à partir de la presse et des sites de campagne : 32 questions, 22 candidats.
