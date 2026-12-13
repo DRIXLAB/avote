@@ -8,7 +8,7 @@ Questionnaire en ligne pour comparer ses opinions aux positions des candidats à
 |---|---|
 | `candidats_presidentielle_2027.csv` | Liste des candidats et liens vers leurs sites de campagne |
 | `SYNTHESE.md` | Synthèse des thèmes de campagne, candidat par candidat, avec les sources |
-| `donnees/questions.json` | Les 11 thèmes et 50 questions |
+| `donnees/questions.json` | Les 11 thèmes et 52 questions |
 | `donnees/candidats/*.json` | Un fichier par candidat : résumé et positions, chacune avec son statut, sa source et une note |
 | `donnees/LISEZMOI.md` | Guide pour mettre à jour les données au fil de la campagne |
 | `donnees/journal.md` | Historique des mises à jour |

@@ -258,11 +258,31 @@
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
-    "nbparl": {
-      "valeur": 2,
+    "capital": {
+      "valeur": -2,
       "statut": "sourcee",
       "source": "https://attalpresident.fr/programme",
-      "note": "Le nombre de parlementaires serait réduit."
+      "note": "Le programme met en avant « la flat tax et la suppression de l'ISF, qui ont restauré l'attractivité » du pays. (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "college": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme",
+      "note": "Veut « rétablir les groupes de niveau dès 2027 et les généraliser pour les mathématiques et le français au collège », sans supprimer le collège unique. (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de ses propositions pénales (comparution immédiate des mineurs récidivistes, perpétuité réelle pour certains crimes) ; pas de mention explicite des peines planchers.",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de la ligne pro-européenne de Renaissance ; pas de mesure 2027 explicite trouvée.",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

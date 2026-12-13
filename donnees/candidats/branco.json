@@ -193,6 +193,18 @@
       "source": "https://ruches.org/le-projet",
       "note": "Critique de la politique ayant « favoris[é] les énergies intermittentes » au détriment du nucléaire. (site lu le 12/12/2026).",
       "date": "2026-12-12"
+    },
+    "college": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de sa proposition d'une sélection à l'entrée au lycée conditionnée au brevet ; pas de position trouvée sur le collège unique lui-même.",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de sa proposition de « fin du modèle Badinter : peines réelles, exécution des peines courtes » ; pas de mention explicite des peines planchers.",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

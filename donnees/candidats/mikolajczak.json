@@ -40,13 +40,6 @@
       "note": "Députés élus à la proportionnelle avec ancrage territorial (scrutin mixte) (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
-    "voteblanc": {
-      "valeur": 2,
-      "statut": "sourcee",
-      "source": "https://parti-equinoxe.fr/programme-2027/",
-      "note": "Vote blanc pris en compte dans la composition de l'Assemblée nationale (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
-      "date": "2026-12-12"
-    },
     "chomage": {
       "valeur": 1,
       "statut": "sourcee",
@@ -109,6 +102,19 @@
       "source": "https://parti-equinoxe.fr/contre-budget-2027/",
       "note": "Refus de reprendre les 0,2 milliard d'économies prévues par le Gouvernement « sur l'aide médicale de l'État » (site lu le 12/12/2026).",
       "date": "2026-12-12"
+    },
+    "capital": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "Garde un taux forfaitaire mais le relève : « le prélèvement forfaitaire monte à 35% sur les dividendes exceptionnellement élevés » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne fédéraliste européenne d'Équinoxe ; pas de mesure explicite trouvée.",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

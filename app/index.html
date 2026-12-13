@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A voté — présidentielle 2027</title>
   <meta name="claude:search" content="Questionnaire interactif qui compare vos opinions aux positions des candidats à l'élection présidentielle française de 2027. Pour chaque sujet, on se situe entre deux propositions sur une échelle de cinq points, puis on obtient la liste des candidats classés par score de proximité, avec le détail par thème. Proche d'une boussole électorale ou d'un test politique.">
-  <meta name="description" content="Situez-vous sur 50 sujets et découvrez quels candidats à la présidentielle 2027 sont les plus proches de vos idées.">
+  <meta name="description" content="Situez-vous sur 52 sujets et découvrez quels candidats à la présidentielle 2027 sont les plus proches de vos idées.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
@@ -31,7 +31,7 @@
         <div class="hero-texte">
           <p class="surtitre">Présidentielle 2027</p>
           <h1>Quels candidats pensent comme vous&nbsp;?</h1>
-          <p class="chapo">Situez-vous entre deux propositions sur <strong data-nb-questions>50</strong> sujets. A voté compare vos réponses aux programmes des <strong data-nb-candidats>36</strong> candidats déclarés et vous donne un score de proximité pour chacun.</p>
+          <p class="chapo">Situez-vous entre deux propositions sur <strong data-nb-questions>52</strong> sujets. A voté compare vos réponses aux programmes des <strong data-nb-candidats>35</strong> candidats déclarés et vous donne un score de proximité pour chacun.</p>
           <div class="actions">
             <button class="btn principal grand" id="btn-commencer">Commencer le questionnaire</button>
             <button class="btn clair grand" id="btn-reprendre" hidden>Reprendre</button>
@@ -194,7 +194,7 @@
         <h2>Le contexte de chaque question</h2>
         <p>Sous chaque question, « Comprendre le sujet » rappelle la situation actuelle (loi en vigueur, chiffres publics, réformes récentes) puis résume, en une phrase de longueur comparable, l'argument principal des défenseurs de chaque proposition. Les chiffres proviennent des statistiques publiques (INSEE, ministères, Conseil d'orientation des retraites, Santé publique France…) et sont arrondis ; ils peuvent avoir évolué depuis le relevé. Ces textes n'évaluent pas les propositions et ne disent pas laquelle choisir. Une erreur ou un oubli se corrige dans <code>donnees/questions.json</code>.</p>
         <h2>Qui figure dans l'outil ?</h2>
-        <p>La liste suit le recensement des candidatures déclarées publié par <a href="https://hemicycle-france.fr/presidentielle-2027/candidats-declares" target="_blank" rel="noopener noreferrer">Hémicycle</a>, à partir de la presse (LCP, franceinfo, Public Sénat). Les retraits annoncés depuis sont pris en compte (Karim Bouamrane, rallié à Raphaël Glucksmann le 3 décembre 2026). Les personnalités seulement pressenties n'y figurent pas ; Marine Tondelier y figure en attendant le résultat du vote des adhérents des Écologistes. La liste officielle sera arrêtée par le Conseil constitutionnel au printemps 2027, après le dépôt des 500 parrainages. Pour les candidats sans programme publié, aucune position n'est renseignée : leur score reste neutre et ils sont signalés comme insuffisamment documentés.</p>
+        <p>La liste suit le recensement des candidatures déclarées publié par <a href="https://hemicycle-france.fr/presidentielle-2027/candidats-declares" target="_blank" rel="noopener noreferrer">Hémicycle</a>, à partir de la presse (LCP, franceinfo, Public Sénat). Les retraits annoncés depuis sont pris en compte : Karim Bouamrane, rallié à Raphaël Glucksmann le 3 décembre 2026, et Marine Tondelier, qui s'est retirée le 13 décembre 2026 après l'approbation par les adhérents des Écologistes d'un accord avec La France insoumise. Les personnalités seulement pressenties n'y figurent pas. La liste officielle sera arrêtée par le Conseil constitutionnel au printemps 2027, après le dépôt des 500 parrainages. Pour les candidats sans programme publié, aucune position n'est renseignée : leur score reste neutre et ils sont signalés comme insuffisamment documentés.</p>
         <h2>D'où viennent les positions des candidats ?</h2>
         <p>Les positions ont été relevées en dernier lieu le <span data-maj></span>, d'abord sur les sites de campagne (programmes, pages de mesures, discours), puis dans la presse nationale quand un site ne disait rien. Chaque position est :</p>
         <ul>

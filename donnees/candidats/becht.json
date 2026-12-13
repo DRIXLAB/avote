@@ -110,13 +110,6 @@
       "source": "https://becht2027.fr/projet-france/le-livre/",
       "note": "Référendum d'initiative citoyenne sur tout sujet de l'article 34, à partir des signatures de 2 % du corps électoral (texte relevé via votons-2027.fr)",
       "date": "2026-12-12"
-    },
-    "voteblanc": {
-      "valeur": 2,
-      "statut": "sourcee",
-      "source": "https://becht2027.fr/projet-france/le-livre/",
-      "note": "Vote blanc reconnu : s'il atteint la moitié des votants, l'élection est annulée et rejouée (texte relevé via votons-2027.fr)",
-      "date": "2026-12-12"
     }
   }
 }

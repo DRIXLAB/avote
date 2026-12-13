@@ -258,6 +258,27 @@
       "valeur": -2,
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capital": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "Propose l'extension du taux forfaitaire : « Mise en place du prélèvement forfaitaire unique sur les revenus de la location longue durée » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Mettre en place des peines planchers pour les infractions les plus graves » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/actualites/a-barcelone-edouard-philippe-defend-une-europe-plus-forte-pour-proteger-les-francais",
+      "note": "Pour lui, refuser d'appliquer la partie du droit européen qui gêne, c'est « casser le contrat qui nous lie à nos partenaires européens » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

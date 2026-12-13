@@ -210,7 +210,7 @@
       "b": "Les patrimoines les plus élevés devraient être davantage imposés, pour réduire les inégalités.",
       "axe": "eco",
       "sens": -1,
-      "contexte": "L'impôt de solidarité sur la fortune (ISF) a été remplacé en 2018 par l'impôt sur la fortune immobilière (IFI), qui ne porte que sur l'immobilier au-delà de 1,3 million d'euros. Les revenus du capital sont imposés au taux forfaitaire de 30 % (« flat tax »). Une taxe minimale de 2 % sur les patrimoines de plus de 100 millions d'euros (« taxe Zucman ») a été débattue au Parlement en 2025 sans être adoptée.",
+      "contexte": "L'impôt de solidarité sur la fortune (ISF) a été remplacé en 2018 par l'impôt sur la fortune immobilière (IFI), qui ne porte que sur l'immobilier au-delà de 1,3 million d'euros. Une taxe minimale de 2 % sur les patrimoines de plus de 100 millions d'euros (« taxe Zucman ») a été débattue au Parlement en 2025 sans être adoptée.",
       "arguments": {
         "a": "Taxer davantage le patrimoine pousse des contribuables et des capitaux à partir, et pénalise l'investissement dans les entreprises.",
         "b": "Les plus grandes fortunes paient proportionnellement peu d'impôt ; les taxer davantage réduirait les inégalités et rapporterait des recettes."
@@ -228,6 +228,21 @@
       "arguments": {
         "a": "L'héritage creuse les inégalités entre ceux qui reçoivent beaucoup et les autres ; mieux imposer les gros héritages financerait l'égalité des chances.",
         "b": "Transmettre à ses enfants le fruit d'une vie de travail, déjà imposé, est légitime ; des droits plus faibles aideraient les familles et la transmission des entreprises."
+      }
+    },
+    {
+      "id": "capital",
+      "theme": "economie",
+      "titre": "Imposition des revenus du capital",
+      "aide": "Les revenus du capital sont les dividendes, intérêts et plus-values tirés d'un placement.",
+      "a": "Les revenus du capital devraient rester imposés à un taux forfaitaire unique, voire allégé, pour encourager l'investissement.",
+      "b": "Les revenus du capital devraient être imposés comme les salaires, au barème progressif, en supprimant le taux forfaitaire.",
+      "axe": "eco",
+      "sens": -1,
+      "contexte": "Depuis 2018, les dividendes, intérêts et plus-values sont soumis par défaut à un prélèvement forfaitaire unique (PFU, ou « flat tax ») d'environ 30 %, qui regroupe l'impôt sur le revenu et les prélèvements sociaux ; le contribuable peut opter pour le barème progressif s'il y gagne. Les salaires, eux, sont imposés au barème progressif. Le PFU a remplacé une imposition au barème, et ses effets sur l'investissement et sur la distribution de dividendes font l'objet d'évaluations divergentes.",
+      "arguments": {
+        "a": "Un taux unique et prévisible rend la France plus attractive pour les capitaux et encourage l'investissement dans les entreprises ; ces revenus ont souvent déjà été taxés via l'impôt sur les sociétés.",
+        "b": "Il est injuste qu'un euro de dividende soit souvent moins imposé qu'un euro de salaire pour les hauts revenus ; le barème progressif rétablirait l'égalité devant l'impôt et des recettes."
       }
     },
     {
@@ -362,6 +377,20 @@
       }
     },
     {
+      "id": "college",
+      "theme": "services",
+      "titre": "Organisation du collège",
+      "a": "Tous les élèves devraient suivre le même parcours au collège (collège unique), avec un soutien renforcé pour ceux qui ont des difficultés.",
+      "b": "Les élèves devraient être répartis selon leur niveau au collège, voire orientés vers des parcours différents (fin du collège unique).",
+      "axe": "soc",
+      "sens": 1,
+      "contexte": "Depuis la réforme Haby de 1975, tous les élèves suivent les mêmes enseignements de la 6e à la 3e : c'est le « collège unique ». En 2024, des groupes de niveau (appelés ensuite « groupes de besoins ») ont été introduits en français et en mathématiques en 6e et 5e ; leur mise en œuvre est restée partielle et contestée. Les évaluations internationales placent la France parmi les pays où l'origine sociale pèse le plus sur les résultats scolaires.",
+      "arguments": {
+        "a": "Un tronc commun pour tous retarde le tri social et laisse à chaque élève le temps de progresser ; séparer tôt les élèves enferme les plus fragiles dans des filières de relégation.",
+        "b": "Des classes trop hétérogènes empêchent les élèves en difficulté comme les plus avancés de progresser ; regrouper par niveau ou diversifier les parcours permet d'adapter l'enseignement."
+      }
+    },
+    {
       "id": "immig",
       "theme": "immigration",
       "titre": "Niveau d'immigration",
@@ -486,6 +515,20 @@
       "arguments": {
         "a": "Un adolescent est encore en construction ; une réponse éducative adaptée évite d'ancrer des jeunes dans la délinquance, et ce principe a valeur constitutionnelle.",
         "b": "Certains mineurs commettent des actes graves ; une réponse plus rapide et plus ferme protégerait les victimes et rendrait la sanction plus lisible."
+      }
+    },
+    {
+      "id": "planchers",
+      "theme": "securite",
+      "titre": "Peines minimales",
+      "a": "Le juge devrait rester libre de fixer la peine selon les faits et la personnalité de l'auteur, sans minimum imposé par la loi.",
+      "b": "Des peines minimales obligatoires (« peines planchers ») devraient être instaurées, au moins pour les récidivistes ou les infractions graves.",
+      "axe": "soc",
+      "sens": 1,
+      "contexte": "Des peines planchers pour les récidivistes ont existé en France de 2007 à 2014 : le juge devait prononcer une peine minimale, sauf décision motivée. Elles ont été supprimées en 2014. Le principe constitutionnel d'individualisation des peines impose de laisser au juge une marge d'appréciation, ce qui limite la possibilité de peines strictement automatiques sans révision de la Constitution. Leur effet sur la récidive est discuté.",
+      "arguments": {
+        "a": "Le juge connaît le dossier et doit pouvoir adapter la peine ; des minimums automatiques remplissent des prisons déjà surpeuplées sans effet démontré sur la récidive.",
+        "b": "Une peine minimale connue d'avance est dissuasive et garantit une réponse ferme et égale sur tout le territoire, notamment face à la récidive."
       }
     },
     {
@@ -696,27 +739,18 @@
       }
     },
     {
-      "id": "voteblanc",
+      "id": "cedh",
       "theme": "democratie",
-      "titre": "Vote blanc",
-      "a": "Les votes blancs devraient continuer à être comptés à part, sans effet sur le résultat.",
-      "b": "Le vote blanc devrait être reconnu comme un suffrage exprimé.",
-      "contexte": "Depuis 2014, les votes blancs sont comptés séparément des votes nuls, mais ils ne sont pas inclus dans les suffrages exprimés et n'ont pas d'effet sur le résultat. Les reconnaître pourrait, selon les modalités, empêcher l'élection d'un candidat ou imposer un nouveau scrutin.",
+      "titre": "Droit national et droit européen",
+      "aide": "La CEDH est la Convention européenne des droits de l'homme, appliquée par la Cour de Strasbourg (Conseil de l'Europe, distinct de l'Union européenne).",
+      "a": "Les traités européens et la Convention européenne des droits de l'homme devraient continuer à primer sur la loi française, comme aujourd'hui.",
+      "b": "La loi française devrait pouvoir primer sur le droit européen et la Convention européenne des droits de l'homme, notamment en matière d'immigration et de sécurité.",
+      "axe": "soc",
+      "sens": 1,
+      "contexte": "Selon l'article 55 de la Constitution, les traités ratifiés ont une autorité supérieure aux lois ; les juges français écartent donc une loi contraire au droit de l'Union européenne ou à la Convention européenne des droits de l'homme, la Constitution restant au sommet de l'ordre juridique interne. Des décisions européennes ont par exemple limité certaines expulsions ou certains fichiers de police. Faire primer la loi nationale supposerait de réviser la Constitution et pourrait placer la France en contradiction avec ses engagements européens. En 2025, neuf États européens, dont l'Italie et le Danemark, ont demandé une réinterprétation de la Convention en matière d'expulsion.",
       "arguments": {
-        "a": "Compter le vote blanc comme exprimé pourrait empêcher toute élection d'aboutir et bloquer les institutions.",
-        "b": "Reconnaître le vote blanc donnerait une voix aux électeurs qui ne se retrouvent dans aucun candidat et inciterait à mieux voter plutôt qu'à s'abstenir."
-      }
-    },
-    {
-      "id": "nbparl",
-      "theme": "democratie",
-      "titre": "Nombre de parlementaires",
-      "a": "Le nombre de députés et de sénateurs devrait être maintenu, pour bien représenter les territoires.",
-      "b": "Le nombre de parlementaires devrait être réduit.",
-      "contexte": "Le Parlement compte 577 députés et 348 sénateurs. Une réduction d'environ un quart à un tiers de leur nombre a été proposée en 2018 et 2019, puis abandonnée. Rapporté à la population, la France compte un nombre de parlementaires comparable à celui de ses voisins.",
-      "arguments": {
-        "a": "Moins de parlementaires, ce serait des circonscriptions plus grandes et moins de lien avec les territoires, surtout ruraux, et moins de contre-pouvoir.",
-        "b": "Réduire le nombre de parlementaires ferait des économies et rendrait le Parlement plus efficace."
+        "a": "Les engagements européens protègent les droits fondamentaux face aux majorités du moment et sont la condition du fonctionnement de l'Union ; les écarter isolerait la France.",
+        "b": "Des juges européens étendent leurs interprétations au-delà de ce que la France a signé et bloquent des choix démocratiques ; le dernier mot devrait revenir au peuple et à ses représentants."
       }
     }
   ]

@@ -43,15 +43,17 @@
     },
     "capi": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+      "note": "Brochure de l'été 2026 : dénonce « la mise en place d'un système par capitalisation » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "depense": {
       "valeur": -2,
-      "statut": "deduite",
-      "source": "https://votons-2027.fr/",
-      "note": "Budget et dette payés par les profits patronaux, embauches massives dans les services publics Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+      "note": "Brochure de l'été 2026 opposée aux politiques d'austérité. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "fonct": {
       "valeur": -2,
@@ -103,10 +105,10 @@
     },
     "immig": {
       "valeur": -2,
-      "statut": "deduite",
-      "source": "https://votons-2027.fr/",
-      "note": "Liberté de circulation et d'installation Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+      "note": "Défend la « liberté de circulation et d'installation » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "sol": {
       "valeur": -2,
@@ -125,10 +127,10 @@
     },
     "regul": {
       "valeur": -2,
-      "statut": "deduite",
-      "source": "https://votons-2027.fr/",
-      "note": "Régularisation de tous les sans-papiers Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+      "note": "« Régularisation de tous les sans-papiers » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "regroup": {
       "valeur": -2,
@@ -185,6 +187,12 @@
       "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
       "note": "« Les budgets militaires et les profits des marchands d'armes explosent » ; « ne nous laissons pas embrigader » (dépliant de campagne, lu le 12/12/2026).",
       "date": "2026-12-12"
+    },
+    "capital": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne de Lutte ouvrière (imposition des profits et des grandes fortunes) ; pas de mesure 2027 précise trouvée sur la flat tax.",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

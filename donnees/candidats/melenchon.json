@@ -3,7 +3,7 @@
   "nom": "Jean-Luc Mélenchon",
   "parti": "La France insoumise",
   "site": "https://melenchon2027.fr/",
-  "resume": "« L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
+  "resume": "Soutenu par Les Écologistes depuis l'accord de coalition approuvé par leurs adhérents le 13 décembre 2026 (retrait de Marine Tondelier) et par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
   "positions": {
     "smic": {
       "valeur": 2,
@@ -302,11 +302,31 @@
       "note": "« Élire l'Assemblée nationale au scrutin proportionnel » (citation relevée via hemicycle-france.fr, 13/12/2026).",
       "date": "2026-12-13"
     },
-    "voteblanc": {
+    "capital": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
-      "note": "Reconnaître le vote blanc, vote obligatoire."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Supprimer la flat tax et imposer les revenus du capital comme ceux du travail » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "college": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de l'opposition de LFI aux groupes de niveau du « choc des savoirs » ; pas de mesure 2027 explicite trouvée.",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": -2,
+      "statut": "deduite",
+      "note": "Déduit de l'opposition constante de LFI aux peines planchers ; pas de mesure 2027 explicite trouvée.",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": 0,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "Position mixte : défend la non-application ciblée de règles européennes jugées contraires au progrès social (« refuser l'application » de plans de dérégulation), sans remettre en cause la CEDH. (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

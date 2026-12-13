@@ -245,10 +245,26 @@
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
-    "nbparl": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    "college": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/",
+      "note": "« fin du collège unique, examens exigeants à chaque cycle » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/",
+      "note": "« Peines plancher et loi anti-casseurs » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+      "note": "Programme Reconquête (européennes 2024) : « Modifier l'article 55 de notre Constitution pour sanctuariser la primauté du droit national sur le droit européen » et « quitter la CEDH » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-12"

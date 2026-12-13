@@ -234,6 +234,24 @@
       "valeur": 2,
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    },
+    "capital": {
+      "valeur": 2,
+      "statut": "deduite",
+      "note": "Déduit de la ligne constante du PCF, qui demande d'imposer les revenus du capital au même barème que ceux du travail ; pas de source 2027 trouvée.",
+      "date": "2026-12-13"
+    },
+    "college": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de l'opposition du PCF aux groupes de niveau ; pas de mesure 2027 explicite trouvée.",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de l'opposition du PCF aux peines planchers ; pas de mesure 2027 explicite trouvée.",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

@@ -84,6 +84,20 @@
       "statut": "sourcee",
       "source": "https://www.npolony.fr/projet/mesures",
       "note": "RIC sur le modèle suisse (mesure 9)."
+    },
+    "college": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/cahier/probleme/3",
+      "note": "« Supprimer le collège unique » ; « groupes de niveau dans toutes les matières » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet",
+      "note": "« Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation » pour certaines violences. (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-12"

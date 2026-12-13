@@ -215,7 +215,7 @@ window.AVOTE_DATA = {
    "b": "Les patrimoines les plus élevés devraient être davantage imposés, pour réduire les inégalités.",
    "axe": "eco",
    "sens": -1,
-   "contexte": "L'impôt de solidarité sur la fortune (ISF) a été remplacé en 2018 par l'impôt sur la fortune immobilière (IFI), qui ne porte que sur l'immobilier au-delà de 1,3 million d'euros. Les revenus du capital sont imposés au taux forfaitaire de 30 % (« flat tax »). Une taxe minimale de 2 % sur les patrimoines de plus de 100 millions d'euros (« taxe Zucman ») a été débattue au Parlement en 2025 sans être adoptée.",
+   "contexte": "L'impôt de solidarité sur la fortune (ISF) a été remplacé en 2018 par l'impôt sur la fortune immobilière (IFI), qui ne porte que sur l'immobilier au-delà de 1,3 million d'euros. Une taxe minimale de 2 % sur les patrimoines de plus de 100 millions d'euros (« taxe Zucman ») a été débattue au Parlement en 2025 sans être adoptée.",
    "arguments": {
     "a": "Taxer davantage le patrimoine pousse des contribuables et des capitaux à partir, et pénalise l'investissement dans les entreprises.",
     "b": "Les plus grandes fortunes paient proportionnellement peu d'impôt ; les taxer davantage réduirait les inégalités et rapporterait des recettes."
@@ -233,6 +233,21 @@ window.AVOTE_DATA = {
    "arguments": {
     "a": "L'héritage creuse les inégalités entre ceux qui reçoivent beaucoup et les autres ; mieux imposer les gros héritages financerait l'égalité des chances.",
     "b": "Transmettre à ses enfants le fruit d'une vie de travail, déjà imposé, est légitime ; des droits plus faibles aideraient les familles et la transmission des entreprises."
+   }
+  },
+  {
+   "id": "capital",
+   "theme": "economie",
+   "titre": "Imposition des revenus du capital",
+   "aide": "Les revenus du capital sont les dividendes, intérêts et plus-values tirés d'un placement.",
+   "a": "Les revenus du capital devraient rester imposés à un taux forfaitaire unique, voire allégé, pour encourager l'investissement.",
+   "b": "Les revenus du capital devraient être imposés comme les salaires, au barème progressif, en supprimant le taux forfaitaire.",
+   "axe": "eco",
+   "sens": -1,
+   "contexte": "Depuis 2018, les dividendes, intérêts et plus-values sont soumis par défaut à un prélèvement forfaitaire unique (PFU, ou « flat tax ») d'environ 30 %, qui regroupe l'impôt sur le revenu et les prélèvements sociaux ; le contribuable peut opter pour le barème progressif s'il y gagne. Les salaires, eux, sont imposés au barème progressif. Le PFU a remplacé une imposition au barème, et ses effets sur l'investissement et sur la distribution de dividendes font l'objet d'évaluations divergentes.",
+   "arguments": {
+    "a": "Un taux unique et prévisible rend la France plus attractive pour les capitaux et encourage l'investissement dans les entreprises ; ces revenus ont souvent déjà été taxés via l'impôt sur les sociétés.",
+    "b": "Il est injuste qu'un euro de dividende soit souvent moins imposé qu'un euro de salaire pour les hauts revenus ; le barème progressif rétablirait l'égalité devant l'impôt et des recettes."
    }
   },
   {
@@ -367,6 +382,20 @@ window.AVOTE_DATA = {
    }
   },
   {
+   "id": "college",
+   "theme": "services",
+   "titre": "Organisation du collège",
+   "a": "Tous les élèves devraient suivre le même parcours au collège (collège unique), avec un soutien renforcé pour ceux qui ont des difficultés.",
+   "b": "Les élèves devraient être répartis selon leur niveau au collège, voire orientés vers des parcours différents (fin du collège unique).",
+   "axe": "soc",
+   "sens": 1,
+   "contexte": "Depuis la réforme Haby de 1975, tous les élèves suivent les mêmes enseignements de la 6e à la 3e : c'est le « collège unique ». En 2024, des groupes de niveau (appelés ensuite « groupes de besoins ») ont été introduits en français et en mathématiques en 6e et 5e ; leur mise en œuvre est restée partielle et contestée. Les évaluations internationales placent la France parmi les pays où l'origine sociale pèse le plus sur les résultats scolaires.",
+   "arguments": {
+    "a": "Un tronc commun pour tous retarde le tri social et laisse à chaque élève le temps de progresser ; séparer tôt les élèves enferme les plus fragiles dans des filières de relégation.",
+    "b": "Des classes trop hétérogènes empêchent les élèves en difficulté comme les plus avancés de progresser ; regrouper par niveau ou diversifier les parcours permet d'adapter l'enseignement."
+   }
+  },
+  {
    "id": "immig",
    "theme": "immigration",
    "titre": "Niveau d'immigration",
@@ -491,6 +520,20 @@ window.AVOTE_DATA = {
    "arguments": {
     "a": "Un adolescent est encore en construction ; une réponse éducative adaptée évite d'ancrer des jeunes dans la délinquance, et ce principe a valeur constitutionnelle.",
     "b": "Certains mineurs commettent des actes graves ; une réponse plus rapide et plus ferme protégerait les victimes et rendrait la sanction plus lisible."
+   }
+  },
+  {
+   "id": "planchers",
+   "theme": "securite",
+   "titre": "Peines minimales",
+   "a": "Le juge devrait rester libre de fixer la peine selon les faits et la personnalité de l'auteur, sans minimum imposé par la loi.",
+   "b": "Des peines minimales obligatoires (« peines planchers ») devraient être instaurées, au moins pour les récidivistes ou les infractions graves.",
+   "axe": "soc",
+   "sens": 1,
+   "contexte": "Des peines planchers pour les récidivistes ont existé en France de 2007 à 2014 : le juge devait prononcer une peine minimale, sauf décision motivée. Elles ont été supprimées en 2014. Le principe constitutionnel d'individualisation des peines impose de laisser au juge une marge d'appréciation, ce qui limite la possibilité de peines strictement automatiques sans révision de la Constitution. Leur effet sur la récidive est discuté.",
+   "arguments": {
+    "a": "Le juge connaît le dossier et doit pouvoir adapter la peine ; des minimums automatiques remplissent des prisons déjà surpeuplées sans effet démontré sur la récidive.",
+    "b": "Une peine minimale connue d'avance est dissuasive et garantit une réponse ferme et égale sur tout le territoire, notamment face à la récidive."
    }
   },
   {
@@ -701,27 +744,18 @@ window.AVOTE_DATA = {
    }
   },
   {
-   "id": "voteblanc",
+   "id": "cedh",
    "theme": "democratie",
-   "titre": "Vote blanc",
-   "a": "Les votes blancs devraient continuer à être comptés à part, sans effet sur le résultat.",
-   "b": "Le vote blanc devrait être reconnu comme un suffrage exprimé.",
-   "contexte": "Depuis 2014, les votes blancs sont comptés séparément des votes nuls, mais ils ne sont pas inclus dans les suffrages exprimés et n'ont pas d'effet sur le résultat. Les reconnaître pourrait, selon les modalités, empêcher l'élection d'un candidat ou imposer un nouveau scrutin.",
+   "titre": "Droit national et droit européen",
+   "aide": "La CEDH est la Convention européenne des droits de l'homme, appliquée par la Cour de Strasbourg (Conseil de l'Europe, distinct de l'Union européenne).",
+   "a": "Les traités européens et la Convention européenne des droits de l'homme devraient continuer à primer sur la loi française, comme aujourd'hui.",
+   "b": "La loi française devrait pouvoir primer sur le droit européen et la Convention européenne des droits de l'homme, notamment en matière d'immigration et de sécurité.",
+   "axe": "soc",
+   "sens": 1,
+   "contexte": "Selon l'article 55 de la Constitution, les traités ratifiés ont une autorité supérieure aux lois ; les juges français écartent donc une loi contraire au droit de l'Union européenne ou à la Convention européenne des droits de l'homme, la Constitution restant au sommet de l'ordre juridique interne. Des décisions européennes ont par exemple limité certaines expulsions ou certains fichiers de police. Faire primer la loi nationale supposerait de réviser la Constitution et pourrait placer la France en contradiction avec ses engagements européens. En 2025, neuf États européens, dont l'Italie et le Danemark, ont demandé une réinterprétation de la Convention en matière d'expulsion.",
    "arguments": {
-    "a": "Compter le vote blanc comme exprimé pourrait empêcher toute élection d'aboutir et bloquer les institutions.",
-    "b": "Reconnaître le vote blanc donnerait une voix aux électeurs qui ne se retrouvent dans aucun candidat et inciterait à mieux voter plutôt qu'à s'abstenir."
-   }
-  },
-  {
-   "id": "nbparl",
-   "theme": "democratie",
-   "titre": "Nombre de parlementaires",
-   "a": "Le nombre de députés et de sénateurs devrait être maintenu, pour bien représenter les territoires.",
-   "b": "Le nombre de parlementaires devrait être réduit.",
-   "contexte": "Le Parlement compte 577 députés et 348 sénateurs. Une réduction d'environ un quart à un tiers de leur nombre a été proposée en 2018 et 2019, puis abandonnée. Rapporté à la population, la France compte un nombre de parlementaires comparable à celui de ses voisins.",
-   "arguments": {
-    "a": "Moins de parlementaires, ce serait des circonscriptions plus grandes et moins de lien avec les territoires, surtout ruraux, et moins de contre-pouvoir.",
-    "b": "Réduire le nombre de parlementaires ferait des économies et rendrait le Parlement plus efficace."
+    "a": "Les engagements européens protègent les droits fondamentaux face aux majorités du moment et sont la condition du fonctionnement de l'Union ; les écarter isolerait la France.",
+    "b": "Des juges européens étendent leurs interprétations au-delà de ce que la France a signé et bloquent des choix démocratiques ; le dernier mot devrait revenir au peuple et à ses représentants."
    }
   }
  ],
@@ -771,15 +805,17 @@ window.AVOTE_DATA = {
     },
     "capi": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+     "note": "Brochure de l'été 2026 : dénonce « la mise en place d'un système par capitalisation » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "depense": {
      "valeur": -2,
-     "statut": "deduite",
-     "source": "https://votons-2027.fr/",
-     "note": "Budget et dette payés par les profits patronaux, embauches massives dans les services publics Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+     "note": "Brochure de l'été 2026 opposée aux politiques d'austérité. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "fonct": {
      "valeur": -2,
@@ -831,10 +867,10 @@ window.AVOTE_DATA = {
     },
     "immig": {
      "valeur": -2,
-     "statut": "deduite",
-     "source": "https://votons-2027.fr/",
-     "note": "Liberté de circulation et d'installation Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+     "note": "Défend la « liberté de circulation et d'installation » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "sol": {
      "valeur": -2,
@@ -853,10 +889,10 @@ window.AVOTE_DATA = {
     },
     "regul": {
      "valeur": -2,
-     "statut": "deduite",
-     "source": "https://votons-2027.fr/",
-     "note": "Régularisation de tous les sans-papiers Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+     "note": "« Régularisation de tous les sans-papiers » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "regroup": {
      "valeur": -2,
@@ -913,6 +949,12 @@ window.AVOTE_DATA = {
      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
      "note": "« Les budgets militaires et les profits des marchands d'armes explosent » ; « ne nous laissons pas embrigader » (dépliant de campagne, lu le 12/12/2026).",
      "date": "2026-12-12"
+    },
+    "capital": {
+     "valeur": 2,
+     "statut": "deduite",
+     "note": "Déduit de la ligne de Lutte ouvrière (imposition des profits et des grandes fortunes) ; pas de mesure 2027 précise trouvée sur la flat tax.",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -1058,17 +1100,19 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
-    "voteblanc": {
+    "planchers": {
      "valeur": 2,
      "statut": "sourcee",
-     "source": "https://upr.fr/",
-     "note": "La reconnaissance du vote blanc."
+     "source": "https://upr.fr/notre-programme",
+     "note": "« Nous rétablirons des peines planchers pour les auteurs récidivistes » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     },
-    "nbparl": {
+    "cedh": {
      "valeur": 2,
      "statut": "sourcee",
-     "source": "https://upr.fr/notre-programme/programme-2022",
-     "note": "-35 % de parlementaires."
+     "source": "https://upr.fr/notre-programme",
+     "note": "Sortie de l'Union européenne ; « Nous retirerons la France de certains articles de la Convention européenne des Droits de l'Homme » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-12"
@@ -1333,11 +1377,31 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
-    "nbparl": {
-     "valeur": 2,
+    "capital": {
+     "valeur": -2,
      "statut": "sourcee",
      "source": "https://attalpresident.fr/programme",
-     "note": "Le nombre de parlementaires serait réduit."
+     "note": "Le programme met en avant « la flat tax et la suppression de l'ISF, qui ont restauré l'attractivité » du pays. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "college": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme",
+     "note": "Veut « rétablir les groupes de niveau dès 2027 et les généraliser pour les mathématiques et le français au collège », sans supprimer le collège unique. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 1,
+     "statut": "deduite",
+     "note": "Déduit de ses propositions pénales (comparution immédiate des mineurs récidivistes, perpétuité réelle pour certains crimes) ; pas de mention explicite des peines planchers.",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": -1,
+     "statut": "deduite",
+     "note": "Déduit de la ligne pro-européenne de Renaissance ; pas de mesure 2027 explicite trouvée.",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -1530,13 +1594,6 @@ window.AVOTE_DATA = {
      "source": "https://becht2027.fr/projet-france/le-livre/",
      "note": "Référendum d'initiative citoyenne sur tout sujet de l'article 34, à partir des signatures de 2 % du corps électoral (texte relevé via votons-2027.fr)",
      "date": "2026-12-12"
-    },
-    "voteblanc": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://becht2027.fr/projet-france/le-livre/",
-     "note": "Vote blanc reconnu : s'il atteint la moitié des votants, l'élection est annulée et rejouée (texte relevé via votons-2027.fr)",
-     "date": "2026-12-12"
     }
    }
   },
@@ -1714,6 +1771,12 @@ window.AVOTE_DATA = {
      "valeur": -2,
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "planchers": {
+     "valeur": 1,
+     "statut": "deduite",
+     "note": "Déduit de sa proposition de « rétablir les courtes peines de prison » ; pas de mention explicite des peines planchers trouvée.",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-12"
@@ -1921,6 +1984,18 @@ window.AVOTE_DATA = {
      "source": "https://ruches.org/le-projet",
      "note": "Critique de la politique ayant « favoris[é] les énergies intermittentes » au détriment du nucléaire. (site lu le 12/12/2026).",
      "date": "2026-12-12"
+    },
+    "college": {
+     "valeur": 1,
+     "statut": "deduite",
+     "note": "Déduit de sa proposition d'une sélection à l'entrée au lycée conditionnée au brevet ; pas de position trouvée sur le collège unique lui-même.",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 1,
+     "statut": "deduite",
+     "note": "Déduit de sa proposition de « fin du modèle Badinter : peines réelles, exécution des peines courtes » ; pas de mention explicite des peines planchers.",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -2172,18 +2247,6 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
-    "voteblanc": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/",
-     "note": "Reconnaissance du vote blanc."
-    },
-    "nbparl": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://www.dupontaignan.fr/",
-     "note": "Réduction du nombre de parlementaires."
-    },
     "rsa": {
      "valeur": 1,
      "statut": "sourcee",
@@ -2204,6 +2267,26 @@ window.AVOTE_DATA = {
      "source": "https://www.debout-la-france.fr/projet/economie-travail/",
      "note": "« Réindexer les pensions de retraite et les traitements des fonctionnaires sur l'inflation » (pas d'indexation générale des salaires privés) (site lu le 12/12/2026).",
      "date": "2026-12-12"
+    },
+    "college": {
+     "valeur": 1,
+     "statut": "deduite",
+     "note": "Déduit de sa proposition de « réserver l'accès au lycée à l'obtention du brevet » ; pas de position trouvée sur le collège unique lui-même.",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "note": "« Instaurer des peines planchers d'une implacable sévérité » pour certaines violences. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.dupontaignan.fr/",
+     "note": "« Primauté du droit français sur le droit européen » ; le site veut aussi lever les blocages dus aux « arrêts de la CJUE ou de la CEDH » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -2240,11 +2323,11 @@ window.AVOTE_DATA = {
    "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Abrogation de la réforme des retraites de 2023 (âge de départ à confirmer). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes.",
    "positions": {
     "smic": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
-     "note": "SMIC à 1 600 € net dans les deux ans (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : porter le SMIC à 1 690 € net. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "licen": {
      "valeur": -1,
@@ -2264,14 +2347,18 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "r62": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : retour de l'âge légal à 62 ans. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "capi": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "« nous réaffirmons le rôle central du régime par répartition » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "depense": {
      "valeur": -1,
@@ -2324,8 +2411,10 @@ window.AVOTE_DATA = {
     },
     "loyers": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS jugé « plutôt pour » la généralisation de l'encadrement des loyers par Hémicycle. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "taxener": {
      "valeur": -1,
@@ -2340,9 +2429,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-12"
     },
     "medecins": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS favorable à la régulation de l'installation des médecins. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "parcoursup": {
      "valeur": -1,
@@ -2365,8 +2456,10 @@ window.AVOTE_DATA = {
     },
     "ame": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : défendre l'Aide médicale d'État. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "prefnat": {
      "valeur": -2,
@@ -2381,9 +2474,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-12"
     },
     "regroup": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS opposé à la restriction du regroupement familial. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "refimm": {
      "valeur": -2,
@@ -2404,8 +2499,10 @@ window.AVOTE_DATA = {
     },
     "finvie": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS favorable à l'aide active à mourir. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "surveil": {
      "valeur": -1,
@@ -2414,8 +2511,10 @@ window.AVOTE_DATA = {
     },
     "frexit": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS opposé à une sortie de l'Union européenne. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "eurofed": {
      "valeur": 2,
@@ -2424,8 +2523,10 @@ window.AVOTE_DATA = {
     },
     "otan": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS opposé à une sortie de l'OTAN. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "ukraine": {
      "valeur": 2,
@@ -2438,9 +2539,11 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "nucle": {
-     "valeur": 0,
+     "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS jugé « plutôt pour » de nouveaux réacteurs par Hémicycle. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "enr": {
      "valeur": 2,
@@ -2483,6 +2586,53 @@ window.AVOTE_DATA = {
      "valeur": 1,
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capital": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : « Supprimer le prélèvement forfaitaire unique (« flat tax ») » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "college": {
+     "valeur": -1,
+     "statut": "deduite",
+     "note": "Déduit de l'opposition du PS aux groupes de niveau ; pas de mesure 2027 explicite trouvée.",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": -1,
+     "statut": "deduite",
+     "note": "Déduit de la position du PS, qui les a supprimées en 2014 ; pas de mesure 2027 explicite trouvée.",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : « Réaffirmer l'intangibilité du droit à la vie privée et familiale qui procède de la Convention européenne des droits de l'homme » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "temps": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : réduction progressive du temps de travail, expérimentation de la semaine de quatre jours. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "nation": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : reprise en main publique des autoroutes. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cannabis": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://projet-socialiste.fr/",
+     "note": "Projet du PS : ouvrir un débat national sur la légalisation encadrée du cannabis. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -2664,6 +2814,13 @@ window.AVOTE_DATA = {
      "source": "https://anasse2027.fr/programme",
      "note": "Fin de la Ve République, assemblée unique (texte relevé via votons-2027.fr).",
      "date": "2026-12-12"
+    },
+    "capital": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Demande « une forte augmentation de la progressivité de l'impôt, jusqu'à 100% sur les revenus du capital » au-delà d'un seuil. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-12"
@@ -2911,11 +3068,6 @@ window.AVOTE_DATA = {
      "source": "https://dieudolalanne2027.com/programme/",
      "note": "RIC en toutes matières inscrit dans la Constitution.",
      "date": "2026-12-12"
-    },
-    "voteblanc": {
-     "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     }
    },
    "miseAJour": "2026-12-12"
@@ -3193,15 +3345,19 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
-    "voteblanc": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/22-mesures",
+     "note": "« Rétablir les peines planchers pour que tout criminel et délinquant aient une sanction » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     },
-    "nbparl": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    "cedh": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
+     "note": "Le RN affirme « son attachement à la primauté de la Constitution française en matière de sécurité et de justice » face au droit européen. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -3225,8 +3381,10 @@ window.AVOTE_DATA = {
     },
     "temps": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "note": "Programme opposé à la réduction du temps de travail. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "licen": {
      "valeur": -2,
@@ -3295,9 +3453,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "loyers": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "note": "Programme jugé « plutôt contre » l'encadrement des loyers par Hémicycle. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "medecins": {
      "valeur": -1,
@@ -3333,8 +3493,10 @@ window.AVOTE_DATA = {
     },
     "prisons": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "note": "Programme : davantage de places de prison et fin des réductions de peine automatiques. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "mineurs": {
      "valeur": 1,
@@ -3358,9 +3520,11 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "eurofed": {
-     "valeur": -1,
+     "valeur": -2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "note": "Programme opposé à une Union européenne plus intégrée. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "otan": {
      "valeur": -2,
@@ -3379,8 +3543,10 @@ window.AVOTE_DATA = {
     },
     "nucle": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "note": "Programme favorable à de nouveaux réacteurs nucléaires. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     },
     "enr": {
      "valeur": -1,
@@ -3402,6 +3568,26 @@ window.AVOTE_DATA = {
      "valeur": -2,
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capital": {
+     "valeur": -1,
+     "statut": "deduite",
+     "note": "Déduit de son programme, qui veut « supprimer les surcharges sur le capital et le travail » ; pas de mesure précise sur le prélèvement forfaitaire trouvée.",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "note": "Veut « rétablir les peines planchers pour les récidivistes » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "note": "« Inscrire la primauté du droit national en matière migratoire dans la Constitution afin de rendre inapplicables les décisions de la CJUE et de la CEDH contraires à l'intérêt national » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-12"
@@ -3425,13 +3611,6 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "source": "https://parti-animaliste.fr/programme",
      "note": "Programme du Parti animaliste : « instaurer le référendum d'initiative citoyenne – législatif et abrogatoire – (RIC) en toutes matières » (site lu le 12/12/2026).",
-     "date": "2026-12-12"
-    },
-    "voteblanc": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://parti-animaliste.fr/programme",
-     "note": "Programme du Parti animaliste : « reconnaître le vote blanc comme suffrage exprimé » (site lu le 12/12/2026).",
      "date": "2026-12-12"
     },
     "enr": {
@@ -3478,7 +3657,7 @@ window.AVOTE_DATA = {
    "nom": "Jean-Luc Mélenchon",
    "parti": "La France insoumise",
    "site": "https://melenchon2027.fr/",
-   "resume": "« L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
+   "resume": "Soutenu par Les Écologistes depuis l'accord de coalition approuvé par leurs adhérents le 13 décembre 2026 (retrait de Marine Tondelier) et par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
    "positions": {
     "smic": {
      "valeur": 2,
@@ -3777,11 +3956,31 @@ window.AVOTE_DATA = {
      "note": "« Élire l'Assemblée nationale au scrutin proportionnel » (citation relevée via hemicycle-france.fr, 13/12/2026).",
      "date": "2026-12-13"
     },
-    "voteblanc": {
+    "capital": {
      "valeur": 2,
      "statut": "sourcee",
-     "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
-     "note": "Reconnaître le vote blanc, vote obligatoire."
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "note": "« Supprimer la flat tax et imposer les revenus du capital comme ceux du travail » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "college": {
+     "valeur": -2,
+     "statut": "deduite",
+     "note": "Déduit de l'opposition de LFI aux groupes de niveau du « choc des savoirs » ; pas de mesure 2027 explicite trouvée.",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": -2,
+     "statut": "deduite",
+     "note": "Déduit de l'opposition constante de LFI aux peines planchers ; pas de mesure 2027 explicite trouvée.",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": 0,
+     "statut": "sourcee",
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "note": "Position mixte : défend la non-application ciblée de règles européennes jugées contraires au progrès social (« refuser l'application » de plans de dérégulation), sans remettre en cause la CEDH. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -3826,13 +4025,6 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "source": "https://parti-equinoxe.fr/programme-2027/",
      "note": "Députés élus à la proportionnelle avec ancrage territorial (scrutin mixte) (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
-     "date": "2026-12-12"
-    },
-    "voteblanc": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://parti-equinoxe.fr/programme-2027/",
-     "note": "Vote blanc pris en compte dans la composition de l'Assemblée nationale (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
      "date": "2026-12-12"
     },
     "chomage": {
@@ -3897,6 +4089,19 @@ window.AVOTE_DATA = {
      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
      "note": "Refus de reprendre les 0,2 milliard d'économies prévues par le Gouvernement « sur l'aide médicale de l'État » (site lu le 12/12/2026).",
      "date": "2026-12-12"
+    },
+    "capital": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/programme-2027/",
+     "note": "Garde un taux forfaitaire mais le relève : « le prélèvement forfaitaire monte à 35% sur les dividendes exceptionnellement élevés » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": -2,
+     "statut": "deduite",
+     "note": "Déduit de la ligne fédéraliste européenne d'Équinoxe ; pas de mesure explicite trouvée.",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -4169,6 +4374,27 @@ window.AVOTE_DATA = {
      "valeur": -2,
      "statut": "sourcee",
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capital": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.edouardphilippe.fr/",
+     "note": "Propose l'extension du taux forfaitaire : « Mise en place du prélèvement forfaitaire unique sur les revenus de la location longue durée » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.edouardphilippe.fr/",
+     "note": "« Mettre en place des peines planchers pour les infractions les plus graves » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.edouardphilippe.fr/actualites/a-barcelone-edouard-philippe-defend-une-europe-plus-forte-pour-proteger-les-francais",
+     "note": "Pour lui, refuser d'appliquer la partie du droit européen qui gêne, c'est « casser le contrat qui nous lie à nos partenaires européens » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -4379,17 +4605,40 @@ window.AVOTE_DATA = {
      "note": "Scrutin proportionnel généralisé (point 4).",
      "date": "2026-12-12"
     },
-    "voteblanc": {
-     "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "nbparl": {
+    "college": {
      "valeur": 2,
      "statut": "sourcee",
-     "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
-     "note": "Réduction du nombre d'élus rémunérés, suppression du Sénat (point 4).",
-     "date": "2026-12-12"
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "« Il faut rompre avec le dogme du collège unique, qui nivelle par le bas, pour proposer dès 14 ans des parcours différenciés » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "« Il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/projetpourlafrance/",
+     "note": "« Quitter la CEDH (Cour européenne des droits de l'Homme) » et l'Union européenne. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "succ": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "note": "Projet pour la France : moindre taxation des petits héritages. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "regroup": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+     "note": "Projet pour la France : le regroupement familial est à « remettre en cause » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-12"
@@ -4480,6 +4729,20 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "source": "https://www.npolony.fr/projet/mesures",
      "note": "RIC sur le modèle suisse (mesure 9)."
+    },
+    "college": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.npolony.fr/cahier/probleme/3",
+     "note": "« Supprimer le collège unique » ; « groupes de niveau dans toutes les matières » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.npolony.fr/projet",
+     "note": "« Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation » pour certaines violences. (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-12"
@@ -4750,6 +5013,34 @@ window.AVOTE_DATA = {
      "source": "https://republicains.fr/nos-propositions/",
      "note": "Aides sociales : les étrangers « devront justifier de cinq années de résidence en France et d'exercice d'une activité professionnelle » (citation relevée via hemicycle-france.fr, 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "capital": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://republicains.fr/nos-propositions/",
+     "note": "Programme LR : « nous ouvrirons sur option l'accès au prélèvement forfaitaire unique à 30 % » à d'autres revenus. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "college": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.avecretailleau.fr/projet/theme/education",
+     "note": "« Tourner la page du collège unique » ; « instaurer un examen d'entrée en sixième qui déterminera l'affectation du collégien dans des groupes de niveau » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+     "note": "« si aujourd'hui les peines minimales existent, leur application dépend du juge. Je veux qu'elles soient désormais obligatoires » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
+     "note": "Veut « créer un bouclier constitutionnel afin de protéger nos lois contre les interprétations abusives des juridictions européennes et internationales » ; site de campagne : « Écarter le droit européen lorsqu'il excède ses compétences » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-13"
@@ -5007,313 +5298,23 @@ window.AVOTE_DATA = {
      "valeur": 2,
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    }
-   },
-   "miseAJour": "2026-12-13"
-  },
-  {
-   "id": "tondelier",
-   "nom": "Marine Tondelier",
-   "parti": "Les Écologistes",
-   "site": "https://marinetondelier.fr/",
-   "resume": "« Pour une prospérité écologique » : neutralité carbone en 2040, sortie progressive du nucléaire, renouvelables et sobriété. ISF climatique, taxe Zucman, TVA verte, avion plus taxé au profit du train. Retour de la retraite à 62 ans. « République écologique et citoyenne ». Dépénalisation de l'usage des drogues avec vente réglementée. Candidature soumise au référendum interne des adhérents du 10 au 13 décembre 2026. Statut au 12 décembre 2026 : un accord de coalition avec La France insoumise est soumis au vote des militants des Écologistes (résultat attendu le 13 décembre), ce qui pourrait entraîner son retrait.",
-   "positions": {
-    "smic": {
+    },
+    "capital": {
      "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "SMIC à 2 000 € brut par mois dès 2027 (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "indexsal": {
-     "valeur": 1,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "temps": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Passer aux 32 heures sans perte de salaire dans les métiers pénibles ou de nuit » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "note": "Déduit de la ligne constante du PCF, qui demande d'imposer les revenus du capital au même barème que ceux du travail ; pas de source 2027 trouvée.",
      "date": "2026-12-13"
     },
-    "chomage": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Assurance chômage : « abroger les réformes régressives adoptées lors des deux derniers quinquennats » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "rsa": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "RSA « en supprimant la contrepartie de 15 heures d'activités hebdomadaires » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "r62": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Revenir immédiatement à un âge minimum à 62 ans » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "capi": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Refuser toute forme d'évolution vers une retraite par capitalisation » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "depense": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "fonct": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "9 000 magistrats et 17 000 greffiers et attachés, point d'indice indexé (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "impent": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Rétablir la CVAE (Cotisation sur la Valeur Ajoutée des Entreprises) » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "isf": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Rétablir l'Impôt sur la Fortune (ISF) en lui ajoutant une composante climatique » ; taxe Zucman de 2 %. (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "succ": {
-     "valeur": -1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Simplifier et rendre progressive la fiscalité sur l'héritage » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "protec": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "source": "https://www.pourlecologie.fr/journal-de-campagne/salon-made-in-france",
-     "note": "« On a donc d'abord plaidé pour des mesures de protectionnisme à nos frontières. Puisque d'autres pays européens le font, pourquoi pas nous ? » (site lu le 12/12/2026).",
-     "date": "2026-12-12"
-    },
-    "prixagri": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "ia": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "loyers": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« La généralisation, l'amélioration et la pérennisation de l'encadrement des loyers » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "taxener": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "marchelec": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Découpler le prix de l'électricité de celui des énergies fossiles (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "medecins": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Réguler l'installation des médecins libéraux » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "uniforme": {
+    "college": {
      "valeur": -1,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "parcoursup": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Remplacer Parcoursup et MonMaster par une plateforme d'orientation sans sélection sur dossier (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "immig": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Garantir les libertés de migration » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "note": "Déduit de l'opposition du PCF aux groupes de niveau ; pas de mesure 2027 explicite trouvée.",
      "date": "2026-12-13"
     },
-    "sol": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Droit du sol garanti quelle que soit la situation des parents (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "ame": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Accès à l'AME et PUMA, suppression des délais de carence » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "prefnat": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "regul": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Régulariser les travailleur·ses, les étudiant·es et les parents d'enfants scolarisés » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "regroup": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Rendre effectif le droit au regroupement familial » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "refimm": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "prisons": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Moratoire sur la construction de nouvelles places de prison en dehors de celles destinées à remplacer les prisons insalubres » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "mineurs": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Primauté de l'éducatif sur le répressif pour les mineurs (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "cannabis": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://www.pourlecologie.fr/blog/drogues-tabac-sante-publique",
-     "note": "« Nous, Écologistes, souhaitons légaliser le cannabis uniquement », avec un marché « strictement encadré » ; dépénalisation de l'usage des autres drogues. (site lu le 12/12/2026).",
-     "date": "2026-12-12"
-    },
-    "finvie": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Légaliser l'aide active à mourir » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "surveil": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Appliquer strictement l'interdiction de la reconnaissance faciale en temps réel » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "frexit": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "eurofed": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Avancer vers une Europe fédérale » ; « créer un emprunt commun pour des investissements de long terme » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "otan": {
+    "planchers": {
      "valeur": -1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Tenir compte du pilier européen de l'OTAN » ; défense européenne « autonome des États-Unis » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "ukraine": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Soutenir l'Ukraine face à la Russie » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "defense": {
-     "valeur": 0,
      "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "nucle": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Mettre fin aux nouveaux programmes EPR-2 et SMR » ; « planifier la sortie du nucléaire » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
-    },
-    "enr": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Autonomie énergétique fondée sur les renouvelables (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "taxeco": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Principe pollueur-payeur appliqué systématiquement (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "pesti": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Sortie progressive des pesticides de synthèse d'ici 2050 (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "zfe": {
-     "valeur": -1,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "Améliorer la qualité de l'air en modifiant les conditions des ZFE (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "vierep": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
-    },
-    "ric": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
-    },
-    "propor": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-     "note": "« Instaurer la proportionnelle intégrale sans prime majoritaire aux élections législatives » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+     "note": "Déduit de l'opposition du PCF aux peines planchers ; pas de mesure 2027 explicite trouvée.",
      "date": "2026-12-13"
     }
    },
@@ -5470,13 +5471,6 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
      "note": "Référendum citoyen sur pétition dans le champ de l'article 11 (mesure 26) (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
-    },
-    "voteblanc": {
-     "valeur": 2,
-     "statut": "sourcee",
-     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-     "note": "Vote blanc reconnu et comptabilisé, nouvelle élection s'il atteint 50 % (texte relevé via votons-2027.fr).",
      "date": "2026-12-12"
     },
     "smic": {
@@ -5736,10 +5730,26 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
-    "nbparl": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    "college": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/",
+     "note": "« fin du collège unique, examens exigeants à chaque cycle » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "planchers": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/",
+     "note": "« Peines plancher et loi anti-casseurs » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
+    },
+    "cedh": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "note": "Programme Reconquête (européennes 2024) : « Modifier l'article 55 de notre Constitution pour sanctuariser la primauté du droit national sur le droit européen » et « quitter la CEDH » (site lu le 13/12/2026).",
+     "date": "2026-12-13"
     }
    },
    "miseAJour": "2026-12-12"

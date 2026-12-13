@@ -2,9 +2,15 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 13 décembre 2026 — Revue des candidats et des questions (version 4.4)
+
+- **Marine Tondelier** retire sa candidature (accord Écologistes–LFI approuvé à 67 %) : fiche déplacée dans `archives/`, résumé de Jean-Luc Mélenchon mis à jour. 35 candidats.
+- **Questions** : retrait de `voteblanc` et `nbparl` (aucun candidat documenté n'y était opposé) ; ajout de `capital` (flat tax), `college` (collège unique), `planchers` (peines minimales) et `cedh` (primauté du droit national), avec contexte et arguments. 52 questions.
+- **72 positions** ajoutées ou précisées : positions sur les quatre nouvelles questions, citations Hémicycle du projet du PS (Glucksmann), de Nouvelle Énergie (Lisnard), de la brochure de Lutte ouvrière (Arthaud) et du projet des Patriotes (Philippot).
+
 ## 13 décembre 2026 — Liste Hémicycle, sites des partis et contexte des questions (version 4.3)
 
-- **Liste alignée sur Hémicycle** (36 déclarés, moins Bouamrane, + Marine Tondelier, sous réserve) : 36 candidats.
+- **Liste alignée sur Hémicycle** (36 déclarés, moins Bouamrane, + Marine Tondelier, sous réserve) : 36 candidats. Marine Tondelier s'est retirée le jour même (voir version 4.4).
   - Ajoutés : Lassalle, Egger, Mlekuz, Legendre, Durif, Mathieu, Billetdoux, Chevé, Collovati, Rohou.
   - Karim Bouamrane, encore recensé par Hémicycle, a retiré sa candidature le 3 décembre 2026 au profit de Raphaël Glucksmann (LCP) : brièvement ajouté puis archivé.
   - Retirés : Platret (pressenti) et Dubuisson (absent du recensement), fichiers déplacés dans `archives/`.

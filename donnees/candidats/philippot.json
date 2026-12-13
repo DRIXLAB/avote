@@ -204,17 +204,40 @@
       "note": "Scrutin proportionnel généralisé (point 4).",
       "date": "2026-12-12"
     },
-    "voteblanc": {
-      "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
-    },
-    "nbparl": {
+    "college": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://les-patriotes.fr/notre-charte-des-patriotes/",
-      "note": "Réduction du nombre d'élus rémunérés, suppression du Sénat (point 4).",
-      "date": "2026-12-12"
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "« Il faut rompre avec le dogme du collège unique, qui nivelle par le bas, pour proposer dès 14 ans des parcours différenciés » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "« Il convient donc de réinstaurer les peines planchers et de généraliser les sanctions dès la première infraction » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/projetpourlafrance/",
+      "note": "« Quitter la CEDH (Cour européenne des droits de l'Homme) » et l'Union européenne. (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "succ": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+      "note": "Projet pour la France : moindre taxation des petits héritages. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "regroup": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://les-patriotes.fr/wp-content/uploads/2026/09/Projet-pour-la-France-2026-v2.pdf",
+      "note": "Projet pour la France : le regroupement familial est à « remettre en cause » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-12"

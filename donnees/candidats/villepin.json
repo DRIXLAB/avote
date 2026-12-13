@@ -151,13 +151,6 @@
       "note": "Référendum citoyen sur pétition dans le champ de l'article 11 (mesure 26) (texte relevé via votons-2027.fr).",
       "date": "2026-12-12"
     },
-    "voteblanc": {
-      "valeur": 2,
-      "statut": "sourcee",
-      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Vote blanc reconnu et comptabilisé, nouvelle élection s'il atteint 50 % (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
-    },
     "smic": {
       "valeur": 1,
       "statut": "sourcee",

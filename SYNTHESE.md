@@ -84,7 +84,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - les autres candidatures peu documentées listées par LCP (Clara Egger, Augustin Billetdoux, Joël Chevé, Christian Collovati, Sylvain Durif, Jean-François Legendre, Benoît Mathieu, Manolo Mlekuz, Erwan Rohou).
 
 À surveiller :
-- **Marine Tondelier.** Un accord de coalition avec La France insoumise est soumis au vote des militants des Écologistes, avec un résultat attendu le 13 décembre. Il pourrait entraîner son retrait.
+- **Marine Tondelier.** Les adhérents des Écologistes ont approuvé à 67 % l'accord de coalition avec La France insoumise ; elle a retiré sa candidature le 13 décembre 2026 et soutient Jean-Luc Mélenchon ([Ouest-France](https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-les-ecologistes-approuvent-a-67-l-accord-de-coalition-avec-lfi-marine-tondelier-retire-sa-candidature-77d13b28-c0b5-4904-8eae-f12ad2e07d25), [francemag](https://www.francemag.fr/article/4418/presidentielle-2027-marine-tondelier-se-retire-les-ecologistes-votent-a-67-pour-soutenir-jean-luc-melenchon)). Elle n'est plus dans l'outil.
 - **François Ruffin.** Il a retiré sa candidature le 21 novembre 2026, sans soutenir d'autre candidat ([LCP](https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de), [Ouest-France](https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-ruffin-retire-sa-candidature-2e91a6fc-e5cd-11f1-bd4e-6f30b8f49e21)). Il est retiré de l'application depuis le 12 décembre 2026.
 
 ### Cinquième passe : liste Hémicycle, sites des partis et contexte des questions (13 décembre 2026)
@@ -103,6 +103,22 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - **Correction des sources de Nathalie Arthaud.** votons-2027.fr attribuait dix mesures au dépliant de campagne de novembre 2026. À la lecture du dépliant, seule l'opposition au réarmement y figure ; l'expropriation des capitalistes est sur nathalie-arthaud.info. Les huit autres (régularisation, cannabis, fin de vie, fiscalité…) sont des citations réelles mais sans source primaire 2027 retrouvée : elles passent en « déduites ».
 - **Toujours inaccessibles** : la page « projet 2027 » des Écologistes (vérification anti-robot, non contournée), le programme de Place publique (chargé en JavaScript), delphinebatho.fr et generationecologie.fr (refus du site), becht2027.fr (indisponible).
 - **Contexte des questions.** Chaque question a désormais un texte « Comprendre le sujet » : la situation actuelle (loi en vigueur, chiffres publics arrondis, réformes récentes) et, pour chaque proposition, l'argument principal de ses défenseurs, en une phrase de longueur comparable. Ces textes sont dans `donnees/questions.json` (champs `contexte` et `arguments`).
+
+### Sixième passe : revue complète des candidats et des questions (13 décembre 2026)
+
+- **Statut des candidatures revérifié** (presse et Hémicycle) :
+  - Marine Tondelier a retiré sa candidature le 13 décembre 2026, après l'approbation à 67 % par les adhérents des Écologistes de l'accord de coalition avec LFI ([Ouest-France](https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-les-ecologistes-approuvent-a-67-l-accord-de-coalition-avec-lfi-marine-tondelier-retire-sa-candidature-77d13b28-c0b5-4904-8eae-f12ad2e07d25), [francemag](https://www.francemag.fr/article/4418/presidentielle-2027-marine-tondelier-se-retire-les-ecologistes-votent-a-67-pour-soutenir-jean-luc-melenchon)). Sa fiche est archivée ; celle de Jean-Luc Mélenchon mentionne désormais le soutien des Écologistes.
+  - Aucune autre déclaration ni aucun autre retrait trouvé depuis le 6 décembre. Xavier Bertrand reste dans l'outil (candidature annoncée en août) ; François Hollande, Bernard Cazeneuve et les autres personnalités pressenties n'ont pas officialisé de candidature. Aucun accord n'est conclu sur une primaire de la droite et du centre.
+  - L'outil compte **35 candidats**.
+- **Questions retirées** : « vote blanc » et « nombre de parlementaires ». Tous les candidats dont la position est connue (10 et 6) sont du même côté : ces questions ne départagent personne et avantagent mécaniquement les petits candidats qui en parlent.
+- **Questions ajoutées** (52 au total), sur des sujets où les programmes s'opposent nettement et que les comparateurs de programmes (Hémicycle notamment) retiennent :
+  - **Imposition des revenus du capital** (flat tax ou barème progressif), thème Finances publiques et impôts : 10 positions ;
+  - **Organisation du collège** (collège unique ou groupes de niveau), thème Santé et éducation : 10 positions ;
+  - **Peines minimales** (peines planchers), thème Sécurité et justice, qui ne comptait que deux questions : 15 positions ;
+  - **Droit national et droit européen** (primauté de la loi française sur le droit de l'UE et la CEDH), thème Démocratie et institutions : 12 positions.
+  
+  Chacune a un contexte factuel et les arguments des deux camps. Les positions viennent des programmes (citations relevées sur les sites ou via Hémicycle) ; quand seule la ligne du parti est connue, la position est marquée « déduite ».
+- **Programmes cités par Hémicycle, suite** : projet du PS pour Raphaël Glucksmann (SMIC à 1 690 € net, retour à 62 ans, AME, régulation de l'installation des médecins, aide à mourir…), programme de Nouvelle Énergie pour David Lisnard, brochure de l'été 2026 de Lutte ouvrière (régularisation de tous les sans-papiers, liberté de circulation : ces positions de Nathalie Arthaud redeviennent sourcées) et projet des Patriotes pour Florian Philippot. 72 positions ajoutées ou précisées au total.
 
 ### Statut des positions
 
@@ -183,7 +199,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 | **Immigration** | Référendum et fin du droit du sol : Le Pen, Retailleau, Zemmour, Bertrand, Dupont-Aignan. Quotas ou système à points : Philippe, Attal. Réduction marquée des titres : Lisnard (÷8), Philippe (~200 000/an). |
 | **Europe** | Sortie de l'UE : Asselineau, Philippot, Lalanne ; référendum : Dupont-Aignan. Europe fédérale ou plus intégrée : Glucksmann, Attal, Écologistes. |
 | **OTAN / Ukraine** | Sortie du commandement intégré : LFI. Soutien militaire fort : Glucksmann, Philippe, Attal, Retailleau, Lisnard, Villepin. Aide réduite ou refusée : Le Pen (aide financière coupée), Dupont-Aignan, Asselineau. |
-| **Nucléaire** | Relance : RN, PCF, Philippe, Attal, Retailleau, Villepin, Lisnard. Maintien du parc sans relance automatique : Glucksmann. Sortie : LFI, Écologistes, Batho. |
+| **Nucléaire** | Relance : RN, PCF, Philippe, Attal, Retailleau, Villepin, Lisnard. Glucksmann : projet du PS jugé « plutôt pour » de nouveaux réacteurs par Hémicycle. Sortie : LFI, Écologistes, Batho. |
 | **Institutions** | VIe République et RIC : LFI. RIC : large majorité des petits candidats, RN, Reconquête, Écologistes. Contre le RIC : Philippe, Glucksmann, Attal ; Retailleau préfère abaisser les seuils du référendum d'initiative partagée. |
 
 ## Candidat par candidat
@@ -249,12 +265,12 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - Fonds européen de défense de 500 Md€ par emprunt commun, fin du droit de veto, dissuasion française étendue à l'UE, aide militaire à l'Ukraine renforcée.
 - Parc nucléaire prolongé ; nouveaux EPR2 seulement après examen par la Cour des comptes.
 
-### Marine Tondelier — Les Écologistes
+### Marine Tondelier — Les Écologistes (candidature retirée le 13 décembre 2026)
 - « Pour une prospérité écologique » : neutralité carbone en 2040, sortie progressive du nucléaire, renouvelables, rénovation thermique.
 - ISF climatique, taxe Zucman, TVA verte, avion plus taxé au profit du train.
 - Retour de la retraite à 62 ans ; « République écologique et citoyenne ».
 - Dépénalisation de l'usage personnel des drogues avec vente réglementée, interdiction du tabac.
-- Candidature soumise au référendum interne des 10–13 décembre 2026.
+- Candidature retirée le 13 décembre 2026 après le vote des adhérents sur l'accord avec LFI ; fiche archivée, hors de l'outil.
 
 ### Delphine Batho — Génération écologie
 - Décroissance : sortie des fossiles, consommation d'énergie divisée par deux, sortie du nucléaire civil vers 2040–2045.
@@ -349,6 +365,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - Recensés par Hémicycle et LCP ; aucun programme consultable trouvé, aucune position renseignée. Les informations disponibles sur Manolo Mlekuz sont minces et contradictoires (un film sorti en décembre 2026 met en scène un jeune candidat du même nom) : sa présence suit le recensement d'Hémicycle.
 
 ### Retirés de l'outil le 13 décembre 2026
+- Marine Tondelier (Les Écologistes) : candidature retirée le 13 décembre 2026, soutien à Jean-Luc Mélenchon.
 - Karim Bouamrane (PS) : candidature retirée le 3 décembre 2026 au profit de Raphaël Glucksmann.
 - Gilles Platret (candidature pressentie selon Hémicycle) et Emmanuel Dubuisson (absent du recensement) : fiches conservées dans `donnees/archives/`.
 

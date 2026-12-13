@@ -139,17 +139,19 @@
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
-    "voteblanc": {
+    "planchers": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://upr.fr/",
-      "note": "La reconnaissance du vote blanc."
+      "source": "https://upr.fr/notre-programme",
+      "note": "« Nous rétablirons des peines planchers pour les auteurs récidivistes » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     },
-    "nbparl": {
+    "cedh": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://upr.fr/notre-programme/programme-2022",
-      "note": "-35 % de parlementaires."
+      "source": "https://upr.fr/notre-programme",
+      "note": "Sortie de l'Union européenne ; « Nous retirerons la France de certains articles de la Convention européenne des Droits de l'Homme » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-12"

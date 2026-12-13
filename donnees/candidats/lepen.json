@@ -255,15 +255,19 @@
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
-    "voteblanc": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    "planchers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/22-mesures",
+      "note": "« Rétablir les peines planchers pour que tout criminel et délinquant aient une sanction » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     },
-    "nbparl": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+    "cedh": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
+      "note": "Le RN affirme « son attachement à la primauté de la Constitution française en matière de sécurité et de justice » face au droit européen. (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

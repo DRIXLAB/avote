@@ -229,18 +229,6 @@
       "statut": "deduite",
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
-    "voteblanc": {
-      "valeur": 2,
-      "statut": "sourcee",
-      "source": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/",
-      "note": "Reconnaissance du vote blanc."
-    },
-    "nbparl": {
-      "valeur": 2,
-      "statut": "sourcee",
-      "source": "https://www.dupontaignan.fr/",
-      "note": "Réduction du nombre de parlementaires."
-    },
     "rsa": {
       "valeur": 1,
       "statut": "sourcee",
@@ -261,6 +249,26 @@
       "source": "https://www.debout-la-france.fr/projet/economie-travail/",
       "note": "« Réindexer les pensions de retraite et les traitements des fonctionnaires sur l'inflation » (pas d'indexation générale des salaires privés) (site lu le 12/12/2026).",
       "date": "2026-12-12"
+    },
+    "college": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de sa proposition de « réserver l'accès au lycée à l'obtention du brevet » ; pas de position trouvée sur le collège unique lui-même.",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/notre-projet/",
+      "note": "« Instaurer des peines planchers d'une implacable sévérité » pour certaines violences. (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.dupontaignan.fr/",
+      "note": "« Primauté du droit français sur le droit européen » ; le site veut aussi lever les blocages dus aux « arrêts de la CJUE ou de la CEDH » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-13"

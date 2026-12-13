@@ -172,6 +172,12 @@
       "valeur": -2,
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "planchers": {
+      "valeur": 1,
+      "statut": "deduite",
+      "note": "Déduit de sa proposition de « rétablir les courtes peines de prison » ; pas de mention explicite des peines planchers trouvée.",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-12"

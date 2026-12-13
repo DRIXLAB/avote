@@ -17,8 +17,10 @@
     },
     "temps": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "note": "Programme opposé à la réduction du temps de travail. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "licen": {
       "valeur": -2,
@@ -87,9 +89,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "loyers": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "note": "Programme jugé « plutôt contre » l'encadrement des loyers par Hémicycle. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "medecins": {
       "valeur": -1,
@@ -125,8 +129,10 @@
     },
     "prisons": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "note": "Programme : davantage de places de prison et fin des réductions de peine automatiques. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "mineurs": {
       "valeur": 1,
@@ -150,9 +156,11 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "eurofed": {
-      "valeur": -1,
+      "valeur": -2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "note": "Programme opposé à une Union européenne plus intégrée. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "otan": {
       "valeur": -2,
@@ -171,8 +179,10 @@
     },
     "nucle": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "note": "Programme favorable à de nouveaux réacteurs nucléaires. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "enr": {
       "valeur": -1,
@@ -194,6 +204,26 @@
       "valeur": -2,
       "statut": "sourcee",
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+    },
+    "capital": {
+      "valeur": -1,
+      "statut": "deduite",
+      "note": "Déduit de son programme, qui veut « supprimer les surcharges sur le capital et le travail » ; pas de mesure précise sur le prélèvement forfaitaire trouvée.",
+      "date": "2026-12-13"
+    },
+    "planchers": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "note": "Veut « rétablir les peines planchers pour les récidivistes » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
+    },
+    "cedh": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "note": "« Inscrire la primauté du droit national en matière migratoire dans la Constitution afin de rendre inapplicables les décisions de la CJUE et de la CEDH contraires à l'intérêt national » (site lu le 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
   "miseAJour": "2026-12-12"
