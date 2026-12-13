@@ -560,8 +560,8 @@
     s.appendChild(svg("line", { y1: py(0), y2: py(0), x1: M, x2: M + L, "class": "axe-carte" }));
     s.appendChild(svg("text", { x: T / 2, y: 22, "class": "pole", "text-anchor": "middle" }, "Conservateur"));
     s.appendChild(svg("text", { x: T / 2, y: T - 10, "class": "pole", "text-anchor": "middle" }, "Progressiste"));
-    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(20 " + T / 2 + ") rotate(-90)" }, "Gauche"));
-    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(" + (T - 20) + " " + T / 2 + ") rotate(90)" }, "Droite"));
+    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(20 " + T / 2 + ") rotate(-90)" }, "Gauche (économie)"));
+    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(" + (T - 20) + " " + T / 2 + ") rotate(90)" }, "Droite (économie)"));
 
     // Regroupe les candidats placés au même endroit (moins de 7 px d'écart).
     var places = m.candidats.filter(function (c) { return c.place; });
