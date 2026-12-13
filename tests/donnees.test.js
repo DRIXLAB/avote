@@ -22,6 +22,10 @@ D.questions.forEach(q => {
   // Symétrie : les deux propositions ont une longueur comparable.
   const ratio = Math.max(q.a.length, q.b.length) / Math.min(q.a.length, q.b.length);
   assert(ratio < 2.2, q.id + " : propositions trop déséquilibrées en longueur (" + ratio.toFixed(1) + ")");
+  // Contexte : présent partout, arguments de longueur comparable pour ne favoriser aucun camp.
+  assert(q.contexte && q.arguments, q.id + " : contexte ou arguments manquants");
+  const ra = Math.max(q.arguments.a.length, q.arguments.b.length) / Math.min(q.arguments.a.length, q.arguments.b.length);
+  assert(ra < 1.6, q.id + " : arguments trop déséquilibrés en longueur (" + ra.toFixed(1) + ")");
 });
 
 // 3. Calcul.

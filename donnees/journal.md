@@ -2,6 +2,13 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 13 décembre 2026 — Revue du code (version 4.4.1)
+
+- **Bug corrigé** : un double clic sur « Passer » (ou une touche) à la dernière question, avant l'affichage des résultats, provoquait une erreur JavaScript.
+- **Clavier** : l'échelle de réponse se comporte comme un groupe de boutons radio (un seul arrêt de tabulation, flèches pour se déplacer, Entrée ou Espace pour répondre) ; le focus reste dans l'échelle d'une question à l'autre.
+- Barre de progression inutilisée supprimée ; durée annoncée portée à 10 minutes (52 sujets) ; page Confidentialité : mention du chargement des polices depuis Google Fonts.
+- Test ajouté : chaque question a un contexte et des arguments de longueur comparable.
+
 ## 13 décembre 2026 — Revue des candidats et des questions (version 4.4)
 
 - **Marine Tondelier** retire sa candidature (accord Écologistes–LFI approuvé à 67 %) : fiche déplacée dans `archives/`, résumé de Jean-Luc Mélenchon mis à jour. 35 candidats.

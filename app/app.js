@@ -170,11 +170,14 @@
 
     var choisi = r && !r.passe ? versIndex(q.id, r.valeur) : null;
     var echelle = $("q-echelle");
+    // Au clavier, le focus reste dans l'échelle d'une question à l'autre.
+    var focusEchelle = echelle.contains(document.activeElement);
     echelle.innerHTML = "";
     for (var i = 0; i < 5; i++) {
       (function (i) {
         echelle.appendChild(el("button", {
           "class": "point t" + i, role: "radio", "aria-checked": choisi === i ? "true" : "false",
+          tabindex: i === (choisi === null ? 2 : choisi) ? "0" : "-1",
           "aria-label": LIBELLES_ECHELLE[i], title: LIBELLES_ECHELLE[i],
           onclick: function () { repondre(i); },
           onmouseenter: function () { pencher(i); }, onmouseleave: function () { pencher(choisi); },
@@ -183,6 +186,7 @@
       })(i);
     }
     pencher(choisi);
+    if (focusEchelle) echelle.querySelector("[tabindex=\"0\"]").focus();
     majNiveau(r && !r.passe ? Score.niveauDe(r) : "normal");
     $("btn-precedent").disabled = etat.index === 0;
     $("btn-resultats-direct").hidden = Object.keys(reponsesValides()).length < 5;
@@ -211,13 +215,17 @@
     sauver();
     return true;
   }
+  // Vrai quand le questionnaire est fini mais que la vue n'a pas encore basculé vers les résultats
+  // (le changement d'adresse est asynchrone) : un clic ou une touche dans cet intervalle est ignoré.
+  function horsQuestionnaire() { return etat.index >= D.questions.length; }
   function repondre(index) {
-    if (avance) return;
+    if (avance || horsQuestionnaire()) return;
     var q = D.questions[etat.index];
     etat.reponses[q.id] = { valeur: versValeur(q.id, index), niveau: niveauCourant };
     sauver();
     document.querySelectorAll("#q-echelle .point").forEach(function (p, i) {
       p.setAttribute("aria-checked", i === index ? "true" : "false");
+      p.setAttribute("tabindex", i === index ? "0" : "-1");
     });
     pencher(index);
     // Courte pause pour voir son choix avant de passer à la suite.
@@ -225,6 +233,7 @@
   }
   function passer() {
     if (finirAvance()) { rendreQuestion(); return; }   // la réponse donnée est gardée
+    if (horsQuestionnaire()) return;
     var q = D.questions[etat.index];
     etat.reponses[q.id] = { passe: true };
     etat.index++;
@@ -251,7 +260,18 @@
   document.addEventListener("keydown", function (e) {
     if ($("vue-questionnaire").hidden || e.altKey || e.ctrlKey || e.metaKey) return;
     var n = parseInt(e.key, 10);
+    var points = Array.prototype.slice.call(document.querySelectorAll("#q-echelle .point"));
+    var i = points.indexOf(document.activeElement);
     if (n >= 1 && n <= 5) { e.preventDefault(); repondre(n - 1); }
+    else if (i !== -1 && /^Arrow(Left|Right|Up|Down)$/.test(e.key)) {
+      // Dans l'échelle (groupe de boutons radio), les flèches déplacent le focus sans répondre ;
+      // Entrée ou Espace valident le point.
+      e.preventDefault();
+      var j = Math.max(0, Math.min(4, i + (e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 1)));
+      points[i].setAttribute("tabindex", "-1");
+      points[j].setAttribute("tabindex", "0");
+      points[j].focus();
+    }
     else if (e.key === "ArrowLeft") { e.preventDefault(); precedent(); }
   });
 
