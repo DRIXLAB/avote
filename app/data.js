@@ -3655,9 +3655,9 @@ window.AVOTE_DATA = {
   {
    "id": "melenchon",
    "nom": "Jean-Luc Mélenchon",
-   "parti": "La France insoumise",
+   "parti": "La France insoumise, avec Les Écologistes",
    "site": "https://melenchon2027.fr/",
-   "resume": "Soutenu par Les Écologistes depuis l'accord de coalition approuvé par leurs adhérents le 13 décembre 2026 (retrait de Marine Tondelier) et par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
+   "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
    "positions": {
     "smic": {
      "valeur": 2,
