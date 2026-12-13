@@ -73,10 +73,6 @@
     return n;
   }
   function $(id) { return document.getElementById(id); }
-  function initiales(nom) {
-    return nom.replace(/\(.*\)/, "").trim().split(/[\s-]+/).filter(function (m) { return /^[A-ZÉÈ]/.test(m); })
-      .map(function (m) { return m[0]; }).slice(0, 2).join("");
-  }
   var CHEVRON = '<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
   // ---------- Navigation ----------
@@ -461,7 +457,6 @@
       }
     }, [
       el("span", { "class": "rang", text: rang === null ? "–" : String(rang) }),
-      el("span", { "class": "avatar", "aria-hidden": "true", text: initiales(c.nom) }),
       el("span", { "class": "nom" }, [el("strong", { text: c.nom }), el("small", { text: c.parti })]),
       el("span", { "class": "jauge", "aria-hidden": "true", title: "Fourchette " + it.min + " à " + it.max + " %" }, [
         el("i", { "class": "fourchette", style: "left:" + it.min + "%;width:" + Math.max(0, it.max - it.min) + "%" }),
