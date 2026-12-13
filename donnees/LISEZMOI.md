@@ -80,3 +80,7 @@ Ensuite, renseigner la position des candidats sur cette question : sans cela, el
 **Nouveau thème.** L'ajouter dans `themes` de `questions.json`, avec au moins une question.
 
 **Supprimer ou renommer une question.** Retirer aussi la clé correspondante dans chaque fichier candidat, sinon le script le signalera. Les réponses déjà enregistrées par les visiteurs sur une question supprimée sont ignorées sans erreur.
+
+**Modifier le contexte d'une question.** Dans `questions.json`, `contexte` décrit la situation actuelle en quelques phrases factuelles et datées ; `arguments.a` et `arguments.b` résument, en une phrase de longueur comparable, ce qu'avancent les défenseurs de la proposition a et de la proposition b. Rester descriptif, attribuer les arguments à leurs défenseurs (« ses partisans avancent… ») et ne jamais conclure.
+
+**Candidat retiré de la liste de référence.** Déplacer son fichier dans `donnees/archives/` (il n'est plus lu par l'application) et le noter dans le journal.

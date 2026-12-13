@@ -21,15 +21,15 @@
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Retraite à trois étages obligatoires, dont un étage d'épargne (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "Retraite « par capitalisation publique à rendement fixe dans le cadre du Fonds France », 15 milliards par an. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "depense": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Loi organique de réduction des déficits, sous 3 % en 2031 (mesures 1 et 2) (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Une trajectoire réaliste pour passer sous les 3 % de déficits en 2031 » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "fonct": {
       "valeur": -1,
@@ -39,32 +39,32 @@
       "date": "2026-12-12"
     },
     "impent": {
-      "valeur": 2,
+      "valeur": 1,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Supprimer les impôts de production (mesure 65) (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Supprimer les impôts de production […] et les intégrer dans l'impôt sur les sociétés » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "isf": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Rétablir l'ISF sur un barème proche de 2016, dans un impôt unique sur le patrimoine (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Rétablissant l'Impôt sur la Fortune, suivant un barème proche de celui de 2016 » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "succ": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Successions en ligne directe exonérées jusqu'à 1 M€, « solidarité pour les gros » (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Exonérant jusqu'à un million d'euros les successions en ligne directe » puis forte progressivité (50 à 60 %) (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "nation": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Nationaliser les autoroutes à la fin des concessions (mesure 59) (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Nationaliser les autoroutes. Reprendre en régie directe les autoroutes à la fin des concessions » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "protec": {
       "valeur": 1,
@@ -103,30 +103,32 @@
       "date": "2026-12-12"
     },
     "otan": {
-      "valeur": -1,
+      "valeur": -2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "note": "« Réformer l'Organisation du Traité de l'Atlantique Nord pour y inscrire un pilier de défense européen » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "ukraine": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Pérenniser le soutien financier et de défense à l'Ukraine (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Une pérennisation de l'effort de soutien financier et de défense à l'Ukraine » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "defense": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "Prochaine programmation militaire visant 3,5 % du PIB (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Préparer la LPM 2031-2036 visant les 3,5 % du PIB consacrés à la défense » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "nucle": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
-      "note": "« nucléaire et renouvelable contre les énergies fossiles » (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Il faudra poursuivre le programme des six EPR2 » avant d'envisager les tranches suivantes. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "enr": {
       "valeur": 1,
@@ -155,7 +157,14 @@
       "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
       "note": "Vote blanc reconnu et comptabilisé, nouvelle élection s'il atteint 50 % (texte relevé via votons-2027.fr).",
       "date": "2026-12-12"
+    },
+    "smic": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+      "note": "« Plus de 100 euros » nets de plus par mois au salaire minimum, à terme. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

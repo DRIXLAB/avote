@@ -48,30 +48,30 @@
     },
     "depense": {
       "valeur": -2,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Budget et dette payés par les profits patronaux, embauches massives dans les services publics (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Budget et dette payés par les profits patronaux, embauches massives dans les services publics Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "fonct": {
       "valeur": -2,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Des centaines de milliers d'embauches dans les hôpitaux, Ehpad, écoles et transports publics (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Des centaines de milliers d'embauches dans les hôpitaux, Ehpad, écoles et transports publics Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "impent": {
       "valeur": -2,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Faire reposer la fiscalité sur les profits du capital, réquisitionner les profits (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Faire reposer la fiscalité sur les profits du capital, réquisitionner les profits Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "isf": {
       "valeur": 2,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Fiscalité reposant exclusivement sur la classe riche (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Fiscalité reposant exclusivement sur la classe riche Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "succ": {
@@ -82,8 +82,8 @@
     "nation": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Expropriation sans indemnité des grands groupes, à commencer par le pétrole et l'armement (texte relevé via votons-2027.fr).",
+      "source": "https://www.nathalie-arthaud.info/",
+      "note": "« Les travailleurs devront exproprier les capitalistes » pour planifier l'économie (site de campagne, lu le 12/12/2026).",
       "date": "2026-12-12"
     },
     "protec": {
@@ -103,9 +103,9 @@
     },
     "immig": {
       "valeur": -2,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Liberté de circulation et d'installation (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Liberté de circulation et d'installation Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "sol": {
@@ -125,9 +125,9 @@
     },
     "regul": {
       "valeur": -2,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Régularisation de tous les sans-papiers (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Régularisation de tous les sans-papiers Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "regroup": {
@@ -147,16 +147,16 @@
     },
     "cannabis": {
       "valeur": 1,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Dépénalisation du cannabis (consommateurs et vendeurs) (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Dépénalisation du cannabis (consommateurs et vendeurs) Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "finvie": {
       "valeur": 2,
-      "statut": "sourcee",
-      "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "Permettre le suicide assisté et l'euthanasie avec garde-fous (texte relevé via votons-2027.fr).",
+      "statut": "deduite",
+      "source": "https://votons-2027.fr/",
+      "note": "Permettre le suicide assisté et l'euthanasie avec garde-fous Citation relayée par votons-2027.fr, qui l'attribue au dépliant de campagne ; absente de ce dépliant à la lecture : position constante de LO, source primaire 2027 non retrouvée.",
       "date": "2026-12-12"
     },
     "surveil": {
@@ -183,9 +183,9 @@
       "valeur": -2,
       "statut": "sourcee",
       "source": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/11/Depliant-NA-3nov.pdf",
-      "note": "« non à la course à l'armement » (texte relevé via votons-2027.fr).",
+      "note": "« Les budgets militaires et les profits des marchands d'armes explosent » ; « ne nous laissons pas embrigader » (dépliant de campagne, lu le 12/12/2026).",
       "date": "2026-12-12"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

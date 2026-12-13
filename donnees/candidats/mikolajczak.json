@@ -9,44 +9,107 @@
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://parti-equinoxe.fr/programme-2027/",
-      "note": "Clauses de sauvegarde sanitaires, sociales et environnementales pour accéder au marché européen (texte relevé via votons-2027.fr).",
+      "note": "Clauses de sauvegarde sanitaires, sociales et environnementales pour accéder au marché européen (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "taxener": {
-      "valeur": -2,
+      "valeur": -1,
       "statut": "sourcee",
-      "source": "https://parti-equinoxe.fr/programme-2027/",
-      "note": "Taxer les énergies fossiles (carburant, fioul, gaz) selon leurs émissions, avec redistribution (texte relevé via votons-2027.fr).",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "Énergies fossiles taxées selon leurs émissions, mais « baisser l'accise sur l'électricité » de 18 €/MWh. (site lu le 12/12/2026).",
       "date": "2026-12-12"
     },
     "taxeco": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://parti-equinoxe.fr/programme-2027/",
-      "note": "Taxe carbone dont 80 % reviennent chaque mois aux ménages (texte relevé via votons-2027.fr).",
+      "note": "Taxe carbone dont 80 % reviennent chaque mois aux ménages (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "pesti": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://parti-equinoxe.fr/programme-2027/",
-      "note": "Fin des dérogations d'urgence, respect des avis de l'Anses et des interdictions européennes (texte relevé via votons-2027.fr).",
+      "note": "Fin des dérogations d'urgence, respect des avis de l'Anses et des interdictions européennes (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "propor": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://parti-equinoxe.fr/programme-2027/",
-      "note": "Députés élus à la proportionnelle avec ancrage territorial (scrutin mixte) (texte relevé via votons-2027.fr).",
+      "note": "Députés élus à la proportionnelle avec ancrage territorial (scrutin mixte) (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "voteblanc": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://parti-equinoxe.fr/programme-2027/",
-      "note": "Vote blanc pris en compte dans la composition de l'Assemblée nationale (texte relevé via votons-2027.fr).",
+      "note": "Vote blanc pris en compte dans la composition de l'Assemblée nationale (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "chomage": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "« Plafonner les grandes allocations chômage » : allocation maximale ramenée de 8 000 à 5 600 € par mois (contre-budget 2027) (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "isf": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "« Impôt sur la fortune rétabli » ; 16,1 milliards d'effort demandés sur le patrimoine (contre-budget 2027) (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "succ": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "« Taxer les grands héritages : +9,5 Mds d'euros », pacte Dutreil recentré (contre-budget 2027) (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "impent": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "15 milliards demandés aux grandes entreprises (exonérations réduites, crédit d'impôt recherche recentré), mais allègement de la C3S pour l'industrie. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "medecins": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/programme-2027/",
+      "note": "« Les installations de médecins libéraux sont conditionnées aux besoins prioritaires » de chaque territoire. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "ia": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "« Investir dans l'IA et le numérique : +0,7 Md d'euros » (calcul, recherche, IA dans les services publics) (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "nucle": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "Deux milliards prêtés à EDF « pour les EPR2 » et 0,3 milliard aux petits réacteurs modulaires. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "enr": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "Soutien au solaire et à l'éolien (0,8 milliard), aux côtés du nucléaire. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "ame": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/contre-budget-2027/",
+      "note": "Refus de reprendre les 0,2 milliard d'économies prévues par le Gouvernement « sur l'aide médicale de l'État » (site lu le 12/12/2026).",
       "date": "2026-12-12"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

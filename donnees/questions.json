@@ -53,7 +53,12 @@
       "a": "Le SMIC devrait continuer d'évoluer au rythme actuel, pour préserver l'emploi.",
       "b": "Le SMIC devrait être nettement augmenté, pour améliorer le pouvoir d'achat.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "Au 1er janvier 2026, le SMIC brut est de 12,02 € de l'heure, soit environ 1 823 € brut par mois à temps plein (autour de 1 440 € net). Il est revalorisé automatiquement chaque année en fonction de l'inflation et d'une partie de la hausse des salaires ouvriers ; le gouvernement peut décider d'un « coup de pouce » supplémentaire. Environ un salarié sur six est payé au SMIC.",
+      "arguments": {
+        "a": "Une hausse rapide augmente le coût du travail peu qualifié, ce qui pourrait freiner les embauches, peser sur les petites entreprises et tasser l'écart avec les salaires juste au-dessus.",
+        "b": "Le SMIC ne suffit plus à vivre correctement avec la hausse des prix du logement, de l'énergie et de l'alimentation ; une hausse soutiendrait aussi la consommation."
+      }
     },
     {
       "id": "indexsal",
@@ -62,7 +67,12 @@
       "a": "Les salaires devraient être fixés par la négociation dans les entreprises et les branches, sans indexation automatique.",
       "b": "Les salaires devraient être automatiquement indexés sur la hausse des prix.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "Seuls le SMIC et la plupart des prestations sociales sont indexés automatiquement sur les prix. Les autres salaires sont fixés par la négociation dans les entreprises et les branches : l'indexation générale a été abandonnée en 1983 pour casser la spirale prix-salaires.",
+      "arguments": {
+        "a": "L'indexation automatique peut entretenir l'inflation (les prix montent parce que les salaires montent) et retire de la souplesse aux entreprises selon leur situation.",
+        "b": "Sans indexation, les salariés perdent du pouvoir d'achat à chaque poussée d'inflation, comme en 2022-2023, en attendant que les négociations rattrapent les prix."
+      }
     },
     {
       "id": "temps",
@@ -71,7 +81,12 @@
       "a": "La durée du travail devrait rester la même ou augmenter, pour produire davantage.",
       "b": "La durée du travail devrait baisser sans perte de salaire, pour mieux partager l'emploi.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "La durée légale du travail est de 35 heures par semaine depuis 2000 ; au-delà, les heures sont des heures supplémentaires, majorées. La durée effective des salariés à temps plein est en moyenne plus élevée, autour de 37 heures. Certaines entreprises expérimentent la semaine de quatre jours, à durée égale ou réduite.",
+      "arguments": {
+        "a": "Travailler davantage augmenterait la production, les recettes publiques et les revenus, à un moment où le pays doit financer sa dette, sa défense et le vieillissement.",
+        "b": "Réduire le temps de travail sans baisse de salaire répartirait mieux l'emploi, améliorerait la santé et la vie personnelle, et accompagnerait les gains de productivité."
+      }
     },
     {
       "id": "licen",
@@ -80,7 +95,12 @@
       "a": "Les entreprises devraient pouvoir licencier dans le cadre du droit actuel, pour s'adapter.",
       "b": "Les licenciements devraient être interdits dans les entreprises qui font des bénéfices, pour protéger l'emploi.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "Une entreprise peut licencier pour motif économique en cas de difficultés, de mutations technologiques ou pour sauvegarder sa compétitivité, même si elle fait des bénéfices. Au-delà de dix licenciements, un plan de sauvegarde de l'emploi est obligatoire, contrôlé par l'administration.",
+      "arguments": {
+        "a": "La possibilité d'ajuster ses effectifs permet aux entreprises de s'adapter et les rend moins hésitantes à embaucher ; une interdiction pourrait faire fuir les investisseurs.",
+        "b": "Licencier quand on verse des dividendes revient à faire payer aux salariés et à la collectivité le maintien des profits ; l'interdiction protégerait l'emploi industriel."
+      }
     },
     {
       "id": "chomage",
@@ -89,7 +109,12 @@
       "a": "L'assurance chômage devrait être plus protectrice : durées et montants d'indemnisation rétablis ou améliorés.",
       "b": "Les règles de l'assurance chômage devraient être durcies (durées plus courtes, allocations plafonnées), pour inciter à reprendre un emploi.",
       "axe": "eco",
-      "sens": 1
+      "sens": 1,
+      "contexte": "L'assurance chômage est financée surtout par les cotisations patronales et par l'impôt (CSG). Les réformes de 2019, 2023 et 2025 ont durci l'accès et réduit la durée d'indemnisation : depuis 2023, elle baisse de 25 % quand le chômage est bas (18 mois au maximum pour les moins de 55 ans).",
+      "arguments": {
+        "a": "Une indemnisation plus longue et plus élevée protège les personnes qui perdent leur emploi et leur laisse le temps de retrouver un poste qui leur correspond.",
+        "b": "Des règles plus strictes encourageraient le retour à l'emploi alors que des secteurs peinent à recruter, et réduiraient les dépenses du régime."
+      }
     },
     {
       "id": "rsa",
@@ -99,17 +124,27 @@
       "a": "Les minima sociaux devraient être revalorisés et versés sans contrepartie d'activité.",
       "b": "Les minima sociaux devraient être conditionnés à une activité et plafonnés, pour que le travail rapporte toujours davantage.",
       "axe": "eco",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Le revenu de solidarité active (RSA) est d'environ 650 € par mois pour une personne seule sans ressources (2025). Depuis janvier 2025, ses bénéficiaires sont inscrits à France Travail et doivent en principe accomplir 15 heures d'activité par semaine (formation, stage, démarches), avec des exceptions.",
+      "arguments": {
+        "a": "Les minima sociaux sont un filet de sécurité : les conditionner ou les plafonner risque de pousser vers la grande pauvreté des personnes déjà éloignées de l'emploi.",
+        "b": "Une contrepartie d'activité aide au retour vers l'emploi et garantit que le travail rapporte toujours plus que les aides."
+      }
     },
     {
       "id": "r62",
       "theme": "travail",
       "titre": "Âge de départ à la retraite",
-      "aide": "Il est fixé à 64 ans depuis la réforme de 2023.",
+      "aide": "La réforme de 2023 le porte progressivement de 62 à 64 ans ; sa mise en œuvre est suspendue jusqu'en 2028.",
       "a": "L'âge de départ devrait rester à 64 ans ou être reculé, pour équilibrer le système.",
       "b": "L'âge de départ devrait revenir à 62 ans ou moins, pour partir plus tôt.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "La réforme de 2023 porte progressivement l'âge légal de 62 à 64 ans. Sa mise en œuvre a été suspendue fin 2025 jusqu'au 1er janvier 2028 par la loi de financement de la Sécurité sociale pour 2026. Le système de retraite reste en déficit selon le Conseil d'orientation des retraites, avec de moins en moins d'actifs pour un retraité.",
+      "arguments": {
+        "a": "Avec l'allongement de l'espérance de vie et le vieillissement, travailler plus longtemps est le moyen le plus direct d'équilibrer le système sans baisser les pensions ni augmenter les cotisations.",
+        "b": "Reculer l'âge pénalise surtout ceux qui ont commencé tôt et ont des métiers pénibles ; le financement peut venir d'autres ressources, comme des cotisations plus élevées ou une taxation du capital."
+      }
     },
     {
       "id": "capi",
@@ -118,7 +153,12 @@
       "a": "Les retraites devraient rester financées par les cotisations des actifs (répartition).",
       "b": "Une part de chaque retraite devrait être obligatoirement épargnée et placée (capitalisation).",
       "axe": "eco",
-      "sens": 1
+      "sens": 1,
+      "contexte": "En France, les retraites sont presque entièrement financées par répartition : les cotisations des actifs paient les pensions des retraités. L'épargne retraite individuelle (plan d'épargne retraite) existe, mais elle est facultative. D'autres pays, comme la Suède ou les Pays-Bas, imposent une part de capitalisation.",
+      "arguments": {
+        "a": "La répartition repose sur la solidarité entre générations et ne dépend pas des marchés financiers, dont les krachs peuvent amputer l'épargne des futurs retraités.",
+        "b": "Une part de capitalisation diversifie le financement face au vieillissement, profite du rendement des placements et peut financer les entreprises françaises."
+      }
     },
     {
       "id": "depense",
@@ -127,7 +167,12 @@
       "a": "L'État devrait maintenir ou augmenter ses dépenses, pour financer les services publics.",
       "b": "L'État devrait réduire fortement ses dépenses, pour diminuer la dette.",
       "axe": "eco",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Les dépenses publiques représentent environ 57 % de la richesse nationale (PIB), l'un des niveaux les plus élevés d'Europe. La dette publique dépasse 115 % du PIB fin 2025 et le déficit tourne autour de 5 % du PIB ; les règles européennes visent 3 %.",
+      "arguments": {
+        "a": "Couper fortement dans les dépenses dégraderait des services publics déjà sous tension (hôpital, école, justice) et pourrait freiner l'activité ; d'autres leviers existent, comme la hausse de certains impôts.",
+        "b": "Le coût de la dette augmente avec les taux d'intérêt et limite les marges de manœuvre ; réduire les dépenses éviterait de reporter la charge sur les générations futures."
+      }
     },
     {
       "id": "fonct",
@@ -136,7 +181,12 @@
       "a": "Le nombre d'agents publics devrait être maintenu ou augmenté, pour renforcer les services.",
       "b": "Le nombre d'agents publics devrait diminuer, pour alléger les dépenses.",
       "axe": "eco",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Les trois fonctions publiques (État, collectivités locales, hôpitaux) emploient environ 5,7 millions d'agents, soit un emploi sur cinq. Les effectifs augmentent légèrement depuis plusieurs années, surtout dans les collectivités et la santé.",
+      "arguments": {
+        "a": "Hôpitaux, écoles, police ou justice manquent de personnel ; réduire les effectifs dégraderait la qualité du service rendu, notamment hors des grandes villes.",
+        "b": "Moins d'agents, grâce à la simplification et au numérique, allégerait la dépense publique et la bureaucratie, sans forcément nuire au service."
+      }
     },
     {
       "id": "impent",
@@ -145,7 +195,12 @@
       "a": "Les impôts et cotisations des entreprises devraient être maintenus, pour financer l'action publique.",
       "b": "Les impôts et cotisations des entreprises devraient baisser fortement, pour soutenir l'activité.",
       "axe": "eco",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Le taux de l'impôt sur les sociétés est de 25 % depuis 2022. Les entreprises paient aussi des « impôts de production » (CVAE, cotisation foncière…), en partie réduits depuis 2021, et des cotisations sociales, allégées sur les bas salaires. Elles reçoivent par ailleurs de nombreuses aides publiques.",
+      "arguments": {
+        "a": "Ces recettes financent les services publics dont les entreprises profitent ; les baisser creuserait le déficit, alors que les aides aux entreprises sont déjà importantes.",
+        "b": "La France taxe plus la production que ses voisins ; baisser ces prélèvements renforcerait la compétitivité, l'investissement et la réindustrialisation."
+      }
     },
     {
       "id": "isf",
@@ -154,7 +209,12 @@
       "a": "La fiscalité du patrimoine devrait être maintenue ou allégée, pour encourager l'investissement.",
       "b": "Les patrimoines les plus élevés devraient être davantage imposés, pour réduire les inégalités.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "L'impôt de solidarité sur la fortune (ISF) a été remplacé en 2018 par l'impôt sur la fortune immobilière (IFI), qui ne porte que sur l'immobilier au-delà de 1,3 million d'euros. Les revenus du capital sont imposés au taux forfaitaire de 30 % (« flat tax »). Une taxe minimale de 2 % sur les patrimoines de plus de 100 millions d'euros (« taxe Zucman ») a été débattue au Parlement en 2025 sans être adoptée.",
+      "arguments": {
+        "a": "Taxer davantage le patrimoine pousse des contribuables et des capitaux à partir, et pénalise l'investissement dans les entreprises.",
+        "b": "Les plus grandes fortunes paient proportionnellement peu d'impôt ; les taxer davantage réduirait les inégalités et rapporterait des recettes."
+      }
     },
     {
       "id": "succ",
@@ -163,7 +223,12 @@
       "a": "Les droits de succession devraient être maintenus, voire augmentés sur les plus gros héritages.",
       "b": "Les droits de succession devraient être allégés, notamment entre parents et enfants.",
       "axe": "eco",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Chaque enfant peut recevoir 100 000 € de chacun de ses parents sans payer de droits, tous les 15 ans ; au-delà, le taux augmente par tranches jusqu'à 45 %. Des dispositifs (assurance-vie, pacte Dutreil pour les entreprises familiales) réduisent fortement l'imposition de certains héritages, souvent les plus importants.",
+      "arguments": {
+        "a": "L'héritage creuse les inégalités entre ceux qui reçoivent beaucoup et les autres ; mieux imposer les gros héritages financerait l'égalité des chances.",
+        "b": "Transmettre à ses enfants le fruit d'une vie de travail, déjà imposé, est légitime ; des droits plus faibles aideraient les familles et la transmission des entreprises."
+      }
     },
     {
       "id": "nation",
@@ -172,14 +237,24 @@
       "a": "Des secteurs comme l'énergie, les autoroutes ou les banques peuvent être gérés par le privé, sous contrôle de l'État.",
       "b": "L'État devrait reprendre le contrôle direct de secteurs comme l'énergie, les autoroutes ou les banques.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "L'État détient 100 % d'EDF depuis 2023 et des participations dans d'autres entreprises (Engie, SNCF, La Poste…). Les autoroutes sont gérées par des sociétés privées dans le cadre de concessions qui arrivent à échéance entre 2031 et 2036. Les grandes banques sont privées.",
+      "arguments": {
+        "a": "Le privé, encadré par des contrats et des régulateurs, peut gérer efficacement ces activités sans mobiliser l'argent public nécessaire à un rachat.",
+        "b": "Pour des biens essentiels, le contrôle public permet de fixer les prix et les investissements selon l'intérêt général plutôt que selon la rentabilité."
+      }
     },
     {
       "id": "protec",
       "theme": "industrie",
       "titre": "Commerce international",
       "a": "La France devrait continuer à commercer librement et à signer des accords de libre-échange.",
-      "b": "La France devrait protéger davantage sa production : droits de douane, refus de nouveaux accords."
+      "b": "La France devrait protéger davantage sa production : droits de douane, refus de nouveaux accords.",
+      "contexte": "La politique commerciale relève de l'Union européenne, qui négocie les accords et fixe les droits de douane pour tous ses membres. Plusieurs accords sont contestés en France, notamment l'accord UE-Mercosur, critiqué par une grande partie des agriculteurs et des responsables politiques.",
+      "arguments": {
+        "a": "Le commerce ouvert donne accès à des marchés pour les exportateurs français et fait baisser les prix pour les consommateurs ; les droits de douane entraînent souvent des représailles.",
+        "b": "Des importations produites avec moins de normes sociales et environnementales concurrencent déloyalement les producteurs français ; les protéger préserve l'emploi et la souveraineté."
+      }
     },
     {
       "id": "prixagri",
@@ -188,14 +263,24 @@
       "a": "Les prix agricoles devraient rester fixés par le marché et la négociation entre producteurs et distributeurs.",
       "b": "L'État devrait garantir aux agriculteurs des prix planchers couvrant leurs coûts de production.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "Les lois EGalim (2018, 2021, 2023) imposent de tenir compte des coûts de production dans les contrats entre agriculteurs, industriels et distributeurs, sans garantir un prix minimum. Une partie importante des agriculteurs a un revenu faible, ce qui a nourri les mobilisations de 2024 et 2025.",
+      "arguments": {
+        "a": "Des prix fixés par l'État risquent de rigidifier les marchés, de pénaliser la compétitivité à l'export et d'augmenter les prix pour les consommateurs.",
+        "b": "Sans prix plancher, les agriculteurs restent en position de faiblesse face à la grande distribution et vendent parfois en dessous de leurs coûts."
+      }
     },
     {
       "id": "ia",
       "theme": "industrie",
       "titre": "Intelligence artificielle",
       "a": "Le développement de l'intelligence artificielle et des centres de données devrait être fortement encouragé, pour ne pas prendre de retard.",
-      "b": "Le développement de l'intelligence artificielle et des centres de données devrait être davantage encadré ou taxé, pour ses effets sur l'emploi, l'énergie et l'eau."
+      "b": "Le développement de l'intelligence artificielle et des centres de données devrait être davantage encadré ou taxé, pour ses effets sur l'emploi, l'énergie et l'eau.",
+      "contexte": "L'Union européenne encadre l'intelligence artificielle par un règlement adopté en 2024 (AI Act), appliqué progressivement. La France a annoncé en 2025 des investissements privés de plus de 100 milliards d'euros, notamment dans des centres de données, gros consommateurs d'électricité et parfois d'eau.",
+      "arguments": {
+        "a": "L'IA est une révolution économique et militaire ; freiner son développement ferait dépendre la France des États-Unis et de la Chine, alors que son électricité bas carbone est un atout.",
+        "b": "L'IA peut supprimer des emplois et ses centres de données consomment beaucoup d'énergie et d'eau ; un encadrement ou une taxe permettrait d'en maîtriser les effets."
+      }
     },
     {
       "id": "loyers",
@@ -205,14 +290,24 @@
       "a": "Le contrôle des loyers devrait être supprimé, ou laissé au choix des villes, pour encourager l'offre de logements.",
       "b": "Les loyers devraient être encadrés, voire gelés, sur tout le territoire.",
       "axe": "eco",
-      "sens": -1
+      "sens": -1,
+      "contexte": "L'encadrement des loyers fixe un loyer maximal selon le quartier et le type de logement. Il s'applique à titre expérimental dans des villes volontaires (Paris, Lille, Lyon, Bordeaux, Montpellier, plusieurs communes d'Île-de-France…). Dans les « zones tendues », la hausse des loyers à la relocation est aussi limitée.",
+      "arguments": {
+        "a": "Plafonner les loyers décourage les propriétaires de louer et d'investir, ce qui réduit l'offre de logements et peut aggraver la pénurie.",
+        "b": "Les loyers pèsent de plus en plus lourd dans le budget des ménages ; l'encadrement protège les locataires là où le marché est le plus tendu."
+      }
     },
     {
       "id": "taxener",
       "theme": "vie",
       "titre": "Taxes sur l'énergie",
       "a": "Les taxes sur l'électricité, le gaz et les carburants devraient être maintenues, pour financer le budget et la transition.",
-      "b": "Les taxes sur l'électricité, le gaz et les carburants devraient baisser nettement, pour le pouvoir d'achat."
+      "b": "Les taxes sur l'électricité, le gaz et les carburants devraient baisser nettement, pour le pouvoir d'achat.",
+      "contexte": "Les taxes représentent environ la moitié du prix d'un litre de carburant. Sur l'électricité, l'accise (taxe principale) a été abaissée pendant la crise énergétique, puis relevée en 2025. Ces taxes rapportent plusieurs dizaines de milliards d'euros par an à l'État.",
+      "arguments": {
+        "a": "Ces recettes sont nécessaires au budget et à la transition ; les baisser profiterait aussi aux plus gros consommateurs et encouragerait la consommation d'énergies fossiles.",
+        "b": "L'énergie est une dépense contrainte, surtout pour les ménages modestes et ruraux ; baisser les taxes soulagerait directement leur pouvoir d'achat."
+      }
     },
     {
       "id": "marchelec",
@@ -220,14 +315,24 @@
       "titre": "Prix de l'électricité",
       "aide": "Le prix de l'électricité dépend en partie d'un marché commun aux pays européens.",
       "a": "La France devrait rester dans le marché européen de l'électricité, en le réformant avec ses partenaires si besoin.",
-      "b": "La France devrait fixer elle-même ses prix de l'électricité, selon ses propres coûts de production, quitte à sortir du marché européen."
+      "b": "La France devrait fixer elle-même ses prix de l'électricité, selon ses propres coûts de production, quitte à sortir du marché européen.",
+      "contexte": "La France fait partie du marché européen de l'électricité, où le prix de gros dépend souvent de la dernière centrale appelée, parfois au gaz. Le mécanisme qui permettait aux fournisseurs d'acheter une partie du nucléaire d'EDF à prix fixe (ARENH) a pris fin le 31 décembre 2025 ; un nouveau mécanisme de partage des revenus du nucléaire l'a remplacé.",
+      "arguments": {
+        "a": "Le marché européen permet d'importer et d'exporter de l'électricité selon les besoins, ce qui sécurise l'approvisionnement ; il peut être réformé de l'intérieur.",
+        "b": "La France produit une électricité nucléaire peu chère ; fixer ses prix selon ses coûts protégerait les ménages et l'industrie des flambées liées au gaz."
+      }
     },
     {
       "id": "medecins",
       "theme": "services",
       "titre": "Accès aux médecins",
       "a": "Les médecins devraient rester libres de s'installer où ils le souhaitent, avec des incitations dans les zones qui en manquent.",
-      "b": "L'installation des médecins devrait être régulée, ou des années d'exercice imposées dans les zones qui en manquent."
+      "b": "L'installation des médecins devrait être régulée, ou des années d'exercice imposées dans les zones qui en manquent.",
+      "contexte": "Les médecins libéraux sont libres de s'installer où ils veulent. Des aides financières incitent à s'installer dans les zones qui en manquent. En 2025, l'Assemblée nationale a adopté une proposition de loi visant à réguler l'installation dans les zones bien dotées ; la question reste discutée avec le Sénat.",
+      "arguments": {
+        "a": "La contrainte risque de décourager les vocations et l'installation en libéral ; mieux vaut améliorer les conditions de travail et les incitations.",
+        "b": "Les incitations n'ont pas suffi à résorber les déserts médicaux ; réguler l'installation garantirait un accès aux soins plus égal sur le territoire."
+      }
     },
     {
       "id": "uniforme",
@@ -236,7 +341,12 @@
       "a": "La tenue des élèves devrait rester libre, dans le respect du règlement intérieur.",
       "b": "Une tenue commune (uniforme) devrait être généralisée à l'école.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Aucune tenue commune n'est obligatoire dans les écoles publiques. Une expérimentation de « tenue unique » a été lancée dans une centaine d'établissements volontaires à partir de la rentrée 2024 ; ses résultats sont en cours d'évaluation.",
+      "arguments": {
+        "a": "La liberté de tenue relève des familles et des élèves ; l'uniforme a un coût et son effet sur le climat scolaire et les résultats n'est pas démontré.",
+        "b": "Une tenue commune atténue les différences sociales visibles, limite la pression des marques et renforce le sentiment d'appartenance."
+      }
     },
     {
       "id": "parcoursup",
@@ -244,7 +354,12 @@
       "titre": "Accès à l'enseignement supérieur",
       "aide": "Parcoursup est la plateforme nationale d'admission dans l'enseignement supérieur.",
       "a": "La sélection à l'entrée de l'enseignement supérieur (Parcoursup) devrait être conservée, quitte à l'améliorer.",
-      "b": "Parcoursup devrait être supprimé, avec davantage de places pour que chaque bachelier accède à la filière de son choix."
+      "b": "Parcoursup devrait être supprimé, avec davantage de places pour que chaque bachelier accède à la filière de son choix.",
+      "contexte": "Parcoursup est la plateforme nationale d'admission dans l'enseignement supérieur depuis 2018. Les formations classent les candidats selon leurs dossiers ; certaines filières, faute de places, refusent beaucoup de demandes. La plateforme est critiquée pour son opacité et le stress qu'elle génère.",
+      "arguments": {
+        "a": "Un classement des candidats est nécessaire tant que les places sont limitées ; la plateforme peut être améliorée sans revenir au tirage au sort ou à l'engorgement.",
+        "b": "La sélection crée de l'angoisse et des injustices ; avec davantage de places, chaque bachelier pourrait suivre la filière de son choix."
+      }
     },
     {
       "id": "immig",
@@ -253,7 +368,12 @@
       "a": "L'immigration légale devrait rester à son niveau actuel, ou être facilitée là où l'économie en a besoin.",
       "b": "L'immigration légale devrait être fortement réduite.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Environ 330 000 premiers titres de séjour ont été délivrés en 2023 et 2024, principalement pour les études, la famille et le travail. Les immigrés représentent environ 10 % de la population (INSEE). La politique migratoire dépend aussi en partie de règles européennes et internationales (droit d'asile, Convention européenne des droits de l'homme).",
+      "arguments": {
+        "a": "L'économie a besoin de travailleurs dans plusieurs secteurs (santé, bâtiment, restauration, agriculture), et les étudiants étrangers contribuent à la recherche et au rayonnement du pays.",
+        "b": "Des flux élevés compliquent l'intégration, pèsent sur le logement et les services publics, et une large part de l'opinion souhaite les réduire."
+      }
     },
     {
       "id": "sol",
@@ -263,7 +383,12 @@
       "a": "Être né et avoir grandi en France devrait continuer de permettre de devenir français.",
       "b": "Être né en France ne devrait plus suffire pour devenir français (fin du droit du sol).",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Un enfant né en France de parents étrangers devient français à sa majorité s'il y réside et y a vécu au moins cinq ans depuis ses 11 ans ; il peut le demander dès 13 ans. Le droit du sol a été restreint à Mayotte. Le supprimer partout supposerait de modifier la loi, voire la Constitution selon certains juristes.",
+      "arguments": {
+        "a": "Le droit du sol fait de l'enfance et de la scolarité en France le socle de la nationalité ; le supprimer créerait des jeunes étrangers dans leur propre pays.",
+        "b": "La nationalité devrait reposer sur la filiation ou sur une démarche volontaire, plutôt que sur le seul fait d'être né et d'avoir vécu en France."
+      }
     },
     {
       "id": "ame",
@@ -273,7 +398,12 @@
       "a": "L'Aide médicale d'État devrait être maintenue.",
       "b": "L'Aide médicale d'État devrait être supprimée ou limitée aux urgences.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "L'Aide médicale d'État (AME) prend en charge les soins des étrangers en situation irrégulière qui résident en France depuis au moins trois mois et ont de faibles ressources. Elle compte environ 450 000 bénéficiaires et coûte de l'ordre de 1,2 à 1,3 milliard d'euros par an, soit moins de 0,5 % des dépenses d'assurance maladie. Des rapports ont proposé de la réformer plutôt que de la supprimer.",
+      "arguments": {
+        "a": "Soigner tôt évite des maladies plus graves, des épidémies et des passages aux urgences plus coûteux ; c'est aussi une question de santé publique pour tous.",
+        "b": "Un pays ne devrait pas financer les soins de personnes entrées ou restées illégalement ; une aide limitée aux urgences réduirait les dépenses et l'attractivité de l'immigration irrégulière."
+      }
     },
     {
       "id": "prefnat",
@@ -282,7 +412,12 @@
       "a": "Les étrangers en situation régulière devraient avoir les mêmes droits que les Français.",
       "b": "Les Français devraient être prioritaires sur les étrangers.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Aujourd'hui, les étrangers en situation régulière ont en général accès aux mêmes prestations sociales et au logement social que les Français, parfois après une durée de séjour. Réserver des droits aux Français ou imposer de longues durées de résidence pose des questions de conformité à la Constitution et aux engagements européens et internationaux, selon de nombreux juristes.",
+      "arguments": {
+        "a": "Des étrangers en règle travaillent, cotisent et paient des impôts comme les Français ; les traiter différemment serait injuste et contraire au principe d'égalité.",
+        "b": "La solidarité nationale devrait d'abord bénéficier aux citoyens ; une priorité aux Français réduirait aussi l'attrait des aides pour les candidats à l'immigration."
+      }
     },
     {
       "id": "regul",
@@ -291,7 +426,12 @@
       "a": "Les étrangers sans titre de séjour qui travaillent, étudient ou ont des enfants scolarisés devraient pouvoir être régularisés.",
       "b": "Les régularisations d'étrangers entrés ou restés illégalement devraient être supprimées ou rester très exceptionnelles.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Chaque année, environ 30 000 étrangers sans titre de séjour sont régularisés, au cas par cas, par les préfets (travail, vie familiale, études des enfants). Une circulaire de janvier 2025 a durci les critères appliqués jusqu'alors. Le nombre de personnes en situation irrégulière est estimé à plusieurs centaines de milliers.",
+      "arguments": {
+        "a": "Des personnes qui vivent, travaillent et élèvent leurs enfants en France depuis des années sont déjà intégrées ; les régulariser leur donne des droits et met fin au travail non déclaré.",
+        "b": "Régulariser des personnes entrées ou restées illégalement encourage de nouvelles arrivées irrégulières et affaiblit les règles du séjour."
+      }
     },
     {
       "id": "regroup",
@@ -301,14 +441,24 @@
       "a": "Le regroupement familial devrait être maintenu dans ses conditions actuelles, voire facilité.",
       "b": "Le regroupement familial devrait être fortement restreint ou suspendu.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Le regroupement familial permet à un étranger installé régulièrement depuis au moins 18 mois, disposant de ressources stables et d'un logement adapté, de faire venir son conjoint et ses enfants mineurs. Il concerne de l'ordre de 15 000 personnes par an ; les autres titres pour motif familial (conjoints de Français, notamment) relèvent d'autres procédures. Le droit de mener une vie familiale normale est protégé par la Constitution et la Convention européenne des droits de l'homme.",
+      "arguments": {
+        "a": "Vivre avec sa famille est un droit fondamental ; les familles réunies s'intègrent mieux et les conditions actuelles sont déjà exigeantes.",
+        "b": "Restreindre ou suspendre le regroupement familial réduirait l'immigration non choisie et laisserait le temps de mieux intégrer les personnes déjà présentes."
+      }
     },
     {
       "id": "refimm",
       "theme": "immigration",
       "titre": "Décider de la politique migratoire",
       "a": "Elle devrait être décidée par le Parlement et le gouvernement, comme les autres politiques.",
-      "b": "Elle devrait être soumise directement aux citoyens par référendum."
+      "b": "Elle devrait être soumise directement aux citoyens par référendum.",
+      "contexte": "La Constitution (article 11) permet des référendums sur l'organisation des pouvoirs publics et sur la politique économique, sociale ou environnementale. Selon de nombreux juristes, un référendum sur l'immigration nécessiterait d'abord de réviser la Constitution. Le dernier référendum national date de 2005 (traité constitutionnel européen).",
+      "arguments": {
+        "a": "La politique migratoire touche aux droits fondamentaux et aux engagements internationaux ; elle relève du débat parlementaire, qui permet d'amender et de nuancer.",
+        "b": "Sur un sujet aussi important et clivant, les citoyens devraient pouvoir trancher directement les grandes orientations."
+      }
     },
     {
       "id": "prisons",
@@ -317,7 +467,12 @@
       "a": "La priorité devrait aller à la prévention, à la réinsertion et aux peines alternatives.",
       "b": "La priorité devrait aller à des peines plus sévères et à davantage de places de prison.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Fin 2025, les prisons françaises comptent plus de 84 000 détenus pour environ 62 000 places, une surpopulation régulièrement condamnée par les juridictions françaises et européennes. Un programme de construction de places est en cours. Les peines alternatives (bracelet électronique, travail d'intérêt général) se développent.",
+      "arguments": {
+        "a": "La prévention, la réinsertion et les peines alternatives réduisent davantage la récidive que l'enfermement, qui coûte cher et désocialise.",
+        "b": "Des peines plus sévères et réellement exécutées dissuadent et protègent la population ; il faut des places de prison pour les appliquer."
+      }
     },
     {
       "id": "mineurs",
@@ -326,7 +481,12 @@
       "a": "La justice des mineurs devrait rester distincte de celle des adultes et privilégier l'éducation.",
       "b": "Les mineurs délinquants devraient être jugés plus vite et plus sévèrement, avec moins d'atténuation de peine liée à l'âge.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Les mineurs sont jugés selon un code spécifique (2021), qui privilégie l'éducation ; ils bénéficient d'une « excuse de minorité » qui réduit en principe les peines. Une loi de 2025 a durci certaines règles ; le Conseil constitutionnel en a censuré plusieurs dispositions au nom du principe de justice spécifique aux mineurs.",
+      "arguments": {
+        "a": "Un adolescent est encore en construction ; une réponse éducative adaptée évite d'ancrer des jeunes dans la délinquance, et ce principe a valeur constitutionnelle.",
+        "b": "Certains mineurs commettent des actes graves ; une réponse plus rapide et plus ferme protégerait les victimes et rendrait la sanction plus lisible."
+      }
     },
     {
       "id": "cannabis",
@@ -335,7 +495,12 @@
       "a": "Le cannabis devrait rester interdit.",
       "b": "Le cannabis devrait être légalisé, avec une vente encadrée par l'État.",
       "axe": "soc",
-      "sens": -1
+      "sens": -1,
+      "contexte": "Le cannabis est interdit en France ; sa consommation est sanctionnée, notamment par une amende forfaitaire de 200 €. La France reste parmi les pays européens où l'usage est le plus répandu. Une expérimentation du cannabis médical a été menée depuis 2021. Plusieurs pays (Canada, Allemagne, Malte, certains États américains) l'ont légalisé sous diverses formes.",
+      "arguments": {
+        "a": "Le cannabis présente des risques pour la santé, en particulier pour les jeunes ; légaliser banaliserait sa consommation sans faire disparaître le trafic.",
+        "b": "La répression n'a pas réduit la consommation ; une vente encadrée permettrait de contrôler les produits, de prévenir et de priver les trafiquants de revenus."
+      }
     },
     {
       "id": "finvie",
@@ -344,7 +509,12 @@
       "a": "La loi ne devrait pas autoriser l'aide active à mourir ; la priorité doit aller aux soins palliatifs.",
       "b": "Un malade en fin de vie devrait pouvoir demander une aide active à mourir, sous conditions strictes.",
       "axe": "soc",
-      "sens": -1
+      "sens": -1,
+      "contexte": "La loi Claeys-Leonetti (2016) interdit l'euthanasie et le suicide assisté, mais permet, en fin de vie, une sédation profonde et continue jusqu'au décès. En 2025, l'Assemblée nationale a adopté en première lecture une proposition de loi créant une « aide à mourir » sous conditions strictes ; son examen parlementaire s'est poursuivi depuis. Plusieurs pays (Belgique, Pays-Bas, Suisse, Espagne…) autorisent une forme d'aide à mourir.",
+      "arguments": {
+        "a": "La priorité devrait être l'accès aux soins palliatifs, encore insuffisant ; une aide à mourir pourrait exercer une pression sur les personnes vulnérables.",
+        "b": "Chaque personne devrait pouvoir choisir sa fin de vie face à des souffrances que la médecine ne soulage pas, dans un cadre strict."
+      }
     },
     {
       "id": "surveil",
@@ -353,49 +523,84 @@
       "a": "La reconnaissance faciale devrait être interdite dans l'espace public, pour protéger les libertés.",
       "b": "La police devrait pouvoir utiliser la reconnaissance faciale dans l'espace public, au moins dans certaines situations.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "La reconnaissance faciale en temps réel dans l'espace public n'est pas autorisée en France. Une vidéosurveillance « algorithmique » sans reconnaissance faciale a été expérimentée pour les Jeux olympiques de 2024. Le règlement européen sur l'IA interdit en principe l'identification biométrique en temps réel dans l'espace public, avec des exceptions (recherche de victimes, menace terroriste…).",
+      "arguments": {
+        "a": "La reconnaissance faciale permet une surveillance de masse qui menace la vie privée et les libertés, et ses erreurs touchent plus souvent certaines populations.",
+        "b": "Utilisée dans un cadre limité, elle aiderait à retrouver des suspects ou des personnes disparues et à prévenir des attentats."
+      }
     },
     {
       "id": "frexit",
       "theme": "monde",
       "titre": "Union européenne",
       "a": "La France devrait rester membre de l'Union européenne.",
-      "b": "La France devrait quitter l'Union européenne, ou consulter les Français sur une sortie."
+      "b": "La France devrait quitter l'Union européenne, ou consulter les Français sur une sortie.",
+      "contexte": "Un État peut quitter l'Union européenne en appliquant l'article 50 du traité, comme le Royaume-Uni l'a fait en 2020 après le référendum de 2016. La France est membre fondateur de la construction européenne et utilise l'euro depuis 1999 (2002 pour les pièces et billets).",
+      "arguments": {
+        "a": "L'Union apporte un grand marché, une monnaie stable, des financements et du poids face aux grandes puissances ; en sortir aurait un coût économique important, comme l'a montré le Brexit.",
+        "b": "Quitter l'Union, ou au moins consulter les Français, rendrait au pays la maîtrise de ses lois, de sa monnaie, de ses frontières et de son commerce."
+      }
     },
     {
       "id": "eurofed",
       "theme": "monde",
       "titre": "Avenir de l'Europe",
       "a": "Les États devraient garder la main et l'Union européenne avoir moins de pouvoirs.",
-      "b": "L'Union européenne devrait être plus intégrée : défense commune, emprunt commun, décisions à la majorité."
+      "b": "L'Union européenne devrait être plus intégrée : défense commune, emprunt commun, décisions à la majorité.",
+      "contexte": "Dans l'Union européenne, les décisions sur la fiscalité, la politique étrangère et la défense se prennent en principe à l'unanimité des États. En 2020, l'Union a emprunté en commun pour la première fois à grande échelle (plan de relance de 750 milliards d'euros). La défense reste surtout nationale et organisée dans le cadre de l'OTAN.",
+      "arguments": {
+        "a": "Les États doivent garder la main sur les décisions essentielles ; transférer plus de pouvoirs éloignerait les décisions des citoyens et de leurs élus nationaux.",
+        "b": "Face aux États-Unis, à la Chine et à la Russie, seule une Europe plus intégrée pèse vraiment ; l'unanimité bloque souvent les décisions."
+      }
     },
     {
       "id": "otan",
       "theme": "monde",
       "titre": "OTAN",
       "a": "La France devrait rester pleinement membre de l'OTAN.",
-      "b": "La France devrait quitter l'OTAN, ou au moins son commandement militaire intégré."
+      "b": "La France devrait quitter l'OTAN, ou au moins son commandement militaire intégré.",
+      "contexte": "L'OTAN est une alliance militaire, fondée en 1949, dont la France est membre. Elle a quitté son commandement militaire intégré en 1966 sous le général de Gaulle et l'a réintégré en 2009, tout en gardant une dissuasion nucléaire indépendante.",
+      "arguments": {
+        "a": "L'alliance garantit une défense collective face aux menaces, notamment russes ; en sortir isolerait la France et affaiblirait la sécurité européenne.",
+        "b": "L'OTAN place la France sous l'influence des choix américains ; en sortir, au moins du commandement intégré, renforcerait son indépendance diplomatique et militaire."
+      }
     },
     {
       "id": "ukraine",
       "theme": "monde",
       "titre": "Guerre en Ukraine",
       "a": "La France devrait réduire son aide militaire et pousser avant tout à une négociation.",
-      "b": "La France devrait maintenir ou renforcer son aide militaire à l'Ukraine."
+      "b": "La France devrait maintenir ou renforcer son aide militaire à l'Ukraine.",
+      "contexte": "Depuis l'invasion russe de février 2022, la France fournit à l'Ukraine une aide militaire (équipements, formation) et financière, en partie dans le cadre de l'Union européenne. Les discussions sur un cessez-le-feu et sur les garanties de sécurité d'après-guerre se sont multipliées depuis 2025.",
+      "arguments": {
+        "a": "Prolonger l'aide militaire prolonge aussi la guerre et ses risques d'escalade ; la priorité devrait aller à une solution négociée.",
+        "b": "Soutenir l'Ukraine, c'est empêcher qu'une agression soit récompensée et protéger la sécurité de l'Europe ; seul un rapport de force permet une paix durable."
+      }
     },
     {
       "id": "defense",
       "theme": "monde",
       "titre": "Budget des armées",
       "a": "Le budget des armées devrait rester proche de son niveau actuel.",
-      "b": "Le budget des armées devrait atteindre 3 % de la richesse nationale ou plus."
+      "b": "Le budget des armées devrait atteindre 3 % de la richesse nationale ou plus.",
+      "contexte": "La loi de programmation militaire 2024-2030 prévoit 413 milliards d'euros ; le budget des armées dépasse 2 % du PIB. En 2025, les membres de l'OTAN se sont engagés à porter leurs dépenses de défense à 5 % du PIB d'ici 2035, dont 3,5 % pour les armées proprement dites.",
+      "arguments": {
+        "a": "Augmenter fortement le budget militaire pèserait sur les autres dépenses publiques ou sur la dette, alors que l'effort a déjà été relevé.",
+        "b": "Le retour de la guerre en Europe et l'incertitude sur le soutien américain imposent de renforcer rapidement les capacités militaires."
+      }
     },
     {
       "id": "nucle",
       "theme": "environnement",
       "titre": "Nucléaire",
       "a": "La France devrait réduire progressivement la part du nucléaire.",
-      "b": "La France devrait construire de nouveaux réacteurs nucléaires."
+      "b": "La France devrait construire de nouveaux réacteurs nucléaires.",
+      "contexte": "Le nucléaire produit environ 65 à 70 % de l'électricité française, avec 57 réacteurs. L'EPR de Flamanville a été raccordé au réseau en 2024. Un programme de six nouveaux réacteurs (EPR2) a été lancé, avec l'option de huit autres ; les premiers ne sont pas attendus avant le milieu des années 2030.",
+      "arguments": {
+        "a": "Les déchets, le risque d'accident et les retards et surcoûts des nouveaux chantiers plaident pour réduire la part du nucléaire au profit des énergies renouvelables.",
+        "b": "Le nucléaire produit une électricité pilotable et bas carbone ; de nouveaux réacteurs sont nécessaires pour remplacer le parc vieillissant et électrifier l'économie."
+      }
     },
     {
       "id": "enr",
@@ -404,7 +609,12 @@
       "a": "L'éolien et le solaire devraient être limités, en raison de leur coût et de leur impact sur les paysages.",
       "b": "L'éolien et le solaire devraient être développés massivement.",
       "axe": "soc",
-      "sens": -1
+      "sens": -1,
+      "contexte": "L'éolien et le solaire ont fourni environ 13 % de l'électricité française en 2024, une part qui augmente chaque année. Leurs coûts de production ont fortement baissé, mais leur production dépend de la météo et demande des moyens de stockage ou de secours. Les projets éoliens suscitent souvent des oppositions locales.",
+      "arguments": {
+        "a": "L'éolien et le solaire sont intermittents, abîment les paysages et coûtent cher en subventions et en réseaux, alors que la France dispose déjà d'une électricité bas carbone.",
+        "b": "Les renouvelables se déploient vite, à coût bas, et sont nécessaires pour remplacer les énergies fossiles en attendant les nouveaux réacteurs."
+      }
     },
     {
       "id": "taxeco",
@@ -413,7 +623,12 @@
       "a": "Les taxes sur les activités polluantes ne devraient pas augmenter, pour préserver le pouvoir d'achat.",
       "b": "Les activités les plus polluantes devraient être davantage taxées, pour réduire les émissions.",
       "axe": "soc",
-      "sens": -1
+      "sens": -1,
+      "contexte": "La taxe carbone française, intégrée aux taxes sur l'énergie, est gelée depuis 2018 et le mouvement des Gilets jaunes. Les industries les plus polluantes paient déjà leurs émissions via un marché européen du carbone, qui doit être étendu aux carburants et au chauffage dans les prochaines années (au plus tôt en 2027).",
+      "arguments": {
+        "a": "Taxer la pollution pèse lourdement sur les ménages qui n'ont pas d'alternative (voiture, chauffage au fioul) et alimente la colère sociale.",
+        "b": "Faire payer la pollution est un moyen efficace de réduire les émissions ; les recettes peuvent être redistribuées aux ménages modestes."
+      }
     },
     {
       "id": "pesti",
@@ -422,7 +637,12 @@
       "a": "Les pesticides autorisés devraient le rester tant qu'il n'existe pas d'alternative pour les agriculteurs.",
       "b": "Le glyphosate devrait être interdit et l'agriculture sortir des pesticides de synthèse.",
       "axe": "soc",
-      "sens": -1
+      "sens": -1,
+      "contexte": "Le glyphosate est autorisé dans l'Union européenne jusqu'en 2033 ; la France en a restreint certains usages. En 2025, le Conseil constitutionnel a censuré la réintroduction d'un néonicotinoïde (l'acétamipride) prévue par la loi dite « Duplomb ». Les plans de réduction des pesticides n'ont pas atteint leurs objectifs.",
+      "arguments": {
+        "a": "Interdire sans solution de remplacement fragilise les agriculteurs face à des concurrents étrangers qui, eux, peuvent les utiliser.",
+        "b": "Les pesticides de synthèse ont des effets sur la santé et la biodiversité ; il faut organiser la sortie et accompagner les agriculteurs."
+      }
     },
     {
       "id": "zfe",
@@ -432,42 +652,72 @@
       "a": "Les zones à faibles émissions devraient être maintenues, pour réduire la pollution de l'air.",
       "b": "Les zones à faibles émissions devraient être supprimées ou suspendues, car elles pénalisent les ménages qui ne peuvent pas changer de véhicule.",
       "axe": "soc",
-      "sens": 1
+      "sens": 1,
+      "contexte": "Les zones à faibles émissions (ZFE) restreignent l'accès des véhicules les plus anciens, selon la vignette Crit'Air, dans certaines agglomérations. En 2025, les députés ont voté leur suppression dans un projet de loi de simplification ; leur avenir reste débattu. La pollution de l'air est associée à des dizaines de milliers de décès prématurés par an en France, selon Santé publique France.",
+      "arguments": {
+        "a": "Les ZFE réduisent la pollution de l'air dans les villes, qui a des effets importants sur la santé des habitants.",
+        "b": "Les ZFE pénalisent les ménages modestes et périurbains qui ne peuvent pas changer de voiture, et renforcent la fracture entre villes et campagnes."
+      }
     },
     {
       "id": "vierep",
       "theme": "democratie",
       "titre": "Constitution",
       "a": "La Constitution actuelle devrait être conservée, quitte à la modifier sur certains points.",
-      "b": "Une nouvelle Constitution devrait être rédigée."
+      "b": "Une nouvelle Constitution devrait être rédigée.",
+      "contexte": "La Constitution de la Ve République date de 1958. Elle a été révisée 25 fois, la dernière en 2024 pour y inscrire la liberté de recourir à l'interruption volontaire de grossesse. Une nouvelle Constitution supposerait par exemple une assemblée constituante ou un référendum.",
+      "arguments": {
+        "a": "La Constitution actuelle assure la stabilité des institutions et peut être adaptée par révisions ciblées, comme cela a été fait de nombreuses fois.",
+        "b": "Les institutions concentrent trop de pouvoir dans les mains du président ; une nouvelle Constitution permettrait de refonder la démocratie."
+      }
     },
     {
       "id": "ric",
       "theme": "democratie",
       "titre": "Référendum",
       "a": "Les référendums devraient rester à l'initiative du président ou des parlementaires, comme aujourd'hui.",
-      "b": "Les citoyens devraient pouvoir déclencher eux-mêmes un référendum, par pétition."
+      "b": "Les citoyens devraient pouvoir déclencher eux-mêmes un référendum, par pétition.",
+      "contexte": "Depuis 2008, un « référendum d'initiative partagée » existe : il faut un cinquième des parlementaires et le soutien d'environ 4,8 millions d'électeurs (un dixième). Aucun n'a abouti à ce jour. Le référendum d'initiative citoyenne (RIC) permettrait aux citoyens de déclencher seuls un référendum, comme en Suisse ou en Italie (pour abroger une loi).",
+      "arguments": {
+        "a": "Les référendums simplifient des questions complexes et peuvent être instrumentalisés ; la démocratie représentative permet la délibération et le compromis.",
+        "b": "Donner l'initiative aux citoyens renforce leur pouvoir entre deux élections et rapproche les décisions de la volonté populaire."
+      }
     },
     {
       "id": "propor",
       "theme": "democratie",
       "titre": "Élection des députés",
       "a": "Les députés devraient rester élus au scrutin majoritaire, un par circonscription.",
-      "b": "Les députés devraient être élus à la proportionnelle, au moins en partie."
+      "b": "Les députés devraient être élus à la proportionnelle, au moins en partie.",
+      "contexte": "Les députés sont élus au scrutin majoritaire à deux tours, un par circonscription. La proportionnelle n'a été utilisée qu'en 1986. Plusieurs présidents l'ont promise, au moins en partie, sans la mettre en place. Elle est utilisée pour les élections européennes et régionales.",
+      "arguments": {
+        "a": "Le scrutin majoritaire donne plus souvent des majorités claires et un lien direct entre un député et son territoire.",
+        "b": "La proportionnelle représente plus fidèlement les votes des électeurs ; aujourd'hui, des partis importants obtiennent peu de sièges."
+      }
     },
     {
       "id": "voteblanc",
       "theme": "democratie",
       "titre": "Vote blanc",
       "a": "Les votes blancs devraient continuer à être comptés à part, sans effet sur le résultat.",
-      "b": "Le vote blanc devrait être reconnu comme un suffrage exprimé."
+      "b": "Le vote blanc devrait être reconnu comme un suffrage exprimé.",
+      "contexte": "Depuis 2014, les votes blancs sont comptés séparément des votes nuls, mais ils ne sont pas inclus dans les suffrages exprimés et n'ont pas d'effet sur le résultat. Les reconnaître pourrait, selon les modalités, empêcher l'élection d'un candidat ou imposer un nouveau scrutin.",
+      "arguments": {
+        "a": "Compter le vote blanc comme exprimé pourrait empêcher toute élection d'aboutir et bloquer les institutions.",
+        "b": "Reconnaître le vote blanc donnerait une voix aux électeurs qui ne se retrouvent dans aucun candidat et inciterait à mieux voter plutôt qu'à s'abstenir."
+      }
     },
     {
       "id": "nbparl",
       "theme": "democratie",
       "titre": "Nombre de parlementaires",
       "a": "Le nombre de députés et de sénateurs devrait être maintenu, pour bien représenter les territoires.",
-      "b": "Le nombre de parlementaires devrait être réduit."
+      "b": "Le nombre de parlementaires devrait être réduit.",
+      "contexte": "Le Parlement compte 577 députés et 348 sénateurs. Une réduction d'environ un quart à un tiers de leur nombre a été proposée en 2018 et 2019, puis abandonnée. Rapporté à la population, la France compte un nombre de parlementaires comparable à celui de ses voisins.",
+      "arguments": {
+        "a": "Moins de parlementaires, ce serait des circonscriptions plus grandes et moins de lien avec les territoires, surtout ruraux, et moins de contre-pouvoir.",
+        "b": "Réduire le nombre de parlementaires ferait des économies et rendrait le Parlement plus efficace."
+      }
     }
   ]
 }

@@ -53,6 +53,10 @@ function charger() {
     idsQuestions.add(q.id);
     if (!idsThemes.has(q.theme)) err("question " + q.id + " : thème inconnu « " + q.theme + " »");
     ["titre", "a", "b"].forEach((k) => { if (!q[k]) err("question " + q.id + " : champ « " + k + " » manquant"); });
+    // Contexte facultatif : un texte factuel, et les arguments avancés pour chacune des deux propositions.
+    if (q.contexte !== undefined && typeof q.contexte !== "string") err("question " + q.id + " : « contexte » doit être un texte");
+    if (q.arguments !== undefined && !(q.arguments && q.arguments.a && q.arguments.b))
+      err("question " + q.id + " : « arguments » doit contenir un texte pour a et pour b");
     // Carte politique : axe « eco » (gauche ↔ droite) ou « soc » (progressiste ↔ conservateur),
     // sens = 1 si la proposition b est du côté droite / conservateur, -1 sinon.
     if (q.axe !== undefined || q.sens !== undefined) {

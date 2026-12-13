@@ -114,6 +114,18 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .q-meta #compteur { color: var(--doux); font-weight: 400; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .question h1 { font-size: clamp(1.6rem, 4vw, 2.15rem); }
 .aide { color: var(--doux); margin: .6rem 0 0; }
+.contexte { margin: 1rem 0 0; border: 1px solid var(--bord); border-radius: var(--rayon); padding: .5rem 1rem; background: var(--surface); }
+.contexte summary { cursor: pointer; font-weight: 600; color: var(--bleu); padding: .2rem 0; }
+.contexte[open] summary { margin-bottom: .4rem; }
+.contexte > p { margin: .4rem 0; }
+.arguments { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .75rem; margin: .75rem 0 .5rem; }
+.argument { border-left: 3px solid var(--a); padding: .1rem 0 .1rem .75rem; font-size: .95rem; }
+.argument.droite { border-left-color: var(--b); }
+.argument p { margin: 0; }
+.argument-titre { display: flex; align-items: center; gap: .45rem; font-weight: 600; color: var(--doux); font-size: .85rem; margin-bottom: .2rem !important; }
+.argument .lettre { width: 1.25rem; height: 1.25rem; border-radius: 3px; display: inline-grid; place-items: center; font-size: .75rem; font-weight: 700; color: var(--sur-bleu); background: var(--a); }
+.argument.droite .lettre { background: var(--b); }
+.contexte-note { color: var(--doux); font-size: .82rem; }
 .propositions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin: 1.5rem 0 1.4rem; }
 .proposition { border-radius: var(--rayon); padding: 1rem 1.15rem 1rem 3.3rem; position: relative; font-size: 1.06rem; background: var(--surface); border: 1px solid transparent; transition: border-color .15s, background .15s; }
 .proposition p { margin: 0; }
@@ -304,6 +316,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
   .hero h1 { font-size: 2.1rem; }
   .chapo { font-size: 1.06rem; }
   .propositions { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+  .arguments { grid-template-columns: minmax(0, 1fr); }
   .entete { position: static; flex-wrap: nowrap; padding-block: .5rem; }
   .entete nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
   .entete nav a { flex: none; padding: .45rem .4rem; font-size: .93rem; }

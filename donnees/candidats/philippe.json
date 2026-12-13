@@ -17,8 +17,10 @@
     },
     "temps": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Permettre aux entreprises de fixer librement le temps de travail pour sortir des 35h » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "licen": {
       "valeur": -2,
@@ -28,8 +30,9 @@
     "chomage": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://www.edouardphilippe.fr/programme/comptes-publics",
-      "note": "Limiter l'indemnisation à 12 mois pour les moins de 50 ans."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Réduire à 12 mois maximum la durée d'indemnisation chômage pour les moins de 50 ans » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "rsa": {
       "valeur": 2,
@@ -40,17 +43,23 @@
     "r62": {
       "valeur": -2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Porter progressivement l'âge de départ à 65 ans et la durée de cotisation à 45 ans » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "capi": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Généraliser à tous les salariés la retraite par capitalisation collective » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "depense": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Ramener le déficit de plus de 5 % à 2 % du PIB à la fin du quinquennat » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "fonct": {
       "valeur": 1,
@@ -60,7 +69,9 @@
     "impent": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« 50 Md€ de baisses d'impôts de production contre 50 Md€ d'aides publiques improductives en moins » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "isf": {
       "valeur": -2,
@@ -151,8 +162,9 @@
     "regroup": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://www.edouardphilippe.fr/programme",
-      "note": "Moratoire sur le regroupement familial."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Suspendre le regroupement familial pour la durée du quinquennat » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "refimm": {
       "valeur": 0,
@@ -179,8 +191,9 @@
     "surveil": {
       "valeur": 1,
       "statut": "sourcee",
-      "source": "https://www.edouardphilippe.fr/programme/securite",
-      "note": "Oui de façon ciblée (narcotrafic, émeutes)."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« État d'urgence narco » « allant jusqu'à l'utilisation ciblée de la reconnaissance faciale » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "frexit": {
       "valeur": -2,
@@ -203,14 +216,18 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "defense": {
-      "valeur": 2,
+      "valeur": 1,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Massifier nos armées pour garantir la sécurité et la puissance de la France », sans cible chiffrée relevée. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "nucle": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.edouardphilippe.fr/",
+      "note": "« Lancement de 8 EPR supplémentaires en plus des 6 déjà prévus » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "enr": {
       "valeur": 0,
@@ -243,5 +260,5 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

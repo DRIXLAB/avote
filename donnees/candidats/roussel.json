@@ -79,9 +79,9 @@
     },
     "nation": {
       "valeur": 2,
-      "statut": "deduite",
-      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
-      "note": "Programme 2022 : nationaliser TotalEnergies, Engie et les grandes banques (texte relevé via votons-2027.fr).",
+      "statut": "sourcee",
+      "source": "https://www.pcf.fr/petitions",
+      "note": "Pétition du PCF « pour la nationalisation d'ArcelorMittal » (« Nationalisons ArcelorMittal France ! ») (site lu le 12/12/2026).",
       "date": "2026-12-12"
     },
     "protec": {
@@ -236,5 +236,5 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

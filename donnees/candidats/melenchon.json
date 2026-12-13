@@ -8,7 +8,9 @@
     "smic": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Augmenter immédiatement le SMIC à 1 700 euros net mensuel et les minima sociaux » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "indexsal": {
       "valeur": 2,
@@ -18,8 +20,10 @@
     },
     "temps": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Passer aux 32 heures dans les métiers pénibles ou de nuit et favoriser leur généralisation » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "licen": {
       "valeur": 2,
@@ -29,28 +33,37 @@
     "chomage": {
       "valeur": -2,
       "statut": "sourcee",
-      "source": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
-      "note": "Rétablir une assurance chômage protectrice."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Rétablir une assurance chômage protectrice » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "rsa": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Abroger la loi dite « France Travail » et l'obligation de réaliser 15 heures d'activité hebdomadaire » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "r62": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Abroger la réforme Macron […] puis abaisser l'âge de départ jusqu'à restaurer le droit à la retraite à 60 ans à taux plein pour 40 annuités » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "capi": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Supprimer les avantages fiscaux de la retraite par capitalisation pour financer le système par répartition » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "depense": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« La suspension pour tous des règles budgétaires des 3 % de déficit » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "fonct": {
       "valeur": -2,
@@ -59,28 +72,38 @@
     },
     "impent": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "Remplacement de la CVAE « par un nouvel impôt sur les entreprises » ; suppression de la flat tax. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "isf": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Rétablir et renforcer l'impôt de solidarité sur la fortune (ISF) » ; taxe Zucman de 2 % sur les centimillionnaires. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "succ": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Exonérer de droits de succession les héritages inférieurs à 150 000 euros », imposition renforcée au-delà. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "nation": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Renationaliser les autoroutes en revenant sur les hausses de prix passées » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "protec": {
-      "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Rompre avec les accords internationaux qui augmentent la déforestation […] : Mercosur » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "prixagri": {
       "valeur": 2,
@@ -96,8 +119,9 @@
     "loyers": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
-      "note": "Geler les loyers, encadrement partout."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Geler les loyers le temps de déployer un encadrement des loyers partout sur le territoire » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "taxener": {
       "valeur": 1,
@@ -113,8 +137,9 @@
     "medecins": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre4",
-      "note": "Réguler l'installation des médecins."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Réguler l'installation des médecins » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "uniforme": {
       "valeur": -2,
@@ -152,8 +177,9 @@
     "regul": {
       "valeur": -2,
       "statut": "sourcee",
-      "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
-      "note": "Régulariserons travailleurs, étudiants, parents."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Régulariser les travailleurs, étudiants, parents d'enfants scolarisés sans papiers » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "regroup": {
       "valeur": -2,
@@ -178,24 +204,31 @@
     },
     "cannabis": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Légaliser et encadrer par un monopole d'État la consommation, la production et la vente de cannabis » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "finvie": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Ajouter dans la Constitution le droit de mourir dans la dignité (y compris avec assistance) » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "surveil": {
       "valeur": -2,
       "statut": "sourcee",
-      "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre2",
-      "note": "Fin des expérimentations comme la reconnaissance faciale."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Interdire la reconnaissance faciale et les dispositifs de « technopolice » […] dans les espaces publics » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "frexit": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Avec nous, la France ne sortira ni de l'Union, ni de la zone euro » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "eurofed": {
       "valeur": -1,
@@ -205,7 +238,9 @@
     "otan": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Se retirer immédiatement du commandement intégré de l'OTAN puis, par étapes, de l'organisation elle-même » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "ukraine": {
       "valeur": 0,
@@ -213,14 +248,18 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "defense": {
-      "valeur": 0,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Rejeter le tribut, exigé par les États-Unis, de 5 % du PIB consacré aux dépenses de défense » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "nucle": {
       "valeur": -2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Arrêter le programme de nouveau nucléaire (EPR2) » et ne pas prolonger les centrales au-delà de 60 ans. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "enr": {
       "valeur": 2,
@@ -235,8 +274,10 @@
     },
     "pesti": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Interdire immédiatement les plus dangereux (glyphosate, néonicotinoïdes) » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "zfe": {
       "valeur": 1,
@@ -257,7 +298,9 @@
     "propor": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/livre/",
+      "note": "« Élire l'Assemblée nationale au scrutin proportionnel » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "voteblanc": {
       "valeur": 2,
@@ -266,5 +309,5 @@
       "note": "Reconnaître le vote blanc, vote obligatoire."
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

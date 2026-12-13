@@ -9,128 +9,191 @@
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "SMIC déconcentré, avec un seuil national relevé à 1 500 € net (texte relevé via votons-2027.fr).",
+      "note": "SMIC déconcentré, avec un seuil national relevé à 1 500 € net (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "chomage": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Dégressivité des allocations chômage dès la première année, caisse de sécurité professionnelle (texte relevé via votons-2027.fr).",
+      "note": "Dégressivité des allocations chômage dès la première année, caisse de sécurité professionnelle (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "rsa": {
       "valeur": -2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "RSA sans condition, versé automatiquement et étendu dès 18 ans (texte relevé via votons-2027.fr).",
+      "note": "RSA sans condition, versé automatiquement et étendu dès 18 ans (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "impent": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Baisse des cotisations sociales sur les salaires financée par une TVA sociale (texte relevé via votons-2027.fr).",
+      "note": "Baisse des cotisations sociales sur les salaires financée par une TVA sociale (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "isf": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Rétablissement de l'ISF (texte relevé via votons-2027.fr).",
+      "note": "Rétablissement de l'ISF (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "succ": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Fin des droits de succession pour 90 % des foyers, taxation très forte au-delà de 40 millions d'euros (texte relevé via votons-2027.fr).",
+      "note": "Fin des droits de succession pour 90 % des foyers, taxation très forte au-delà de 40 millions d'euros (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "nation": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Nationalisation de la distribution d'électricité et de l'eau, pôle public de l'armement (texte relevé via votons-2027.fr).",
+      "note": "Nationalisation de la distribution d'électricité et de l'eau, pôle public de l'armement (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "protec": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Blocage des négociations de traités de libre-échange, taxe kilométrique aux frontières (texte relevé via votons-2027.fr).",
+      "note": "Blocage des négociations de traités de libre-échange, taxe kilométrique aux frontières (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "prixagri": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Rétablissement des prix planchers garantis (texte relevé via votons-2027.fr).",
+      "note": "Rétablissement des prix planchers garantis (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "marchelec": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Fin de la concurrence dans le secteur énergétique (texte relevé via votons-2027.fr).",
+      "note": "Fin de la concurrence dans le secteur énergétique (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "regroup": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Regroupement familial soumis à conditions (texte relevé via votons-2027.fr).",
+      "note": "Regroupement familial soumis à conditions (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "prisons": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "« fin du modèle Badinter » : peines réelles, exécution des courtes peines (texte relevé via votons-2027.fr).",
+      "note": "« fin du modèle Badinter » : peines réelles, exécution des courtes peines (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "cannabis": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Monopoles d'État sur la distribution d'alcool, de tabac et de toute autre drogue (texte relevé via votons-2027.fr).",
+      "note": "Monopoles d'État sur la distribution d'alcool, de tabac et de toute autre drogue (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "frexit": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Sortie de l'Union européenne et de l'euro (texte relevé via votons-2027.fr).",
+      "note": "Sortie de l'Union européenne et de l'euro (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "otan": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Sortie de l'OTAN (commandement intégré ou traité) (texte relevé via votons-2027.fr).",
+      "note": "Sortie de l'OTAN (commandement intégré ou traité) (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "nucle": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Construction de 14 EPR2 (texte relevé via votons-2027.fr).",
+      "note": "Construction de 14 EPR2 (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "pesti": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Interdiction en cinq ans des pesticides cancérogènes de catégorie 1 et des perturbateurs endocriniens (texte relevé via votons-2027.fr).",
+      "note": "Interdiction en cinq ans des pesticides cancérogènes de catégorie 1 et des perturbateurs endocriniens (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
       "date": "2026-12-12"
     },
     "ric": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://ruches.org/le-projet",
-      "note": "Application publique pour proposer des référendums et des révocations à toutes les échelles (texte relevé via votons-2027.fr).",
+      "note": "Application publique pour proposer des référendums et des révocations à toutes les échelles (relevé via votons-2027.fr, confirmé sur le site le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "licen": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "« Possibilité d'un licenciement simple avec préavis », par référendum unifiant les statuts de travail. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "depense": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "« Objectif d'excédent » budgétaire et « baisse des dépenses », avec une imposition renforcée du dernier décile. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "medecins": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "« Obligations d'exercice en zones sous-dotées » et « régulation de l'installation » des médecins. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "parcoursup": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "« Fin des MIG (ex-SNU) et de Parcoursup » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "regul": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Régularisations maintenues, sous « critères objectivables d'intégration » et obligations de service à la nation. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "ukraine": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "« Arrêt des livraisons d'armes à l'Ukraine » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "zfe": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "« Abolition des Zones à Faibles Émissions » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "vierep": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Référendum convoquant une assemblée constituante, élue aux deux tiers à la proportionnelle et tirée au sort pour un tiers. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "enr": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Critique de la politique ayant « favoris[é] les énergies intermittentes » au détriment du nucléaire. (site lu le 12/12/2026).",
       "date": "2026-12-12"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

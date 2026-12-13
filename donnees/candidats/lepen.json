@@ -29,8 +29,10 @@
     },
     "chomage": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://rassemblementnational.fr/petitions",
+      "note": "Pétition du parti : « Non à la réforme injuste de l'assurance chômage ! » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
     },
     "r62": {
       "valeur": 2,
@@ -264,5 +266,5 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

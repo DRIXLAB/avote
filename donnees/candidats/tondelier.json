@@ -21,32 +21,36 @@
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Nouvelle étape de diminution du temps de travail (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Passer aux 32 heures sans perte de salaire dans les métiers pénibles ou de nuit » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "chomage": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "Assurance chômage : « abroger les réformes régressives adoptées lors des deux derniers quinquennats » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "rsa": {
       "valeur": -2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Garantie d'autonomie respectant les droits des allocataires, à la place du RSA (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "RSA « en supprimant la contrepartie de 15 heures d'activités hebdomadaires » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "r62": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Retour immédiat à 62 ans, viser 60 ans (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Revenir immédiatement à un âge minimum à 62 ans » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "capi": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "« Refuser toute forme d'évolution vers une retraite par capitalisation » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "depense": {
       "valeur": -2,
@@ -61,28 +65,32 @@
       "date": "2026-12-12"
     },
     "impent": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "« Rétablir la CVAE (Cotisation sur la Valeur Ajoutée des Entreprises) » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "isf": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Rétablir la fiscalité sur la grande fortune (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Rétablir l'Impôt sur la Fortune (ISF) en lui ajoutant une composante climatique » ; taxe Zucman de 2 %. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "succ": {
       "valeur": -1,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Fiscalité de l'héritage simplifiée et rendue progressive (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Simplifier et rendre progressive la fiscalité sur l'héritage » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "protec": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.pourlecologie.fr/journal-de-campagne/salon-made-in-france",
+      "note": "« On a donc d'abord plaidé pour des mesures de protectionnisme à nos frontières. Puisque d'autres pays européens le font, pourquoi pas nous ? » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
     },
     "prixagri": {
       "valeur": 1,
@@ -98,8 +106,8 @@
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Généralisation et pérennisation de l'encadrement des loyers (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« La généralisation, l'amélioration et la pérennisation de l'encadrement des loyers » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "taxener": {
       "valeur": -2,
@@ -114,9 +122,11 @@
       "date": "2026-12-12"
     },
     "medecins": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "« Réguler l'installation des médecins libéraux » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "uniforme": {
       "valeur": -1,
@@ -134,8 +144,8 @@
       "valeur": -2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Voies légales et sûres d'immigration (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Garantir les libertés de migration » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "sol": {
       "valeur": -2,
@@ -148,8 +158,8 @@
       "valeur": -2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Accès à l'AME et à la PUMa garanti (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Accès à l'AME et PUMA, suppression des délais de carence » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "prefnat": {
       "valeur": -2,
@@ -157,16 +167,18 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "regul": {
-      "valeur": -1,
+      "valeur": -2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Arrêter la « fabrique juridique des sans-papiers » (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Régulariser les travailleur·ses, les étudiant·es et les parents d'enfants scolarisés » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "regroup": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "« Rendre effectif le droit au regroupement familial » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "refimm": {
       "valeur": -2,
@@ -177,8 +189,8 @@
       "valeur": -2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Numerus clausus carcéral, priorité à la réinsertion (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Moratoire sur la construction de nouvelles places de prison en dehors de celles destinées à remplacer les prisons insalubres » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "mineurs": {
       "valeur": -2,
@@ -190,23 +202,23 @@
     "cannabis": {
       "valeur": 2,
       "statut": "sourcee",
-      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Légaliser et encadrer production, vente et consommation de cannabis (texte relevé via votons-2027.fr).",
+      "source": "https://www.pourlecologie.fr/blog/drogues-tabac-sante-publique",
+      "note": "« Nous, Écologistes, souhaitons légaliser le cannabis uniquement », avec un marché « strictement encadré » ; dépénalisation de l'usage des autres drogues. (site lu le 12/12/2026).",
       "date": "2026-12-12"
     },
     "finvie": {
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Droit à mourir dans la dignité (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Légaliser l'aide active à mourir » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "surveil": {
-      "valeur": -1,
+      "valeur": -2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Encadrer la vidéosurveillance, renforcer la présence humaine (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Appliquer strictement l'interdiction de la reconnaissance faciale en temps réel » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "frexit": {
       "valeur": -2,
@@ -215,20 +227,24 @@
     },
     "eurofed": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "« Avancer vers une Europe fédérale » ; « créer un emprunt commun pour des investissements de long terme » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "otan": {
       "valeur": -1,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "« Tenir compte du pilier européen de l'OTAN » ; défense européenne « autonome des États-Unis » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "ukraine": {
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Soutien politique et économique à l'Ukraine (fin des importations russes) (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Soutenir l'Ukraine face à la Russie » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "defense": {
       "valeur": 0,
@@ -238,7 +254,9 @@
     "nucle": {
       "valeur": -2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
+      "note": "« Mettre fin aux nouveaux programmes EPR-2 et SMR » ; « planifier la sortie du nucléaire » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "enr": {
       "valeur": 2,
@@ -282,9 +300,9 @@
       "valeur": 2,
       "statut": "sourcee",
       "source": "https://lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027",
-      "note": "Proportionnelle intégrale aux législatives (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "note": "« Instaurer la proportionnelle intégrale sans prime majoritaire aux élections législatives » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

@@ -7,18 +7,53 @@
   "positions": {
     "pesti": {
       "valeur": 2,
-      "statut": "deduite",
-      "source": "https://parti-animaliste.fr/wp-content/uploads/2022/03/programme-national-2022.pdf",
-      "note": "Programme national 2022 du Parti animaliste : interdiction des pesticides à moins d'un kilomètre des habitations, aides agricoles réservées aux exploitations sans pesticides (texte relevé via votons-2027.fr).",
+      "statut": "sourcee",
+      "source": "https://parti-animaliste.fr/programme",
+      "note": "Programme du Parti animaliste : « conditionner les aides publiques à l'agriculture à l'absence d'utilisation de pesticides », interdiction à moins d'un kilomètre des zones habitées. (site lu le 12/12/2026).",
       "date": "2026-12-12"
     },
     "ric": {
       "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-animaliste.fr/programme",
+      "note": "Programme du Parti animaliste : « instaurer le référendum d'initiative citoyenne – législatif et abrogatoire – (RIC) en toutes matières » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "voteblanc": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://parti-animaliste.fr/programme",
+      "note": "Programme du Parti animaliste : « reconnaître le vote blanc comme suffrage exprimé » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "enr": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://parti-animaliste.fr/programme",
+      "note": "Programme du Parti animaliste : référendum local pour toute éolienne à moins de 5 km des habitations, droit d'opposition des maires. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "prixagri": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://parti-animaliste.fr/programme",
+      "note": "Programme du Parti animaliste : contrats de commande publique « à un prix plancher » pour les agriculteurs des filières végétales. (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "taxeco": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://parti-animaliste.fr/programme",
+      "note": "Programme du Parti animaliste : « TVA augmentée sur les produits alimentaires d'origine animale, ayant un important impact écologique » (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    },
+    "protec": {
+      "valeur": 2,
       "statut": "deduite",
-      "source": "https://parti-animaliste.fr/wp-content/uploads/2022/03/programme-national-2022.pdf",
-      "note": "Programme national 2022 : RIC législatif et abrogatoire en toutes matières (texte relevé via votons-2027.fr).",
+      "source": "https://parti-animaliste.fr/pour-une-agriculture-davenir",
+      "note": "Programme européen du Parti animaliste : « préférence communautaire et un protectionnisme alimentaire », droits de douane revus « à la hausse », critique du Mercosur et du CETA. Programme antérieur à la candidature, position déduite.",
       "date": "2026-12-12"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

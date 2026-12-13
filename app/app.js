@@ -160,6 +160,13 @@
     $("q-aide").hidden = !q.aide;
     $("q-gauche").textContent = textes[0];
     $("q-droite").textContent = textes[1];
+    // Contexte : les arguments suivent la proposition, quel que soit le côté où elle s'affiche.
+    $("q-contexte").hidden = !q.contexte;
+    $("q-contexte-texte").textContent = q.contexte || "";
+    var args = q.arguments ? (etat.inverse[q.id] ? [q.arguments.b, q.arguments.a] : [q.arguments.a, q.arguments.b]) : ["", ""];
+    $("q-arg-gauche").textContent = args[0];
+    $("q-arg-droite").textContent = args[1];
+    document.querySelector(".arguments").hidden = !q.arguments;
 
     var choisi = r && !r.passe ? versIndex(q.id, r.valeur) : null;
     var echelle = $("q-echelle");

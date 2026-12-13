@@ -1,0 +1,16 @@
+{
+  "id": "egger",
+  "nom": "Clara Egger",
+  "parti": "Solution démocratique",
+  "resume": "Politiste, cofondatrice de Solution démocratique. Candidature centrée sur le référendum d'initiative citoyenne, y compris constituant ; programme détaillé non publié à la date du relevé.",
+  "positions": {
+    "ric": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://votons-2027.fr/candidats/egger/programme",
+      "note": "Fondatrice de Solution démocratique, mouvement dont l'objet est le référendum d'initiative citoyenne, y compris constituant (fiche votons-2027.fr) (site lu le 12/12/2026).",
+      "date": "2026-12-12"
+    }
+  },
+  "miseAJour": "2026-12-13"
+}

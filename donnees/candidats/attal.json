@@ -16,9 +16,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "temps": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme",
+      "note": "« Supprimer le plafond d'heures supplémentaires fixé par le Code du travail » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "licen": {
       "valeur": -2,
@@ -29,7 +31,8 @@
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://attalpresident.fr/programme",
-      "note": "Réforme de l'assurance chômage pour financer."
+      "note": "« Une réforme de l'assurance chômage qui incite au travail » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "rsa": {
       "valeur": 1,
@@ -49,7 +52,9 @@
     "depense": {
       "valeur": 1,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://attalpresident.fr/programme",
+      "note": "« Ramener le déficit public sous les 3 % avant 2032 », Sécurité sociale à l'équilibre en trois ans. (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "fonct": {
       "valeur": 2,
@@ -151,7 +156,8 @@
       "valeur": 1,
       "statut": "sourcee",
       "source": "https://attalpresident.fr/programme",
-      "note": "Durci par allongement de la durée de résidence."
+      "note": "« Le regroupement familial, qui doit être mieux encadré et qui doit donc diminuer » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "refimm": {
       "valeur": 0,
@@ -186,13 +192,17 @@
     },
     "frexit": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme",
+      "note": "« Création d'États-Unis d'Europe autour de pays volontaires » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "eurofed": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://attalpresident.fr/programme",
+      "note": "« Création d'États-Unis d'Europe autour de pays volontaires, avec une intégration économique renforcée » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "otan": {
       "valeur": -2,
@@ -206,13 +216,17 @@
     },
     "defense": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme",
+      "note": "« Il faut poursuivre et amplifier ce réarmement » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "nucle": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://attalpresident.fr/programme",
+      "note": "« Construction de 14 nouveaux réacteurs nucléaires » (citation relevée via hemicycle-france.fr, 13/12/2026).",
+      "date": "2026-12-13"
     },
     "enr": {
       "valeur": 1,
@@ -251,5 +265,5 @@
       "note": "Le nombre de parlementaires serait réduit."
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-13"
 }

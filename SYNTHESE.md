@@ -1,6 +1,6 @@
 # Synthèse des thèmes de campagne — présidentielle 2027
 
-Recherche arrêtée le **12 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
+Recherche arrêtée le **13 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
 
 ## Méthode et limites
 
@@ -86,6 +86,22 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 À surveiller :
 - **Marine Tondelier.** Un accord de coalition avec La France insoumise est soumis au vote des militants des Écologistes, avec un résultat attendu le 13 décembre. Il pourrait entraîner son retrait.
 - **François Ruffin.** Il a retiré sa candidature le 21 novembre 2026, sans soutenir d'autre candidat ([LCP](https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de), [Ouest-France](https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-francois-ruffin-retire-sa-candidature-2e91a6fc-e5cd-11f1-bd4e-6f30b8f49e21)). Il est retiré de l'application depuis le 12 décembre 2026.
+
+### Cinquième passe : liste Hémicycle, sites des partis et contexte des questions (13 décembre 2026)
+
+- **Liste des candidats alignée sur [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/candidats-declares)**, qui recense 36 candidatures déclarées au 30 novembre 2026 à partir de LCP, franceinfo et Public Sénat. L'outil compte désormais **37 candidats** : les 36 déclarés et Marine Tondelier, dont la candidature dépend du vote des adhérents des Écologistes (10-13 décembre).
+  - Ajoutés : Karim Bouamrane (PS, hors primaire), Jean Lassalle, Clara Egger, Manolo Mlekuz, Jean-François Legendre, Sylvain Durif, Benoît Mathieu, Augustin Billetdoux, Joël Chevé, Christian Collovati, Erwan Rohou. Hormis Bouamrane (défense, Europe) et Egger (RIC), aucun n'a publié de programme consultable : aucune position n'est renseignée et ils apparaissent comme insuffisamment documentés.
+  - Retirés de l'outil : Gilles Platret, classé « candidature pressentie » par Hémicycle, et Emmanuel Dubuisson, absent de son recensement. Leurs fiches sont conservées dans `donnees/archives/`.
+  - Non ajoutés car seulement pressentis : François Hollande, Bernard Cazeneuve, Bruno Le Maire, Élisabeth Borne, Thierry Breton, Matthieu Pigasse.
+- **Programmes cités par Hémicycle.** Les fiches « positions du programme » d'Hémicycle citent mot pour mot les programmes 2027 de Mélenchon, Tondelier, Philippe, Attal, Retailleau et Villepin, avec le lien vers le document d'origine. 84 positions ont été ajoutées, confirmées ou précisées à partir de ces citations ; la source indiquée est le programme, la note précise « citation relevée via hemicycle-france.fr ». Exemples : retraite par capitalisation pour Philippe (plutôt b → b), suppression de l'encadrement des loyers pour Retailleau, OTAN (pilier européen, pas de sortie) pour Villepin.
+- **Sites des partis lus** (21 sites, environ 900 000 mots) : ruches.org, parti-equinoxe.fr, parti-animaliste.fr, debout-la-france.fr, pourlecologie.fr, rassemblementnational.fr, pcf.fr, karimbouamrane2027.org… Principaux apports :
+  - Juan Branco : les 18 mesures relayées par votons-2027.fr sont toutes confirmées sur ruches.org/le-projet, et 9 positions sont ajoutées (Parcoursup, ZFE, Ukraine, médecins, constituante…).
+  - Antoine Mikolajczak : 10 positions tirées du contre-budget 2027 d'Équinoxe (ISF rétabli, héritages, EPR2, AME…).
+  - Mira Markovic : 7 positions tirées du programme du Parti animaliste (RIC, vote blanc, pesticides, éolien…).
+  - Nicolas Dupont-Aignan : 16 mesures confirmées sur debout-la-france.fr, 3 ajoutées.
+- **Correction des sources de Nathalie Arthaud.** votons-2027.fr attribuait dix mesures au dépliant de campagne de novembre 2026. À la lecture du dépliant, seule l'opposition au réarmement y figure ; l'expropriation des capitalistes est sur nathalie-arthaud.info. Les huit autres (régularisation, cannabis, fin de vie, fiscalité…) sont des citations réelles mais sans source primaire 2027 retrouvée : elles passent en « déduites ».
+- **Toujours inaccessibles** : la page « projet 2027 » des Écologistes (vérification anti-robot, non contournée), le programme de Place publique (chargé en JavaScript), delphinebatho.fr et generationecologie.fr (refus du site), becht2027.fr (indisponible).
+- **Contexte des questions.** Chaque question a désormais un texte « Comprendre le sujet » : la situation actuelle (loi en vigueur, chiffres publics arrondis, réformes récentes) et, pour chaque proposition, l'argument principal de ses défenseurs, en une phrase de longueur comparable. Ces textes sont dans `donnees/questions.json` (champs `contexte` et `arguments`).
 
 ### Statut des positions
 
@@ -323,18 +339,26 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - Confédération européenne à 6–10 États, CDI universel remplaçant chômage et RSA, retraite à points, RIC et vote blanc reconnu, immigration choisie votée chaque année par le Parlement.
 - 16 positions relevées dans son livre-programme via votons-2027.fr.
 
-### Gilles Platret — divers droite
-- Maire de Chalon-sur-Saône, ex-vice-président des Républicains.
-- Fin des 35 heures, rétablissement des frontières, titres de séjour plus restrictifs, dette sous 100 % du PIB.
-- Aucun site ni programme détaillé trouvé : 3 positions relevées dans la presse.
+### Karim Bouamrane — Parti socialiste (hors primaire)
+- Maire de Saint-Ouen, candidat déclaré en juin 2026.
+- Manifeste surtout fait d'orientations : protection des enfants et des femmes, effort de défense accru, attachement à l'Union européenne, simplification administrative.
+- 2 positions relevées (défense, Union européenne).
 
-### Emmanuel Dubuisson — sans étiquette
-- Programme surtout méthodologique (salaire net, participation, probité publique, consultation des Français).
-- 3 positions relevées.
+### Clara Egger — Solution démocratique
+- Politiste, cofondatrice de Solution démocratique ; candidature centrée sur le référendum d'initiative citoyenne, y compris constituant.
+- 1 position relevée (RIC).
+
+### Autres candidatures déclarées sans programme publié
+- Jean Lassalle (Résistons !), Manolo Mlekuz (Trajectoire), Jean-François Legendre (À nous maintenant), Sylvain Durif, Benoît Mathieu, Augustin Billetdoux, Joël Chevé (La France adulte), Christian Collovati, Erwan Rohou (Mouvement écologiste indépendant).
+- Recensés par Hémicycle et LCP ; aucun programme consultable trouvé, aucune position renseignée. Les informations disponibles sur Manolo Mlekuz sont minces et contradictoires (un film sorti en décembre 2026 met en scène un jeune candidat du même nom) : sa présence suit le recensement d'Hémicycle.
+
+### Retirés de l'outil le 13 décembre 2026
+- Gilles Platret (candidature pressentie selon Hémicycle) et Emmanuel Dubuisson (absent du recensement) : fiches conservées dans `donnees/archives/`.
 
 ## Principales sources
 
 - Sites de campagne : voir `candidats_presidentielle_2027.csv`.
 - Presse : [LCP – programme Mélenchon](https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841), [LCP – programme Villepin](https://www.lcp.fr/index%2Ephp/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de), [Public Sénat – primaire de la gauche](https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66), [CNEWS – programme Dupont-Aignan](https://www.cnews.fr/france/2026-11-12/presidentielle-2027-baisse-des-prix-de-lenergie-entreprises-patriotes-nicolas), [CNEWS – Tondelier et les drogues](https://www.cnews.fr/france/2026-11-13/presidentielle-2027-marine-tondelier-veut-interdire-le-tabac-mais-depenaliser-la), [Le JDD – programme Polony](https://www.lejdd.fr/politique/presidentielle-le-programme-de-natacha-polony-entre-gaullisme-et-social-democratie-danoise-191043), [The Local – programme Philippe](https://www.thelocal.fr/20261125/tax-cuts-for-new-parents-and-national-service-edouard-philippes-2027-manifesto), [The Local – fiscalité comparée](https://www.thelocal.fr/20261201/compared-the-french-presidential-candidates-key-policies-around-taxes), [Ouest-France – nucléaire](https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-nouveaux-reacteurs-sortie-quelles-sont-les-positions-des-candidats-sur-le-nucleaire-0218b7f0-ee2e-11f1-abac-4b71c6510ef6), [Sfen – nucléaire](https://www.sfen.org/rgn/presidentielle-2027-au-colloque-de-lufe-les-grands-partis-listent-leurs-positions-sur-le-nucleaire/), [Sud Radio – Ukraine](https://www.sudradio.fr/politique/le-pen-melenchon-lisnard-quelle-est-la-position-des-candidats-sur-lukraine), [Touteleurope – Glucksmann](https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-puissante-de-raphael-glucksmann/), [Touteleurope – Attal](https://www.touteleurope.eu/vie-politique-des-etats-membres/programmes-de-la-presidentielle-2027-l-europe-souveraine-dans-le-programme-de-gabriel-attal/).
 - Sites des candidats : [npolony.fr – 15 mesures](https://www.npolony.fr/projet/mesures), [La France humaniste – Réussir à nouveau](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/), [Nouvelle Énergie – programme 2027](https://www.unenouvelleenergie.fr/notre-programme/), [Révolution permanente – campagne Kazib](https://www.revolutionpermanente.fr/Anasse-Kazib-2027-decouvre-la-campagne-et-rejoins-les-assemblees-ouvertes-partout-en-France), [NPA-R – présidentielles 2027](https://npa-revolutionnaires.org/presidentielles2027/), [Lutte ouvrière – campagne Arthaud](https://lutte-ouvriere.org/portail/journal/presidentielle-2027-soutenez-campagne-nathalie-arthaud-196575.html), [dupontaignan.fr – discours de rentrée](https://www.dupontaignan.fr/actualite/liberons-la-france-%C2%B7-discours-de-rentree-de-nicolas-dupont-aignan/), [delphinebatho.fr](https://www.delphinebatho.fr/), [UPR – Asselineau 2027](https://upr.fr/actualites/francois-asselineau-en-2027-je-serai-le-seul-candidat-a-la-presidence-de-la-republique-francaise).
+- Recensement des candidatures et programmes cités : [Hémicycle – candidats déclarés](https://hemicycle-france.fr/presidentielle-2027/candidats-declares), [Hémicycle – programmes comparés](https://hemicycle-france.fr/presidentielle-2027/programmes).
 - Comparateurs (à recouper) : [votons-2027.fr](https://votons-2027.fr/candidats), [France-Vote](https://www.france-vote.fr/), [MonVote2027](https://monvote2027.fr/candidats), [Repère 2027](https://repere2027.fr/programmes/fiscalite/), [Concorde 2027](https://concorde-2027.fr/programmes/sujet/impot-fortune), [isoloir2027 – RIC](https://isoloir2027.fr/positions/ric), [lhemicycle – institutions](https://lhemicycle.com/theme/institutions/).

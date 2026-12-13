@@ -2,6 +2,16 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 13 décembre 2026 — Liste Hémicycle, sites des partis et contexte des questions (version 4.3)
+
+- **Liste alignée sur Hémicycle** (36 déclarés + Marine Tondelier, sous réserve) : 37 candidats.
+  - Ajoutés : Bouamrane, Lassalle, Egger, Mlekuz, Legendre, Durif, Mathieu, Billetdoux, Chevé, Collovati, Rohou.
+  - Retirés : Platret (pressenti) et Dubuisson (absent du recensement), fichiers déplacés dans `archives/`.
+- **84 positions** ajoutées ou confirmées d'après les citations de programmes publiées par Hémicycle (Mélenchon, Tondelier, Philippe, Attal, Retailleau, Villepin).
+- **Sites des partis** : Branco +9, Mikolajczak +10, Markovic +7, Dupont-Aignan +3, Tondelier +2, Le Pen et Roussel +1 ; mesures relayées par votons-2027.fr confirmées pour Branco, Dupont-Aignan et Mikolajczak.
+- **Arthaud** : 8 positions attribuées à tort au dépliant de novembre 2026 passent en « déduites ».
+- **Questions** : nouveaux champs `contexte` et `arguments` (affichés sous « Comprendre le sujet »), aide de la question retraites corrigée (suspension de la réforme jusqu'en 2028).
+
 ## 12 décembre 2026 — Liste des candidats, sites de campagne et nouveau design (version 4.2)
 
 - **Trois candidats ajoutés** (28 au total) :
