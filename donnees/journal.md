@@ -4,8 +4,9 @@ Ajouter les entrées les plus récentes en haut.
 
 ## 13 décembre 2026 — Liste Hémicycle, sites des partis et contexte des questions (version 4.3)
 
-- **Liste alignée sur Hémicycle** (36 déclarés + Marine Tondelier, sous réserve) : 37 candidats.
-  - Ajoutés : Bouamrane, Lassalle, Egger, Mlekuz, Legendre, Durif, Mathieu, Billetdoux, Chevé, Collovati, Rohou.
+- **Liste alignée sur Hémicycle** (36 déclarés, moins Bouamrane, + Marine Tondelier, sous réserve) : 36 candidats.
+  - Ajoutés : Lassalle, Egger, Mlekuz, Legendre, Durif, Mathieu, Billetdoux, Chevé, Collovati, Rohou.
+  - Karim Bouamrane, encore recensé par Hémicycle, a retiré sa candidature le 3 décembre 2026 au profit de Raphaël Glucksmann (LCP) : brièvement ajouté puis archivé.
   - Retirés : Platret (pressenti) et Dubuisson (absent du recensement), fichiers déplacés dans `archives/`.
 - **84 positions** ajoutées ou confirmées d'après les citations de programmes publiées par Hémicycle (Mélenchon, Tondelier, Philippe, Attal, Retailleau, Villepin).
 - **Sites des partis** : Branco +9, Mikolajczak +10, Markovic +7, Dupont-Aignan +3, Tondelier +2, Le Pen et Roussel +1 ; mesures relayées par votons-2027.fr confirmées pour Branco, Dupont-Aignan et Mikolajczak.

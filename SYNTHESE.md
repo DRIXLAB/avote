@@ -89,12 +89,13 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 
 ### Cinquième passe : liste Hémicycle, sites des partis et contexte des questions (13 décembre 2026)
 
-- **Liste des candidats alignée sur [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/candidats-declares)**, qui recense 36 candidatures déclarées au 30 novembre 2026 à partir de LCP, franceinfo et Public Sénat. L'outil compte désormais **37 candidats** : les 36 déclarés et Marine Tondelier, dont la candidature dépend du vote des adhérents des Écologistes (10-13 décembre).
-  - Ajoutés : Karim Bouamrane (PS, hors primaire), Jean Lassalle, Clara Egger, Manolo Mlekuz, Jean-François Legendre, Sylvain Durif, Benoît Mathieu, Augustin Billetdoux, Joël Chevé, Christian Collovati, Erwan Rohou. Hormis Bouamrane (défense, Europe) et Egger (RIC), aucun n'a publié de programme consultable : aucune position n'est renseignée et ils apparaissent comme insuffisamment documentés.
+- **Liste des candidats alignée sur [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/candidats-declares)**, qui recense 36 candidatures déclarées au 30 novembre 2026 à partir de LCP, franceinfo et Public Sénat. L'outil compte désormais **36 candidats** : les 36 déclarés d'Hémicycle, moins Karim Bouamrane (voir ci-dessous), plus Marine Tondelier, dont la candidature dépend du vote des adhérents des Écologistes (10-13 décembre).
+  - Ajoutés : Jean Lassalle, Clara Egger, Manolo Mlekuz, Jean-François Legendre, Sylvain Durif, Benoît Mathieu, Augustin Billetdoux, Joël Chevé, Christian Collovati, Erwan Rohou. Hormis Egger (RIC), aucun n'a publié de programme consultable : aucune position n'est renseignée et ils apparaissent comme insuffisamment documentés.
+  - Karim Bouamrane, encore compté par Hémicycle, a retiré sa candidature le 3 décembre 2026 au profit de Raphaël Glucksmann ([LCP](https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et)) : il n'est pas dans l'outil.
   - Retirés de l'outil : Gilles Platret, classé « candidature pressentie » par Hémicycle, et Emmanuel Dubuisson, absent de son recensement. Leurs fiches sont conservées dans `donnees/archives/`.
   - Non ajoutés car seulement pressentis : François Hollande, Bernard Cazeneuve, Bruno Le Maire, Élisabeth Borne, Thierry Breton, Matthieu Pigasse.
 - **Programmes cités par Hémicycle.** Les fiches « positions du programme » d'Hémicycle citent mot pour mot les programmes 2027 de Mélenchon, Tondelier, Philippe, Attal, Retailleau et Villepin, avec le lien vers le document d'origine. 84 positions ont été ajoutées, confirmées ou précisées à partir de ces citations ; la source indiquée est le programme, la note précise « citation relevée via hemicycle-france.fr ». Exemples : retraite par capitalisation pour Philippe (plutôt b → b), suppression de l'encadrement des loyers pour Retailleau, OTAN (pilier européen, pas de sortie) pour Villepin.
-- **Sites des partis lus** (21 sites, environ 900 000 mots) : ruches.org, parti-equinoxe.fr, parti-animaliste.fr, debout-la-france.fr, pourlecologie.fr, rassemblementnational.fr, pcf.fr, karimbouamrane2027.org… Principaux apports :
+- **Sites des partis lus** (21 sites, environ 900 000 mots) : ruches.org, parti-equinoxe.fr, parti-animaliste.fr, debout-la-france.fr, pourlecologie.fr, rassemblementnational.fr, pcf.fr… Principaux apports :
   - Juan Branco : les 18 mesures relayées par votons-2027.fr sont toutes confirmées sur ruches.org/le-projet, et 9 positions sont ajoutées (Parcoursup, ZFE, Ukraine, médecins, constituante…).
   - Antoine Mikolajczak : 10 positions tirées du contre-budget 2027 d'Équinoxe (ISF rétabli, héritages, EPR2, AME…).
   - Mira Markovic : 7 positions tirées du programme du Parti animaliste (RIC, vote blanc, pesticides, éolien…).
@@ -339,11 +340,6 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - Confédération européenne à 6–10 États, CDI universel remplaçant chômage et RSA, retraite à points, RIC et vote blanc reconnu, immigration choisie votée chaque année par le Parlement.
 - 16 positions relevées dans son livre-programme via votons-2027.fr.
 
-### Karim Bouamrane — Parti socialiste (hors primaire)
-- Maire de Saint-Ouen, candidat déclaré en juin 2026.
-- Manifeste surtout fait d'orientations : protection des enfants et des femmes, effort de défense accru, attachement à l'Union européenne, simplification administrative.
-- 2 positions relevées (défense, Union européenne).
-
 ### Clara Egger — Solution démocratique
 - Politiste, cofondatrice de Solution démocratique ; candidature centrée sur le référendum d'initiative citoyenne, y compris constituant.
 - 1 position relevée (RIC).
@@ -353,6 +349,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - Recensés par Hémicycle et LCP ; aucun programme consultable trouvé, aucune position renseignée. Les informations disponibles sur Manolo Mlekuz sont minces et contradictoires (un film sorti en décembre 2026 met en scène un jeune candidat du même nom) : sa présence suit le recensement d'Hémicycle.
 
 ### Retirés de l'outil le 13 décembre 2026
+- Karim Bouamrane (PS) : candidature retirée le 3 décembre 2026 au profit de Raphaël Glucksmann.
 - Gilles Platret (candidature pressentie selon Hémicycle) et Emmanuel Dubuisson (absent du recensement) : fiches conservées dans `donnees/archives/`.
 
 ## Principales sources

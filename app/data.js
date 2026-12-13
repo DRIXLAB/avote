@@ -1727,30 +1727,6 @@ window.AVOTE_DATA = {
    "miseAJour": "2026-12-13"
   },
   {
-   "id": "bouamrane",
-   "nom": "Karim Bouamrane",
-   "parti": "Parti socialiste (hors primaire)",
-   "site": "https://www.karimbouamrane2027.org/",
-   "resume": "Maire de Saint-Ouen, candidature déclarée hors primaire de la gauche (juin 2026). Le programme publié reste surtout fait d'orientations générales ; peu de mesures chiffrées à la date du relevé.",
-   "positions": {
-    "defense": {
-     "valeur": 1,
-     "statut": "sourcee",
-     "source": "https://www.karimbouamrane2027.org/manifeste.html",
-     "note": "« Une France forte, c'est une France qui investit dans sa défense, pour éviter la guerre […] J'augmenterai l'effort de défense », sans cible chiffrée. (site lu le 12/12/2026).",
-     "date": "2026-12-12"
-    },
-    "frexit": {
-     "valeur": -2,
-     "statut": "sourcee",
-     "source": "https://www.karimbouamrane2027.org/manifeste.html",
-     "note": "L'Europe « est notre bien commun le plus précieux. La France l'a bâtie. Elle ne la laissera pas fléchir » (site lu le 12/12/2026).",
-     "date": "2026-12-12"
-    }
-   },
-   "miseAJour": "2026-12-13"
-  },
-  {
    "id": "branco",
    "nom": "Juan Branco",
    "parti": "Les Ruches",
@@ -2261,7 +2237,7 @@ window.AVOTE_DATA = {
    "nom": "Raphaël Glucksmann",
    "parti": "Place publique (investi par PS, Place publique et GRS)",
    "site": "https://glucks2027.fr/",
-   "resume": "Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Abrogation de la réforme des retraites de 2023 (âge de départ à confirmer). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes.",
+   "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Abrogation de la réforme des retraites de 2023 (âge de départ à confirmer). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes.",
    "positions": {
     "smic": {
      "valeur": 1,
@@ -2509,7 +2485,7 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     }
    },
-   "miseAJour": "2026-12-12"
+   "miseAJour": "2026-12-13"
   },
   {
    "id": "kazib",
