@@ -2,7 +2,7 @@
 
 Ajouter les entrées les plus récentes en haut.
 
-## 14 décembre 2026 — Coalition LFI–Écologistes
+## 13 décembre 2026 — Coalition LFI–Écologistes
 
 - Jean-Luc Mélenchon apparaît désormais comme « La France insoumise, avec Les Écologistes » ; résumé précisé (accord approuvé à 67 %, 95 circonscriptions réservées aux écologistes aux législatives).
 
