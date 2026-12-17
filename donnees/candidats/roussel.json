@@ -59,8 +59,10 @@
     },
     "fonct": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.fabienroussel2027.fr/",
+      "note": "Site de campagne : « Recrutement de 100 000 personnels de santé », « Recrutement de 90 000 enseignantes et enseignants » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "impent": {
       "valeur": -1,
@@ -93,15 +95,17 @@
     },
     "prixagri": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.pcf.fr/posts/3v1jicCg3A14YMw6IKBXbN/agriculture-une-loi-qui-ne-repond-ni-a-l-urgence-du-revenu-ni-a-celle-de-la-souverainete-alimentaire",
+      "note": "PCF (parti du candidat) : « Le PCF propose des prix planchers couvrant les coûts de production, l'encadrement des marges » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "loyers": {
       "valeur": 1,
-      "statut": "deduite",
-      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
-      "note": "Programme 2022 : plan national de baisse des loyers (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.fabienroussel2027.fr/",
+      "note": "Site de campagne : « Pour les locataires, Fabien Roussel souhaite encadrer les loyers dans les zones tendues » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "taxener": {
       "valeur": 2,
@@ -190,15 +194,17 @@
     },
     "otan": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.fabienroussel2027.fr/",
+      "note": "Site de campagne : « Sortie de l'OTAN et arrêt de l'alignement sur les Etats-Unis » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "defense": {
       "valeur": -2,
-      "statut": "deduite",
-      "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
-      "note": "Programme 2022 : transférer 3,5 Md€ du budget de la défense vers l'école (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires",
+      "note": "Proposition : face à l'objectif OTAN de 5 % du PIB, « Fabien Roussel propose de geler les budgets militaires » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "nucle": {
       "valeur": 2,
@@ -207,8 +213,10 @@
     },
     "enr": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+      "note": "Proposition : doubler la production d'électricité décarbonée d'ici 2050 « en s'appuyant autant sur les énergies renouvelables que sur le nucléaire » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "taxeco": {
       "valeur": 1,
@@ -252,7 +260,14 @@
       "statut": "deduite",
       "note": "Déduit de l'opposition du PCF aux peines planchers ; pas de mesure 2027 explicite trouvée.",
       "date": "2026-12-13"
+    },
+    "sru": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+      "note": "Propositions : 200 000 logements sociaux par an et une « loi SRU 2 » pour mieux répartir les logements sociaux sur le territoire. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

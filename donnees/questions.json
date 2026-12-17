@@ -313,6 +313,21 @@
       }
     },
     {
+      "id": "sru",
+      "theme": "vie",
+      "titre": "Logements sociaux (loi SRU)",
+      "aide": "Aujourd'hui, la plupart des communes urbaines doivent compter 20 à 25 % de logements sociaux, sous peine de pénalités.",
+      "a": "Chaque commune devrait continuer à compter un minimum de logements sociaux, voire davantage, avec des sanctions pour celles qui ne le respectent pas.",
+      "b": "L'obligation de logements sociaux par commune devrait être assouplie ou supprimée, et laissée à l'appréciation des maires.",
+      "axe": "eco",
+      "sens": 1,
+      "contexte": "Depuis la loi Solidarité et renouvellement urbain (SRU) de 2000, les communes de plus de 3 500 habitants (1 500 en Île-de-France) situées dans une agglomération importante doivent atteindre 20 ou 25 % de logements sociaux parmi leurs résidences principales. Celles qui sont en retard paient un prélèvement annuel et peuvent être déclarées « carencées » : le préfet peut alors autoriser lui-même des constructions à la place du maire. Environ 2 000 communes sont soumises au dispositif, dont près de la moitié n'atteignent pas leur objectif.",
+      "arguments": {
+        "a": "Le quota répartit les logements sociaux sur tout le territoire, favorise la mixité et évite que quelques communes concentrent les ménages modestes.",
+        "b": "Un quota uniforme ignore le manque de terrains et les besoins locaux ; les maires sont mieux placés pour décider de ce qui se construit chez eux."
+      }
+    },
+    {
       "id": "taxener",
       "theme": "vie",
       "titre": "Taxes sur l'énergie",
@@ -631,6 +646,19 @@
       "arguments": {
         "a": "Augmenter fortement le budget militaire pèserait sur les autres dépenses publiques ou sur la dette, alors que l'effort a déjà été relevé.",
         "b": "Le retour de la guerre en Europe et l'incertitude sur le soutien américain imposent de renforcer rapidement les capacités militaires."
+      }
+    },
+    {
+      "id": "servnat",
+      "theme": "monde",
+      "titre": "Service national",
+      "aide": "Aujourd'hui, le service militaire obligatoire est suspendu depuis 1997 ; les formes d'engagement des jeunes reposent sur le volontariat.",
+      "a": "L'engagement des jeunes au service du pays devrait rester volontaire (service civique, service militaire volontaire, réserve).",
+      "b": "Un service national obligatoire, civil ou militaire, devrait être instauré pour tous les jeunes.",
+      "contexte": "La conscription a été suspendue (et non supprimée) par la loi de 1997 : il reste un recensement et une Journée défense et citoyenneté obligatoires. Le service civique (6 à 12 mois, indemnisé) et le service national universel lancé en 2019 sont restés volontaires ; la généralisation du SNU a été abandonnée. Un nouveau service militaire volontaire de dix mois a été annoncé fin 2025. Plusieurs pays européens ont rétabli ou envisagent de rétablir une forme de service obligatoire.",
+      "arguments": {
+        "a": "Un service obligatoire coûterait cher, mobiliserait l'encadrement des armées et contraindrait des jeunes, alors que le volontariat attire des personnes motivées.",
+        "b": "Un service commun à toute une classe d'âge renforcerait la cohésion nationale, la mixité sociale et la capacité du pays à faire face aux crises."
       }
     },
     {

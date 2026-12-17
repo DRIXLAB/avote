@@ -67,8 +67,10 @@
     },
     "succ": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "Priorités : « la fin des droits de succession et de l'impôt sur la fortune » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "nation": {
       "valeur": -1,
@@ -89,10 +91,10 @@
     },
     "taxener": {
       "valeur": 2,
-      "statut": "deduite",
-      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
-      "note": "Programme des européennes 2024 : réduire les taxes sur l'énergie (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "Priorités : « 40 centimes de baisse de taxes sur les carburants » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "marchelec": {
       "valeur": 2,
@@ -118,17 +120,17 @@
     },
     "ame": {
       "valeur": 2,
-      "statut": "deduite",
-      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
-      "note": "Programme des européennes 2024 : supprimer l'AME, aide médicale d'urgence seulement (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "Priorités : « Supprimer l'AME qui soigne les clandestins avec votre argent » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "prefnat": {
       "valeur": 2,
-      "statut": "deduite",
-      "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
-      "note": "Programme des européennes 2024 : préférence nationale et communautaire (texte relevé via votons-2027.fr).",
-      "date": "2026-12-12"
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "Priorités : « Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "regul": {
       "valeur": 2,
@@ -267,5 +269,5 @@
       "date": "2026-12-13"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-17"
 }

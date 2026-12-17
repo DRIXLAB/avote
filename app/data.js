@@ -318,6 +318,21 @@ window.AVOTE_DATA = {
    }
   },
   {
+   "id": "sru",
+   "theme": "vie",
+   "titre": "Logements sociaux (loi SRU)",
+   "aide": "Aujourd'hui, la plupart des communes urbaines doivent compter 20 à 25 % de logements sociaux, sous peine de pénalités.",
+   "a": "Chaque commune devrait continuer à compter un minimum de logements sociaux, voire davantage, avec des sanctions pour celles qui ne le respectent pas.",
+   "b": "L'obligation de logements sociaux par commune devrait être assouplie ou supprimée, et laissée à l'appréciation des maires.",
+   "axe": "eco",
+   "sens": 1,
+   "contexte": "Depuis la loi Solidarité et renouvellement urbain (SRU) de 2000, les communes de plus de 3 500 habitants (1 500 en Île-de-France) situées dans une agglomération importante doivent atteindre 20 ou 25 % de logements sociaux parmi leurs résidences principales. Celles qui sont en retard paient un prélèvement annuel et peuvent être déclarées « carencées » : le préfet peut alors autoriser lui-même des constructions à la place du maire. Environ 2 000 communes sont soumises au dispositif, dont près de la moitié n'atteignent pas leur objectif.",
+   "arguments": {
+    "a": "Le quota répartit les logements sociaux sur tout le territoire, favorise la mixité et évite que quelques communes concentrent les ménages modestes.",
+    "b": "Un quota uniforme ignore le manque de terrains et les besoins locaux ; les maires sont mieux placés pour décider de ce qui se construit chez eux."
+   }
+  },
+  {
    "id": "taxener",
    "theme": "vie",
    "titre": "Taxes sur l'énergie",
@@ -636,6 +651,19 @@ window.AVOTE_DATA = {
    "arguments": {
     "a": "Augmenter fortement le budget militaire pèserait sur les autres dépenses publiques ou sur la dette, alors que l'effort a déjà été relevé.",
     "b": "Le retour de la guerre en Europe et l'incertitude sur le soutien américain imposent de renforcer rapidement les capacités militaires."
+   }
+  },
+  {
+   "id": "servnat",
+   "theme": "monde",
+   "titre": "Service national",
+   "aide": "Aujourd'hui, le service militaire obligatoire est suspendu depuis 1997 ; les formes d'engagement des jeunes reposent sur le volontariat.",
+   "a": "L'engagement des jeunes au service du pays devrait rester volontaire (service civique, service militaire volontaire, réserve).",
+   "b": "Un service national obligatoire, civil ou militaire, devrait être instauré pour tous les jeunes.",
+   "contexte": "La conscription a été suspendue (et non supprimée) par la loi de 1997 : il reste un recensement et une Journée défense et citoyenneté obligatoires. Le service civique (6 à 12 mois, indemnisé) et le service national universel lancé en 2019 sont restés volontaires ; la généralisation du SNU a été abandonnée. Un nouveau service militaire volontaire de dix mois a été annoncé fin 2025. Plusieurs pays européens ont rétabli ou envisagent de rétablir une forme de service obligatoire.",
+   "arguments": {
+    "a": "Un service obligatoire coûterait cher, mobiliserait l'encadrement des armées et contraindrait des jeunes, alors que le volontariat attire des personnes motivées.",
+    "b": "Un service commun à toute une classe d'âge renforcerait la cohésion nationale, la mixité sociale et la capacité du pays à faire face aux crises."
    }
   },
   {
@@ -1113,16 +1141,23 @@ window.AVOTE_DATA = {
      "source": "https://upr.fr/notre-programme",
      "note": "Sortie de l'Union européenne ; « Nous retirerons la France de certains articles de la Convention européenne des Droits de l'Homme » (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "sru": {
+     "valeur": -2,
+     "statut": "deduite",
+     "source": "https://upr.fr/notre-programme/programme-2017",
+     "note": "Programme de l'UPR (version 2017, toujours en ligne) : « Renforcer la loi […] SRU et renforcer les sanctions financières contre les municipalités qui se refusent à la construction de logements sociaux » ; non confirmé pour 2027.",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-12"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "attal",
    "nom": "Gabriel Attal",
    "parti": "Renaissance",
    "site": "https://attalpresident.fr/",
-   "resume": "Quatre priorités : école, travail et salaires, maîtrise des frontières, intelligence artificielle. Déficit sous 3 %, pas de hausse d'impôts, 100 000 postes publics en moins. « Constitution du travail », 13e mois pour les classes moyennes. Immigration de travail à points et quotas annuels. Europe plus intégrée entre États volontaires, soutien militaire à l'Ukraine, relance du nucléaire. Journée référendaire annuelle.",
+   "resume": "Quatre priorités : école, travail et salaires, maîtrise des frontières, intelligence artificielle. Déficit sous 3 %, pas de hausse d'impôts, 100 000 postes publics en moins. « Constitution du travail », 13e mois pour les classes moyennes. Immigration de travail à points et quotas annuels. Europe plus intégrée entre États volontaires, soutien militaire à l'Ukraine, relance du nucléaire. Journée référendaire annuelle. Programme détaillé mis en ligne (mise à jour du 12 décembre 2026) : groupes de niveau au collège, âge légal remplacé par la durée de cotisation avec un pilier de capitalisation, un mois de service civique obligatoire, effort de défense porté à 3,5 % du PIB en 2035.",
    "positions": {
     "smic": {
      "valeur": -1,
@@ -1135,11 +1170,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "temps": {
-     "valeur": -1,
+     "valeur": -2,
      "statut": "sourcee",
-     "source": "https://attalpresident.fr/programme",
-     "note": "« Supprimer le plafond d'heures supplémentaires fixé par le Code du travail » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
+     "source": "https://attalpresident.fr/programme/thematiques/travail",
+     "note": "Programme : « Supprimer le plafond légal d'heures supplémentaires » ; semaine en quatre jours encouragée sans baisse du temps de travail. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "licen": {
      "valeur": -2,
@@ -1159,21 +1194,25 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "r62": {
-     "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme/thematiques/travail",
+     "note": "Programme : « Retraites : supprimer l'âge légal au profit de la durée de cotisation » ; pas de retour à 62 ans, le départ dépendrait de la seule durée de cotisation. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "capi": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+     "note": "Programme : « introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition », pour chaque salarié et dès la naissance (plan d'épargne retraite de 1 000 €) (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "depense": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "source": "https://attalpresident.fr/programme",
-     "note": "« Ramener le déficit public sous les 3 % avant 2032 », Sécurité sociale à l'équilibre en trois ans. (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
+     "source": "https://attalpresident.fr/programme/thematiques/finances-publiques",
+     "note": "Programme : « Zéro déficit public en 2037 », déficit sous 3 % avant 2032, « 150 milliards d'euros d'économies », règle d'or budgétaire dans la Constitution. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "fonct": {
      "valeur": 2,
@@ -1182,8 +1221,10 @@ window.AVOTE_DATA = {
     },
     "impent": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme/thematiques/economie",
+     "note": "Programme : « l'impôt sur les sociétés maintenu à 25 % » et baisse prioritaire des impôts de production, à commencer par la CVAE. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "isf": {
      "valeur": -2,
@@ -1191,9 +1232,11 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "succ": {
-     "valeur": 0,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme/thematiques/familles",
+     "note": "Programme : « Aucune hausse d'impôt sur l'héritage » et « Faciliter les donations aux nouvelles générations » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "nation": {
      "valeur": -2,
@@ -1225,8 +1268,10 @@ window.AVOTE_DATA = {
     },
     "taxener": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme/thematiques/economie",
+     "note": "Programme : « Des aides directes ciblées plutôt que des baisses de taxes » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "marchelec": {
      "valeur": -1,
@@ -1274,9 +1319,9 @@ window.AVOTE_DATA = {
     "regroup": {
      "valeur": 1,
      "statut": "sourcee",
-     "source": "https://attalpresident.fr/programme",
-     "note": "« Le regroupement familial, qui doit être mieux encadré et qui doit donc diminuer » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
+     "source": "https://attalpresident.fr/programme/thematiques/familles",
+     "note": "Programme : « Durcir les règles du regroupement familial » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "refimm": {
      "valeur": 0,
@@ -1284,9 +1329,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "prisons": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme/thematiques/justice",
+     "note": "Programme : « Construire prisons et centres de rétention par une loi d'urgence », « Supprimer les remises de peine et les aménagements des multirécidivistes », « Supprimer le juge de l'application des peines » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "mineurs": {
      "valeur": 2,
@@ -1334,11 +1381,11 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "defense": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "source": "https://attalpresident.fr/programme",
-     "note": "« Il faut poursuivre et amplifier ce réarmement » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-     "date": "2026-12-13"
+     "source": "https://attalpresident.fr/programme/thematiques/defense",
+     "note": "Programme : « Porter l'effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035 » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "nucle": {
      "valeur": 2,
@@ -1385,11 +1432,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     },
     "college": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "source": "https://attalpresident.fr/programme",
-     "note": "Veut « rétablir les groupes de niveau dès 2027 et les généraliser pour les mathématiques et le français au collège », sans supprimer le collège unique. (site lu le 13/12/2026).",
-     "date": "2026-12-13"
+     "source": "https://attalpresident.fr/programme/mesures/groupes-de-niveau-college",
+     "note": "Programme (mis à jour le 12/12/2026) : « Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège » ; « Le collège unique promettait d'élever le niveau de tous […] Cette promesse n'est pas tenue » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "planchers": {
      "valeur": 1,
@@ -1402,9 +1449,16 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne pro-européenne de Renaissance ; pas de mesure 2027 explicite trouvée.",
      "date": "2026-12-13"
+    },
+    "servnat": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://attalpresident.fr/programme/thematiques/democratie",
+     "note": "Programme : « Un mois de service civique obligatoire avant 25 ans » (service court et civil) (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "batho",
@@ -1488,7 +1542,7 @@ window.AVOTE_DATA = {
    "parti": "Le Projet France (sans étiquette)",
    "site": "https://becht2027.fr/",
    "resume": "Député du Haut-Rhin et ancien ministre du Commerce extérieur, candidat déclaré le 24 septembre 2026, « à l'extrême centre ». Propose une Confédération européenne de 6 à 10 États (défense, diplomatie, budget propre), un fonds souverain « Fonds Marianne », un « CDI universel » remplaçant assurance chômage, RSA et aides au logement, une retraite à points avec âge de départ choisi, le remplacement de Parcoursup par une épreuve d'entrée, un référendum d'initiative citoyenne et la reconnaissance du vote blanc, une immigration choisie avec un nombre de titres fixé chaque année par le Parlement.",
-   "miseAJour": "2026-12-12",
+   "miseAJour": "2026-12-17",
    "positions": {
     "r62": {
      "valeur": -1,
@@ -1594,6 +1648,41 @@ window.AVOTE_DATA = {
      "source": "https://becht2027.fr/projet-france/le-livre/",
      "note": "Référendum d'initiative citoyenne sur tout sujet de l'article 34, à partir des signatures de 2 % du corps électoral (texte relevé via votons-2027.fr)",
      "date": "2026-12-12"
+    },
+    "sru": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/chapitre/partie-5/",
+     "note": "Programme : préférer « les petites unités disséminées aux grands ensembles […], quitte à réviser les critères de la loi pour en laisser le temps aux communes » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "servnat": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/chapitre/partie-7/",
+     "note": "Programme : « chaque Français consacrera, au cours de sa vie active, 10 mois à la protection de la Nation », à côté du service militaire volontaire. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "capi": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/chapitre/partie-5/",
+     "note": "Programme : « Chacun pourra compléter sa pension par une épargne de capitalisation, que parents et grands-parents pourront abonder en franchise d'impôt » (complément volontaire) (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "succ": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/chapitre/partie-4/",
+     "note": "Programme : « Permettre à chacun de se constituer un petit patrimoine et de le transmettre à ses enfants sans être écrasé par les droits de succession » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "taxener": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://becht2027.fr/projet-france/videos/",
+     "note": "Vidéo de campagne : « Je propose des taxes flottantes pour amortir les hausses à la pompe, une baisse du prix de l'électricité » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    }
   },
@@ -1996,9 +2085,16 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de sa proposition de « fin du modèle Badinter : peines réelles, exécution des peines courtes » ; pas de mention explicite des peines planchers.",
      "date": "2026-12-13"
+    },
+    "servnat": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://ruches.org/le-projet",
+     "note": "Projet : « Référendum proposant un service militaire obligatoire pour tous, avec options civile et militaire » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "cheve",
@@ -2222,8 +2318,10 @@ window.AVOTE_DATA = {
     },
     "taxeco": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/",
+     "note": "Discours de rentrée : dénonce « une nouvelle taxe carbone qui fera exploser les prix de l'énergie » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "pesti": {
      "valeur": -1,
@@ -2287,9 +2385,23 @@ window.AVOTE_DATA = {
      "source": "https://www.dupontaignan.fr/",
      "note": "« Primauté du droit français sur le droit européen » ; le site veut aussi lever les blocages dus aux « arrêts de la CJUE ou de la CEDH » (citation relevée via hemicycle-france.fr, 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "sru": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/projet/logement/",
+     "note": "Projet de Debout la France : « Adapter la loi Solidarité et renouvellement urbain (SRU) en incluant les logements en accession sociale dans le quota des logements sociaux » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "servnat": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.debout-la-france.fr/projet/defense/",
+     "note": "Projet de Debout la France : « un service national obligatoire de 3 mois » pour tous les jeunes de 18 ans, avec option militaire d'un an. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "durif",
@@ -2821,9 +2933,16 @@ window.AVOTE_DATA = {
      "source": "https://anasse2027.fr/programme",
      "note": "Demande « une forte augmentation de la progressivité de l'impôt, jusqu'à 100% sur les revenus du capital » au-delà d'un seuil. (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "servnat": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://anasse2027.fr/programme",
+     "note": "Programme : « Non au SNU et à la militarisation de nos écoles et de nos facs » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-12"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "labib",
@@ -3358,6 +3477,13 @@ window.AVOTE_DATA = {
      "source": "https://rassemblementnational.fr/communiques/conseil-de-leurope-lideologie-au-detriment-de-la-securite",
      "note": "Le RN affirme « son attachement à la primauté de la Constitution française en matière de sécurité et de justice » face au droit européen. (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "sru": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://marinelepen.com/actualites/liberer-la-construction-au-grand-oral-de-la-construction-marine-le-pen-presente-son-plan-pour-le-logement",
+     "note": "Plan logement : « On supprime la loi SRU, on supprime la loi ZAN, on supprime les contraintes du DPE » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
    "miseAJour": "2026-12-17"
@@ -3557,8 +3683,10 @@ window.AVOTE_DATA = {
     },
     "enr": {
      "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
+     "note": "Questions-réponses : l'énergie à privilégier est « l'hydroélectrique et le nucléaire » ; le nucléaire « doit concentrer les investissements » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "pesti": {
      "valeur": -1,
@@ -3622,6 +3750,20 @@ window.AVOTE_DATA = {
      "statut": "sourcee",
      "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
      "note": "LCP, meeting de Lyon : élargir l'article 11 de la Constitution pour consulter les Français par référendum « sur l'immigration, l'organisation territoriale ou la justice pénale des mineurs » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "sru": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+     "note": "Programme : « la suppression de l'article 55 de la loi SRU […] obligeant les communes à disposer de 20 % et bientôt 25 % de logements sociaux » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "protec": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+     "note": "Questions-réponses : il « fallait garder l'essentiel de l'accord du Mercosur », en sortant l'élevage de l'accord ; se dit libéral et réclame des clauses miroirs plutôt que des barrières. (relevé le 17/12/2026).",
      "date": "2026-12-17"
     }
    },
@@ -3855,8 +3997,10 @@ window.AVOTE_DATA = {
     },
     "ame": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+     "note": "Plan thématique : « intégrer l'aide médicale d'État au régime général de Sécurité sociale, abroger les restrictions d'accès instaurées en 2026 » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "prefnat": {
      "valeur": -2,
@@ -4016,9 +4160,23 @@ window.AVOTE_DATA = {
      "source": "https://melenchon2027.fr/programme/livre/",
      "note": "Position mixte : défend la non-application ciblée de règles européennes jugées contraires au progrès social (« refuser l'application » de plans de dérégulation), sans remettre en cause la CEDH. (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "sru": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+     "note": "Programme : « Rehausser le seuil de logements sociaux à 30 % dans les villes (loi […] dite « SRU ») […] et aggraver les sanctions contre les communes hors la loi » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "servnat": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+     "note": "Programme : « Mettre en place une conscription citoyenne de neuf mois », tournée vers la sécurité civile et l'adaptation au climat, avec formation militaire initiale et droit d'objection de conscience. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "mikolajczak",
@@ -4137,9 +4295,16 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de la ligne fédéraliste européenne d'Équinoxe ; pas de mesure explicite trouvée.",
      "date": "2026-12-13"
+    },
+    "servnat": {
+     "valeur": 1,
+     "statut": "deduite",
+     "source": "https://parti-equinoxe.fr/europeennes-2024-programme-democratie/",
+     "note": "Programme européen 2024 d'Équinoxe : « Créer un service civique européen généralisé pour tous les jeunes majeurs » de six mois ; non confirmé pour la présidentielle.",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "mlekuz",
@@ -4158,8 +4323,10 @@ window.AVOTE_DATA = {
    "positions": {
     "smic": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.edouardphilippe.fr/actualites/au-20-heures-de-tf1-edouard-philippe-defend-le-travail-la-responsabilite-et-l",
+     "note": "Au 20 heures de TF1, il « juge illusoire de répondre aux difficultés sociales par une hausse du Smic, dans un contexte de croissance faible » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "indexsal": {
      "valeur": -2,
@@ -4213,9 +4380,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     },
     "fonct": {
-     "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.edouardphilippe.fr/actualites/franceinfo-edouard-philippe-ecole-justice-etat-sauvons-nos-services-publics",
+     "note": "Sur franceinfo : « ne pas remplacer un tiers des 750 000 fonctionnaires qui partent à la retraite d'ici cinq ans » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "impent": {
      "valeur": 2,
@@ -4430,9 +4599,23 @@ window.AVOTE_DATA = {
      "source": "https://www.edouardphilippe.fr/actualites/a-barcelone-edouard-philippe-defend-une-europe-plus-forte-pour-proteger-les-francais",
      "note": "Pour lui, refuser d'appliquer la partie du droit européen qui gêne, c'est « casser le contrat qui nous lie à nos partenaires européens » (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "servnat": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.edouardphilippe.fr/programme/defense",
+     "note": "Programme : « Rétablissement du service national obligatoire et universel » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "college": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.edouardphilippe.fr/questions-reponses/ecoles",
+     "note": "Questions-réponses : « Pas des groupes de niveau : des réponses sur mesure » ; « Le collège commun doit rester : mêmes programmes, même socle pour tous », avec plus d'autonomie pour les établissements. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "philippot",
@@ -4778,9 +4961,37 @@ window.AVOTE_DATA = {
      "source": "https://www.npolony.fr/projet",
      "note": "« Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation » pour certaines violences. (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "nucle": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.npolony.fr/discours/premier-meeting",
+     "note": "Premier meeting (12/12/2026) : « je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "isf": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://www.npolony.fr/discours/premier-meeting",
+     "note": "Premier meeting : « réformer la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, en préservant les actifs industriels et productifs » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "succ": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.npolony.fr/discours/premier-meeting",
+     "note": "Premier meeting : réformer la fiscalité « des héritages de plusieurs millions d'euros » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "depense": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+     "note": "« 15 mesures » (décembre 2026) : déficit sous 3 % du PIB d'ici 2032 « sans sacrifier les investissements stratégiques » ; au meeting, elle rejette « la réduction du périmètre de l'État » comme principal instrument du redressement. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-12"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "retailleau",
@@ -5076,9 +5287,16 @@ window.AVOTE_DATA = {
      "source": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
      "note": "Veut « créer un bouclier constitutionnel afin de protéger nos lois contre les interprétations abusives des juridictions européennes et internationales » ; site de campagne : « Écarter le droit européen lorsqu'il excède ses compétences » (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "sru": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux",
+     "note": "Projet, mesure 70 : « Mettre fin au quotas SRU, construire des logements sociaux selon les besoins locaux » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "riner",
@@ -5158,8 +5376,10 @@ window.AVOTE_DATA = {
     },
     "fonct": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.fabienroussel2027.fr/",
+     "note": "Site de campagne : « Recrutement de 100 000 personnels de santé », « Recrutement de 90 000 enseignantes et enseignants » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "impent": {
      "valeur": -1,
@@ -5192,15 +5412,17 @@ window.AVOTE_DATA = {
     },
     "prixagri": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.pcf.fr/posts/3v1jicCg3A14YMw6IKBXbN/agriculture-une-loi-qui-ne-repond-ni-a-l-urgence-du-revenu-ni-a-celle-de-la-souverainete-alimentaire",
+     "note": "PCF (parti du candidat) : « Le PCF propose des prix planchers couvrant les coûts de production, l'encadrement des marges » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "loyers": {
      "valeur": 1,
-     "statut": "deduite",
-     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
-     "note": "Programme 2022 : plan national de baisse des loyers (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.fabienroussel2027.fr/",
+     "note": "Site de campagne : « Pour les locataires, Fabien Roussel souhaite encadrer les loyers dans les zones tendues » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "taxener": {
      "valeur": 2,
@@ -5289,15 +5511,17 @@ window.AVOTE_DATA = {
     },
     "otan": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.fabienroussel2027.fr/",
+     "note": "Site de campagne : « Sortie de l'OTAN et arrêt de l'alignement sur les Etats-Unis » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "defense": {
      "valeur": -2,
-     "statut": "deduite",
-     "source": "https://d3n8a8pro7vhmx.cloudfront.net/fabienroussel2022/pages/217/attachments/original/1643038967/exe_la_france_des_jours_heureux_LIVRE_stc.pdf",
-     "note": "Programme 2022 : transférer 3,5 Md€ du budget de la défense vers l'école (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.fabienroussel2027.fr/pages/1Ni5oujyvBwkMrkTRjSRVv/gel-des-budgets-militaires",
+     "note": "Proposition : face à l'objectif OTAN de 5 % du PIB, « Fabien Roussel propose de geler les budgets militaires » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "nucle": {
      "valeur": 2,
@@ -5306,8 +5530,10 @@ window.AVOTE_DATA = {
     },
     "enr": {
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+     "note": "Proposition : doubler la production d'électricité décarbonée d'ici 2050 « en s'appuyant autant sur les énergies renouvelables que sur le nucléaire » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "taxeco": {
      "valeur": 1,
@@ -5351,9 +5577,16 @@ window.AVOTE_DATA = {
      "statut": "deduite",
      "note": "Déduit de l'opposition du PCF aux peines planchers ; pas de mesure 2027 explicite trouvée.",
      "date": "2026-12-13"
+    },
+    "sru": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions",
+     "note": "Propositions : 200 000 logements sociaux par an et une « loi SRU 2 » pour mieux répartir les logements sociaux sur le territoire. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "villepin",
@@ -5587,8 +5820,10 @@ window.AVOTE_DATA = {
     },
     "succ": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "Priorités : « la fin des droits de succession et de l'impôt sur la fortune » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "nation": {
      "valeur": -1,
@@ -5609,10 +5844,10 @@ window.AVOTE_DATA = {
     },
     "taxener": {
      "valeur": 2,
-     "statut": "deduite",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
-     "note": "Programme des européennes 2024 : réduire les taxes sur l'énergie (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "Priorités : « 40 centimes de baisse de taxes sur les carburants » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "marchelec": {
      "valeur": 2,
@@ -5638,17 +5873,17 @@ window.AVOTE_DATA = {
     },
     "ame": {
      "valeur": 2,
-     "statut": "deduite",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
-     "note": "Programme des européennes 2024 : supprimer l'AME, aide médicale d'urgence seulement (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "Priorités : « Supprimer l'AME qui soigne les clandestins avec votre argent » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "prefnat": {
      "valeur": 2,
-     "statut": "deduite",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
-     "note": "Programme des européennes 2024 : préférence nationale et communautaire (texte relevé via votons-2027.fr).",
-     "date": "2026-12-12"
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "Priorités : « Réserver les aides sociales non-contributives, les allocations familiales et le logement social aux Français » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "regul": {
      "valeur": 2,
@@ -5787,7 +6022,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-12"
+   "miseAJour": "2026-12-17"
   }
  ]
 };

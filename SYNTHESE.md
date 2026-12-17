@@ -104,6 +104,19 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - **Toujours inaccessibles** : la page « projet 2027 » des Écologistes (vérification anti-robot, non contournée), le programme de Place publique (chargé en JavaScript), delphinebatho.fr et generationecologie.fr (refus du site), becht2027.fr (indisponible).
 - **Contexte des questions.** Chaque question a désormais un texte « Comprendre le sujet » : la situation actuelle (loi en vigueur, chiffres publics arrondis, réformes récentes) et, pour chaque proposition, l'argument principal de ses défenseurs, en une phrase de longueur comparable. Ces textes sont dans `donnees/questions.json` (champs `contexte` et `arguments`).
 
+### Huitième passe : tour complet des sites de campagne (17 décembre 2026)
+
+- **Nouveau crawl** de 37 sites (25 sites de campagne et 12 sites de partis), jusqu'à 150 pages par site : environ 1 300 pages nouvelles ou modifiées depuis la passe précédente, relues en priorité.
+- **Gabriel Attal** a mis en ligne un [programme détaillé](https://attalpresident.fr/programme) (mise à jour du 12 décembre 2026, 23 thématiques). Positions précisées : groupes de niveau au collège, âge légal remplacé par la durée de cotisation, pilier de capitalisation dès la naissance, aucune hausse d'impôt sur l'héritage, suppression des remises de peine pour les multirécidivistes, plafond d'heures supplémentaires supprimé, zéro déficit en 2037, défense à 3,5 % du PIB en 2035.
+- **Natacha Polony** a publié [« 15 mesures pour changer la France »](https://www.npolony.fr/projet/mesures/programme-mesures.pdf) et tenu son premier meeting le 12 décembre : relance du nucléaire, fiscalité des très hauts patrimoines et des gros héritages, déficit sous 3 % en 2032.
+- **Autres précisions sourcées** : Édouard Philippe (SMIC, non-remplacement d'un tiers des départs à la retraite de fonctionnaires, « collège commun » sans groupes de niveau), Éric Zemmour (page « Priorités » : fin des droits de succession, baisse des taxes sur les carburants, suppression de l'AME), Fabien Roussel (recrutements publics, gel des budgets militaires, sortie de l'OTAN, prix planchers agricoles), Olivier Becht, David Lisnard, Jean-Luc Mélenchon, Nicolas Dupont-Aignan.
+- **Deux questions ajoutées**, sur des sujets traités par de nombreux programmes avec des réponses opposées :
+  - **Logements sociaux (loi SRU)** : suppression ou fin des quotas (Le Pen, Retailleau, Lisnard), assouplissement (Dupont-Aignan, Becht), maintien ou relèvement à 30 % (Mélenchon, Roussel).
+  - **Service national** : service obligatoire (Philippe, Mélenchon avec une « conscription citoyenne » de neuf mois, Dupont-Aignan, Becht, un mois de service civique pour Attal), contre (Kazib : « Non au SNU »).
+- Sujets examinés mais non retenus : interdiction des réseaux sociaux avant 15 ans (aucun candidat documenté n'y est opposé), port du voile (trop peu de positions explicites et sourcées).
+- **Teddy Riner** : son site reste un site sportif, sans programme ; aucune position renseignée.
+- Bilan : 54 questions, 813 positions dont 554 sourcées (contre 510).
+
 ### Septième passe : mise à jour du 17 décembre 2026
 
 - **Liste des candidats inchangée** : le [recensement d'Hémicycle](https://hemicycle-france.fr/presidentielle-2027/candidats-declares) mis à jour le 14 décembre compte les mêmes 35 candidatures déclarées que l'outil. Xavier Bertrand doit encore préciser ses intentions d'ici la fin de l'année ; François Hollande a repoussé sa décision à janvier 2027.

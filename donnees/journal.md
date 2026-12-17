@@ -2,6 +2,12 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 17 décembre 2026 — Tour complet des sites de campagne (version 4.6)
+
+- **Crawl** de 37 sites de campagne et de partis ; relecture des pages nouvelles ou modifiées.
+- **Questions** : ajout de `sru` (quota de logements sociaux, thème « Logement, énergie et pouvoir d'achat ») et `servnat` (service national obligatoire, thème « Europe, défense et international »), avec contexte et arguments. 54 questions.
+- **Positions** : 51 ajoutées ou précisées, dont 16 sur les deux nouvelles questions et 11 autres pour Gabriel Attal (programme détaillé du 12 décembre). Autres candidats : Polony (« 15 mesures » et premier meeting), Philippe, Zemmour, Roussel, Becht, Lisnard, Mélenchon, Dupont-Aignan. 813 positions, dont 554 sourcées.
+
 ## 17 décembre 2026 — Passe de mise à jour (version 4.5)
 
 - **Liste des candidats** : inchangée. Le recensement d'Hémicycle du 14 décembre 2026 compte les mêmes 35 candidatures déclarées (retraits de Ruffin, Bouamrane et Tondelier).

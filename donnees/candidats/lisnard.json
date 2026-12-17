@@ -193,8 +193,10 @@
     },
     "enr": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-une-ecologie-pragmatique-et-non-punitive/",
+      "note": "Questions-réponses : l'énergie à privilégier est « l'hydroélectrique et le nucléaire » ; le nucléaire « doit concentrer les investissements » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "pesti": {
       "valeur": -1,
@@ -258,6 +260,20 @@
       "statut": "sourcee",
       "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
       "note": "LCP, meeting de Lyon : élargir l'article 11 de la Constitution pour consulter les Français par référendum « sur l'immigration, l'organisation territoriale ou la justice pénale des mineurs » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "sru": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+      "note": "Programme : « la suppression de l'article 55 de la loi SRU […] obligeant les communes à disposer de 20 % et bientôt 25 % de logements sociaux » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "protec": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
+      "note": "Questions-réponses : il « fallait garder l'essentiel de l'accord du Mercosur », en sortant l'élevage de l'accord ; se dit libéral et réclame des clauses miroirs plutôt que des barrières. (relevé le 17/12/2026).",
       "date": "2026-12-17"
     }
   },

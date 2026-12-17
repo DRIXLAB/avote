@@ -98,7 +98,35 @@
       "source": "https://www.npolony.fr/projet",
       "note": "« Des peines planchers de prison ferme, courtes, immédiates et incompressibles seront instaurées dès la première condamnation » pour certaines violences. (site lu le 13/12/2026).",
       "date": "2026-12-13"
+    },
+    "nucle": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/discours/premier-meeting",
+      "note": "Premier meeting (12/12/2026) : « je relancerai notre programme nucléaire, notamment les recherches sur les réacteurs de quatrième génération » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "isf": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/discours/premier-meeting",
+      "note": "Premier meeting : « réformer la fiscalité des très hauts patrimoines et des héritages de plusieurs millions d'euros, en préservant les actifs industriels et productifs » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "succ": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/discours/premier-meeting",
+      "note": "Premier meeting : réformer la fiscalité « des héritages de plusieurs millions d'euros » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "depense": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.npolony.fr/projet/mesures/programme-mesures.pdf",
+      "note": "« 15 mesures » (décembre 2026) : déficit sous 3 % du PIB d'ici 2032 « sans sacrifier les investissements stratégiques » ; au meeting, elle rejette « la réduction du périmètre de l'État » comme principal instrument du redressement. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-17"
 }

@@ -152,7 +152,14 @@
       "source": "https://upr.fr/notre-programme",
       "note": "Sortie de l'Union européenne ; « Nous retirerons la France de certains articles de la Convention européenne des Droits de l'Homme » (site lu le 13/12/2026).",
       "date": "2026-12-13"
+    },
+    "sru": {
+      "valeur": -2,
+      "statut": "deduite",
+      "source": "https://upr.fr/notre-programme/programme-2017",
+      "note": "Programme de l'UPR (version 2017, toujours en ligne) : « Renforcer la loi […] SRU et renforcer les sanctions financières contre les municipalités qui se refusent à la construction de logements sociaux » ; non confirmé pour 2027.",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-17"
 }

@@ -7,8 +7,10 @@
   "positions": {
     "smic": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/actualites/au-20-heures-de-tf1-edouard-philippe-defend-le-travail-la-responsabilite-et-l",
+      "note": "Au 20 heures de TF1, il « juge illusoire de répondre aux difficultés sociales par une hausse du Smic, dans un contexte de croissance faible » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "indexsal": {
       "valeur": -2,
@@ -62,9 +64,11 @@
       "date": "2026-12-13"
     },
     "fonct": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/actualites/franceinfo-edouard-philippe-ecole-justice-etat-sauvons-nos-services-publics",
+      "note": "Sur franceinfo : « ne pas remplacer un tiers des 750 000 fonctionnaires qui partent à la retraite d'ici cinq ans » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "impent": {
       "valeur": 2,
@@ -279,7 +283,21 @@
       "source": "https://www.edouardphilippe.fr/actualites/a-barcelone-edouard-philippe-defend-une-europe-plus-forte-pour-proteger-les-francais",
       "note": "Pour lui, refuser d'appliquer la partie du droit européen qui gêne, c'est « casser le contrat qui nous lie à nos partenaires européens » (site lu le 13/12/2026).",
       "date": "2026-12-13"
+    },
+    "servnat": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/programme/defense",
+      "note": "Programme : « Rétablissement du service national obligatoire et universel » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "college": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://www.edouardphilippe.fr/questions-reponses/ecoles",
+      "note": "Questions-réponses : « Pas des groupes de niveau : des réponses sur mesure » ; « Le collège commun doit rester : mêmes programmes, même socle pour tous », avec plus d'autonomie pour les établissements. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

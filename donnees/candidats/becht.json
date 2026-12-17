@@ -4,7 +4,7 @@
   "parti": "Le Projet France (sans étiquette)",
   "site": "https://becht2027.fr/",
   "resume": "Député du Haut-Rhin et ancien ministre du Commerce extérieur, candidat déclaré le 24 septembre 2026, « à l'extrême centre ». Propose une Confédération européenne de 6 à 10 États (défense, diplomatie, budget propre), un fonds souverain « Fonds Marianne », un « CDI universel » remplaçant assurance chômage, RSA et aides au logement, une retraite à points avec âge de départ choisi, le remplacement de Parcoursup par une épreuve d'entrée, un référendum d'initiative citoyenne et la reconnaissance du vote blanc, une immigration choisie avec un nombre de titres fixé chaque année par le Parlement.",
-  "miseAJour": "2026-12-12",
+  "miseAJour": "2026-12-17",
   "positions": {
     "r62": {
       "valeur": -1,
@@ -110,6 +110,41 @@
       "source": "https://becht2027.fr/projet-france/le-livre/",
       "note": "Référendum d'initiative citoyenne sur tout sujet de l'article 34, à partir des signatures de 2 % du corps électoral (texte relevé via votons-2027.fr)",
       "date": "2026-12-12"
+    },
+    "sru": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/chapitre/partie-5/",
+      "note": "Programme : préférer « les petites unités disséminées aux grands ensembles […], quitte à réviser les critères de la loi pour en laisser le temps aux communes » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "servnat": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/chapitre/partie-7/",
+      "note": "Programme : « chaque Français consacrera, au cours de sa vie active, 10 mois à la protection de la Nation », à côté du service militaire volontaire. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "capi": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/chapitre/partie-5/",
+      "note": "Programme : « Chacun pourra compléter sa pension par une épargne de capitalisation, que parents et grands-parents pourront abonder en franchise d'impôt » (complément volontaire) (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "succ": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/chapitre/partie-4/",
+      "note": "Programme : « Permettre à chacun de se constituer un petit patrimoine et de le transmettre à ses enfants sans être écrasé par les droits de succession » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "taxener": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://becht2027.fr/projet-france/videos/",
+      "note": "Vidéo de campagne : « Je propose des taxes flottantes pour amortir les hausses à la pompe, une baisse du prix de l'électricité » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   }
 }

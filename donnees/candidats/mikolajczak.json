@@ -115,7 +115,14 @@
       "statut": "deduite",
       "note": "Déduit de la ligne fédéraliste européenne d'Équinoxe ; pas de mesure explicite trouvée.",
       "date": "2026-12-13"
+    },
+    "servnat": {
+      "valeur": 1,
+      "statut": "deduite",
+      "source": "https://parti-equinoxe.fr/europeennes-2024-programme-democratie/",
+      "note": "Programme européen 2024 d'Équinoxe : « Créer un service civique européen généralisé pour tous les jeunes majeurs » de six mois ; non confirmé pour la présidentielle.",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

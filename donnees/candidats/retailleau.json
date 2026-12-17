@@ -292,7 +292,14 @@
       "source": "https://republicains.fr/actualites/2026/09/02/en-france-la-seule-cour-supreme-cest-le-peuple-je-lui-donnerai-le-dernier-mot/",
       "note": "Veut « créer un bouclier constitutionnel afin de protéger nos lois contre les interprétations abusives des juridictions européennes et internationales » ; site de campagne : « Écarter le droit européen lorsqu'il excède ses compétences » (site lu le 13/12/2026).",
       "date": "2026-12-13"
+    },
+    "sru": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.avecretailleau.fr/projet/mesure/construire-des-logements-sociaux-selon-les-besoins-locaux",
+      "note": "Projet, mesure 70 : « Mettre fin au quotas SRU, construire des logements sociaux selon les besoins locaux » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

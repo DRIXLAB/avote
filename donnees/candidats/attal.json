@@ -3,7 +3,7 @@
   "nom": "Gabriel Attal",
   "parti": "Renaissance",
   "site": "https://attalpresident.fr/",
-  "resume": "Quatre priorités : école, travail et salaires, maîtrise des frontières, intelligence artificielle. Déficit sous 3 %, pas de hausse d'impôts, 100 000 postes publics en moins. « Constitution du travail », 13e mois pour les classes moyennes. Immigration de travail à points et quotas annuels. Europe plus intégrée entre États volontaires, soutien militaire à l'Ukraine, relance du nucléaire. Journée référendaire annuelle.",
+  "resume": "Quatre priorités : école, travail et salaires, maîtrise des frontières, intelligence artificielle. Déficit sous 3 %, pas de hausse d'impôts, 100 000 postes publics en moins. « Constitution du travail », 13e mois pour les classes moyennes. Immigration de travail à points et quotas annuels. Europe plus intégrée entre États volontaires, soutien militaire à l'Ukraine, relance du nucléaire. Journée référendaire annuelle. Programme détaillé mis en ligne (mise à jour du 12 décembre 2026) : groupes de niveau au collège, âge légal remplacé par la durée de cotisation avec un pilier de capitalisation, un mois de service civique obligatoire, effort de défense porté à 3,5 % du PIB en 2035.",
   "positions": {
     "smic": {
       "valeur": -1,
@@ -16,11 +16,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "temps": {
-      "valeur": -1,
+      "valeur": -2,
       "statut": "sourcee",
-      "source": "https://attalpresident.fr/programme",
-      "note": "« Supprimer le plafond d'heures supplémentaires fixé par le Code du travail » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-      "date": "2026-12-13"
+      "source": "https://attalpresident.fr/programme/thematiques/travail",
+      "note": "Programme : « Supprimer le plafond légal d'heures supplémentaires » ; semaine en quatre jours encouragée sans baisse du temps de travail. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "licen": {
       "valeur": -2,
@@ -40,21 +40,25 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "r62": {
-      "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme/thematiques/travail",
+      "note": "Programme : « Retraites : supprimer l'âge légal au profit de la durée de cotisation » ; pas de retour à 62 ans, le départ dépendrait de la seule durée de cotisation. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "capi": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme/mesures/capitalisation-startups",
+      "note": "Programme : « introduire un véritable pilier de capitalisation dans le système de retraite, à côté de la répartition », pour chaque salarié et dès la naissance (plan d'épargne retraite de 1 000 €) (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "depense": {
-      "valeur": 1,
+      "valeur": 2,
       "statut": "sourcee",
-      "source": "https://attalpresident.fr/programme",
-      "note": "« Ramener le déficit public sous les 3 % avant 2032 », Sécurité sociale à l'équilibre en trois ans. (citation relevée via hemicycle-france.fr, 13/12/2026).",
-      "date": "2026-12-13"
+      "source": "https://attalpresident.fr/programme/thematiques/finances-publiques",
+      "note": "Programme : « Zéro déficit public en 2037 », déficit sous 3 % avant 2032, « 150 milliards d'euros d'économies », règle d'or budgétaire dans la Constitution. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "fonct": {
       "valeur": 2,
@@ -63,8 +67,10 @@
     },
     "impent": {
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme/thematiques/economie",
+      "note": "Programme : « l'impôt sur les sociétés maintenu à 25 % » et baisse prioritaire des impôts de production, à commencer par la CVAE. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "isf": {
       "valeur": -2,
@@ -72,9 +78,11 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "succ": {
-      "valeur": 0,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme/thematiques/familles",
+      "note": "Programme : « Aucune hausse d'impôt sur l'héritage » et « Faciliter les donations aux nouvelles générations » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "nation": {
       "valeur": -2,
@@ -106,8 +114,10 @@
     },
     "taxener": {
       "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme/thematiques/economie",
+      "note": "Programme : « Des aides directes ciblées plutôt que des baisses de taxes » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "marchelec": {
       "valeur": -1,
@@ -155,9 +165,9 @@
     "regroup": {
       "valeur": 1,
       "statut": "sourcee",
-      "source": "https://attalpresident.fr/programme",
-      "note": "« Le regroupement familial, qui doit être mieux encadré et qui doit donc diminuer » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-      "date": "2026-12-13"
+      "source": "https://attalpresident.fr/programme/thematiques/familles",
+      "note": "Programme : « Durcir les règles du regroupement familial » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "refimm": {
       "valeur": 0,
@@ -165,9 +175,11 @@
       "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "prisons": {
-      "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme/thematiques/justice",
+      "note": "Programme : « Construire prisons et centres de rétention par une loi d'urgence », « Supprimer les remises de peine et les aménagements des multirécidivistes », « Supprimer le juge de l'application des peines » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "mineurs": {
       "valeur": 2,
@@ -215,11 +227,11 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "defense": {
-      "valeur": 1,
+      "valeur": 2,
       "statut": "sourcee",
-      "source": "https://attalpresident.fr/programme",
-      "note": "« Il faut poursuivre et amplifier ce réarmement » (citation relevée via hemicycle-france.fr, 13/12/2026).",
-      "date": "2026-12-13"
+      "source": "https://attalpresident.fr/programme/thematiques/defense",
+      "note": "Programme : « Porter l'effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035 » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "nucle": {
       "valeur": 2,
@@ -266,11 +278,11 @@
       "date": "2026-12-13"
     },
     "college": {
-      "valeur": 1,
+      "valeur": 2,
       "statut": "sourcee",
-      "source": "https://attalpresident.fr/programme",
-      "note": "Veut « rétablir les groupes de niveau dès 2027 et les généraliser pour les mathématiques et le français au collège », sans supprimer le collège unique. (site lu le 13/12/2026).",
-      "date": "2026-12-13"
+      "source": "https://attalpresident.fr/programme/mesures/groupes-de-niveau-college",
+      "note": "Programme (mis à jour le 12/12/2026) : « Rétablir dès 2027 les groupes de niveau en français et en mathématiques au collège » ; « Le collège unique promettait d'élever le niveau de tous […] Cette promesse n'est pas tenue » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "planchers": {
       "valeur": 1,
@@ -283,7 +295,14 @@
       "statut": "deduite",
       "note": "Déduit de la ligne pro-européenne de Renaissance ; pas de mesure 2027 explicite trouvée.",
       "date": "2026-12-13"
+    },
+    "servnat": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://attalpresident.fr/programme/thematiques/democratie",
+      "note": "Programme : « Un mois de service civique obligatoire avant 25 ans » (service court et civil) (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

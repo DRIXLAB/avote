@@ -6,7 +6,7 @@ Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutr
 
 ![Une question du questionnaire : le titre « Salaire minimum », le contexte du sujet avec les arguments de chaque camp, puis les deux propositions A et B et l'échelle de réponse en cinq points.](docs/capture-questionnaire.png)
 
-> Données arrêtées au **17 décembre 2026** : 35 candidats, 52 questions réparties en 11 thèmes, 788 positions dont 510 sourcées.
+> Données arrêtées au **17 décembre 2026** : 35 candidats, 54 questions réparties en 11 thèmes, 813 positions dont 554 sourcées.
 > A voté est un outil indépendant, sans lien avec les candidats ni les partis. Son résultat est une aide à la réflexion, pas une consigne de vote.
 
 ## Sommaire
@@ -25,7 +25,7 @@ Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutr
 
 ## Fonctionnalités
 
-- **52 sujets en 11 thèmes** : travail et retraites, impôts, industrie, logement et énergie, santé et éducation, immigration, sécurité et justice, société, Europe et défense, environnement, institutions.
+- **54 sujets en 11 thèmes** : travail et retraites, impôts, industrie, logement et énergie, santé et éducation, immigration, sécurité et justice, société, Europe et défense, environnement, institutions.
 - **« Comprendre le sujet »** sous chaque question : la situation actuelle (loi en vigueur, chiffres publics) et l'argument principal de chaque camp, en phrases de longueur comparable.
 - **Échelle en cinq points** entre les propositions A et B ; on peut passer un sujet.
 - **Pondération** : chaque sujet peut être secondaire, normal, important ou « ligne rouge » ; chaque thème peut être ignoré, secondaire, normal ou prioritaire.
@@ -137,7 +137,7 @@ Une position n'est marquée « sourcée » que si elle s'appuie sur une source p
 ## Limites
 
 - Les programmes évoluent jusqu'au scrutin, et plusieurs n'étaient pas encore publiés en entier à la date du relevé.
-- Résumer un programme en 52 sujets simplifie forcément ; le choix des sujets influe sur le résultat.
+- Résumer un programme en 54 sujets simplifie forcément ; le choix des sujets influe sur le résultat.
 - Certaines positions sont déduites de la ligne d'un parti ; elles sont signalées et peuvent être exclues du calcul.
 - Une erreur de relevé reste possible : chaque position renvoie à sa source pour qu'on puisse la vérifier.
 

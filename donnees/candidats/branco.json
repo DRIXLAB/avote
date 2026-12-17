@@ -205,7 +205,14 @@
       "statut": "deduite",
       "note": "Déduit de sa proposition de « fin du modèle Badinter : peines réelles, exécution des peines courtes » ; pas de mention explicite des peines planchers.",
       "date": "2026-12-13"
+    },
+    "servnat": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://ruches.org/le-projet",
+      "note": "Projet : « Référendum proposant un service militaire obligatoire pour tous, avec options civile et militaire » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

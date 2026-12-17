@@ -166,8 +166,10 @@
     },
     "ame": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/plans-thematiques/feminisme/",
+      "note": "Plan thématique : « intégrer l'aide médicale d'État au régime général de Sécurité sociale, abroger les restrictions d'accès instaurées en 2026 » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "prefnat": {
       "valeur": -2,
@@ -327,7 +329,21 @@
       "source": "https://melenchon2027.fr/programme/livre/",
       "note": "Position mixte : défend la non-application ciblée de règles européennes jugées contraires au progrès social (« refuser l'application » de plans de dérégulation), sans remettre en cause la CEDH. (site lu le 13/12/2026).",
       "date": "2026-12-13"
+    },
+    "sru": {
+      "valeur": -2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+      "note": "Programme : « Rehausser le seuil de logements sociaux à 30 % dans les villes (loi […] dite « SRU ») […] et aggraver les sanctions contre les communes hors la loi » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "servnat": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2",
+      "note": "Programme : « Mettre en place une conscription citoyenne de neuf mois », tournée vers la sécurité civile et l'adaptation au climat, avec formation militaire initiale et droit d'objection de conscience. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

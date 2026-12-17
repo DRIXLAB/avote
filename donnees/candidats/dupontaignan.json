@@ -204,8 +204,10 @@
     },
     "taxeco": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.dupontaignan.fr/actualite/liberons-la-france-%c2%b7-discours-de-rentree-de-nicolas-dupont-aignan/",
+      "note": "Discours de rentrée : dénonce « une nouvelle taxe carbone qui fera exploser les prix de l'énergie » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     },
     "pesti": {
       "valeur": -1,
@@ -269,7 +271,21 @@
       "source": "https://www.dupontaignan.fr/",
       "note": "« Primauté du droit français sur le droit européen » ; le site veut aussi lever les blocages dus aux « arrêts de la CJUE ou de la CEDH » (citation relevée via hemicycle-france.fr, 13/12/2026).",
       "date": "2026-12-13"
+    },
+    "sru": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/projet/logement/",
+      "note": "Projet de Debout la France : « Adapter la loi Solidarité et renouvellement urbain (SRU) en incluant les logements en accession sociale dans le quota des logements sociaux » (relevé le 17/12/2026).",
+      "date": "2026-12-17"
+    },
+    "servnat": {
+      "valeur": 2,
+      "statut": "sourcee",
+      "source": "https://www.debout-la-france.fr/projet/defense/",
+      "note": "Projet de Debout la France : « un service national obligatoire de 3 mois » pour tous les jeunes de 18 ans, avec option militaire d'un an. (relevé le 17/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }
