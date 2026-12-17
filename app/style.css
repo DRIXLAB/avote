@@ -303,6 +303,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 /* Pied */
 .pied { border-top: 1px solid var(--bord); padding: 1.5rem max(5vw, 16px); display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; color: var(--doux); font-size: .9rem; }
 .pied p { margin: 0; }
+.pied .credit { flex-basis: 100%; font-size: .85rem; }
 .logo-pied { font-weight: 700; color: var(--encre); }
 
 @media (max-width: 760px) {
