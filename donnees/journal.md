@@ -2,6 +2,11 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 17 décembre 2026 — Publication sur GitHub Pages
+
+- Le site est déplacé de `app/` vers `docs/` et publié par GitHub Pages depuis la branche `main` (dossier `/docs`) : https://drixlab.github.io/avote/.
+- Les données générées sont désormais dans `docs/data.js`. Une action GitHub vérifie à chaque push que les données sont valides et que ce fichier est à jour.
+
 ## 17 décembre 2026 — Tour complet des sites de campagne (version 4.6)
 
 - **Crawl** de 37 sites de campagne et de partis ; relecture des pages nouvelles ou modifiées.

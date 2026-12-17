@@ -1,6 +1,6 @@
 # Mettre à jour les données d'« A voté »
 
-Toutes les données de l'application sont dans ce dossier. L'application lit un fichier généré, `app/data.js` : après chaque modification, il faut le régénérer.
+Toutes les données de l'application sont dans ce dossier. L'application lit un fichier généré, `docs/data.js` : après chaque modification, il faut le régénérer.
 
 ```
 donnees/
@@ -20,7 +20,7 @@ donnees/
    ```
    Le script refuse les données incohérentes et indique le fichier et la position en cause : question inconnue, valeur hors échelle, statut invalide, source manquante…
 3. Ajouter une ligne dans `journal.md` : date, ce qui a changé, pourquoi.
-4. Committer ensemble les JSON modifiés et `app/data.js`.
+4. Committer ensemble les JSON modifiés et `docs/data.js`.
 
 ## Format d'une position
 

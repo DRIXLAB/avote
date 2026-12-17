@@ -4,11 +4,11 @@ const path = require("path");
 const { charger, generer } = require("../scripts/construire.js");
 const fs = require("fs");
 
-// 1. Les fichiers de donnees/ sont valides et app/data.js est à jour.
+// 1. Les fichiers de donnees/ sont valides et docs/data.js est à jour.
 const D = charger();
-const publie = fs.readFileSync(path.join(__dirname, "../app/data.js"), "utf8");
-assert.strictEqual(publie, generer(D), "app/data.js n'est pas à jour : lancez node scripts/construire.js");
-const Score = require("../app/score.js");
+const publie = fs.readFileSync(path.join(__dirname, "../docs/data.js"), "utf8");
+assert.strictEqual(publie, generer(D), "docs/data.js n'est pas à jour : lancez node scripts/construire.js");
+const Score = require("../docs/score.js");
 
 // 2. Neutralité : aucune question ne cite un candidat, un parti ou une mesure emblématique.
 const interdits = ["zucman", "frexit", "vie république", "vie republique", "priorité nationale", "préférence nationale",

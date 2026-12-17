@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 /*
- * Construit app/data.js à partir des fichiers de donnees/ et vérifie leur cohérence.
+ * Construit docs/data.js à partir des fichiers de donnees/ et vérifie leur cohérence.
  *
- *   node scripts/construire.js            vérifie les données puis régénère app/data.js
- *   node scripts/construire.js --verifier vérifie seulement, et échoue si app/data.js n'est pas à jour
+ *   node scripts/construire.js            vérifie les données puis régénère docs/data.js
+ *   node scripts/construire.js --verifier vérifie seulement, et échoue si docs/data.js n'est pas à jour
  *
- * app/data.js est chargé par une simple balise <script>, ce qui permet d'ouvrir l'application
+ * docs/data.js est chargé par une simple balise <script>, ce qui permet d'ouvrir l'application
  * sans serveur (file://) : c'est pourquoi on génère un fichier JavaScript plutôt que de lire
  * les JSON depuis le navigateur.
  */
@@ -15,7 +15,7 @@ const path = require("path");
 
 const RACINE = path.join(__dirname, "..");
 const DOSSIER = path.join(RACINE, "donnees");
-const SORTIE = path.join(RACINE, "app", "data.js");
+const SORTIE = path.join(RACINE, "docs", "data.js");
 const VALEURS = [-2, -1, 0, 1, 2];
 const STATUTS = ["sourcee", "deduite"];
 const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
@@ -115,15 +115,15 @@ function main() {
   const actuel = fs.existsSync(SORTIE) ? fs.readFileSync(SORTIE, "utf8") : "";
   if (verifier) {
     if (actuel !== contenu) {
-      console.error("app/data.js n'est pas à jour : lancez « node scripts/construire.js ».");
+      console.error("docs/data.js n'est pas à jour : lancez « node scripts/construire.js ».");
       process.exit(1);
     }
-    console.log("Données valides et app/data.js à jour.");
+    console.log("Données valides et docs/data.js à jour.");
     return;
   }
   fs.writeFileSync(SORTIE, contenu);
   const nb = donnees.candidats.reduce((n, c) => n + Object.keys(c.positions).length, 0);
-  console.log("app/data.js régénéré : " + donnees.questions.length + " questions, " +
+  console.log("docs/data.js régénéré : " + donnees.questions.length + " questions, " +
     donnees.candidats.length + " candidats, " + nb + " positions (mise à jour : " + donnees.miseAJour + ").");
 }
 

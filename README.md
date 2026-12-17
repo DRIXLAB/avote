@@ -2,6 +2,8 @@
 
 **Un questionnaire pour comparer ses opinions aux programmes des candidats à l'élection présidentielle française de 2027.**
 
+**Essayer : https://drixlab.github.io/avote/**
+
 Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutre, sans nom de candidat ni de parti. A voté classe ensuite les candidats par proximité, montre le détail sujet par sujet avec les sources, et dit si le résultat est solide ou serré.
 
 ![Une question du questionnaire : le titre « Salaire minimum », le contexte du sujet avec les arguments de chaque camp, puis les deux propositions A et B et l'échelle de réponse en cinq points.](docs/capture-questionnaire.png)
@@ -37,15 +39,15 @@ Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutr
 
 ## Utiliser l'application
 
-Ouvrir `app/index.html` dans un navigateur suffit. Pour la servir localement :
+Ouvrir `docs/index.html` dans un navigateur suffit. Pour la servir localement :
 
 ```bash
-python3 -m http.server -d app 8000
+python3 -m http.server -d docs 8000
 ```
 
 puis aller sur http://localhost:8000.
 
-Pour la mettre en ligne, il suffit de copier le contenu du dossier `app/` sur n'importe quel hébergement de fichiers statiques (GitHub Pages, Netlify, un serveur web…). Aucune étape de construction n'est nécessaire côté serveur.
+Le site est publié sur GitHub Pages depuis le dossier `docs/` de la branche `main` : **https://drixlab.github.io/avote/**. Chaque push sur `main` met le site à jour ; pensez à régénérer `docs/data.js` avant de pousser. Le contenu de `docs/` peut aussi être copié tel quel sur n'importe quel hébergement de fichiers statiques : aucune étape de construction n'est nécessaire côté serveur.
 
 ## D'où viennent les données
 
@@ -89,14 +91,14 @@ Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Alle
 
 | Chemin | Rôle |
 |---|---|
-| `app/` | Application web : `index.html`, `style.css`, `app.js` (interface), `score.js` (calcul) |
-| `app/data.js` | Données publiées, **générées** par `scripts/construire.js` : ne pas modifier à la main |
+| `docs/` | Site publié sur GitHub Pages : `index.html`, `style.css`, `app.js` (interface), `score.js` (calcul), capture d'écran du README |
+| `docs/data.js` | Données publiées, **générées** par `scripts/construire.js` : ne pas modifier à la main |
 | `donnees/questions.json` | Thèmes et questions, avec contexte et arguments |
 | `donnees/candidats/*.json` | Un fichier par candidat : identité, résumé, positions avec statut, source, note et date |
 | `donnees/archives/` | Candidats retirés (non publiés) |
 | `donnees/LISEZMOI.md` | Guide détaillé de mise à jour des données |
 | `donnees/journal.md` | Historique des mises à jour |
-| `scripts/construire.js` | Vérifie les données et génère `app/data.js` |
+| `scripts/construire.js` | Vérifie les données et génère `docs/data.js` |
 | `tests/donnees.test.js` | Vérifie les données, la neutralité des questions et le calcul |
 | `candidats_presidentielle_2027.csv` | Liste des candidats et de leurs sites de campagne |
 | `SYNTHESE.md` | Synthèse des recherches, candidat par candidat, avec les sources |
@@ -107,7 +109,7 @@ Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Alle
 Il faut [Node.js](https://nodejs.org/) 18 ou plus récent, sans aucune dépendance à installer.
 
 1. Modifier les fichiers de `donnees/` (le format est décrit dans [`donnees/LISEZMOI.md`](donnees/LISEZMOI.md)).
-2. Régénérer `app/data.js` ; le script refuse les données incohérentes et indique le fichier en cause :
+2. Régénérer `docs/data.js` ; le script refuse les données incohérentes et indique le fichier en cause :
    ```bash
    node scripts/construire.js
    ```
@@ -115,9 +117,9 @@ Il faut [Node.js](https://nodejs.org/) 18 ou plus récent, sans aucune dépendan
    ```bash
    node tests/donnees.test.js
    ```
-4. Noter le changement dans `donnees/journal.md`, puis committer ensemble les JSON modifiés et `app/data.js`.
+4. Noter le changement dans `donnees/journal.md`, puis committer ensemble les JSON modifiés et `docs/data.js`.
 
-Pour vérifier seulement que `app/data.js` est à jour (en intégration continue, par exemple) :
+Pour vérifier seulement que `docs/data.js` est à jour (en intégration continue, par exemple) :
 
 ```bash
 node scripts/construire.js --verifier

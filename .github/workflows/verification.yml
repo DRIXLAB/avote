@@ -1,0 +1,22 @@
+# Vérifie les données et que docs/data.js est à jour à chaque push et pull request.
+# Le site est publié par GitHub Pages directement depuis le dossier docs/ de main.
+name: Vérification des données
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/construire.js --verifier
+      - run: node tests/donnees.test.js

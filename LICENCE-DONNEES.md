@@ -10,7 +10,7 @@ Sont concernés :
 - `donnees/` : questions, contextes, arguments et positions des candidats ;
 - `candidats_presidentielle_2027.csv` ;
 - `SYNTHESE.md` ;
-- `app/data.js`, généré à partir de `donnees/`.
+- `docs/data.js`, généré à partir de `donnees/`.
 
 Mention de la source suggérée : « A voté — présidentielle 2027 », avec un lien vers ce dépôt
 et la date de mise à jour des données.
