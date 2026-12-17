@@ -52,3 +52,10 @@ Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat, smartv
 - **Robustesse.** 2000 simulations de Monte-Carlo, reproductibles, donnent la probabilité que chaque candidat soit le plus proche, compte tenu des positions inconnues ou déduites. Le premier est aussi recalculé avec la distance euclidienne, avec le modèle directionnel et sans les positions déduites.
 - **Carte politique.** Deux axes, économie (gauche–droite) et société (progressiste–conservateur), calculés à partir des questions qui portent les champs `axe` et `sens` dans `donnees/questions.json`.
 - **Positions déduites.** On peut les exclure du calcul depuis la page des résultats.
+
+## Licence
+
+- Code (application, scripts, tests) : licence MIT, voir [`LICENSE`](LICENSE).
+- Données et textes (`donnees/`, CSV, synthèse) : [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) d'Etalab, voir [`LICENCE-DONNEES.md`](LICENCE-DONNEES.md). Les extraits de programmes cités restent la propriété de leurs auteurs.
+
+A voté est un outil indépendant, sans lien avec les candidats ni les partis.
