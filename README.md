@@ -1,25 +1,43 @@
 # A voté — présidentielle 2027
 
-Questionnaire en ligne pour comparer ses opinions aux positions des candidats à l'élection présidentielle française de 2027. Pour chaque sujet, on se situe entre deux propositions neutres ; le résultat classe les candidats par score de proximité.
+**Un questionnaire pour comparer ses opinions aux programmes des candidats à l'élection présidentielle française de 2027.**
 
-## Contenu
+Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutre, sans nom de candidat ni de parti. A voté classe ensuite les candidats par proximité, montre le détail sujet par sujet avec les sources, et dit si le résultat est solide ou serré.
 
-| Fichier | Rôle |
-|---|---|
-| `candidats_presidentielle_2027.csv` | Liste des candidats et liens vers leurs sites de campagne |
-| `SYNTHESE.md` | Synthèse des thèmes de campagne, candidat par candidat, avec les sources |
-| `donnees/questions.json` | Les 11 thèmes et 52 questions |
-| `donnees/candidats/*.json` | Un fichier par candidat : résumé et positions, chacune avec son statut, sa source et une note |
-| `donnees/LISEZMOI.md` | Guide pour mettre à jour les données au fil de la campagne |
-| `donnees/journal.md` | Historique des mises à jour |
-| `scripts/construire.js` | Vérifie les données et génère `app/data.js` |
-| `app/` | Application web (HTML, CSS et JavaScript, sans dépendance) |
-| `app/score.js` | Calcul de proximité |
-| `tests/donnees.test.js` | Vérifie les données, la neutralité des questions et le calcul |
+![Une question du questionnaire : le titre « Salaire minimum », le contexte du sujet avec les arguments de chaque camp, puis les deux propositions A et B et l'échelle de réponse en cinq points.](docs/capture-questionnaire.png)
+
+> Données arrêtées au **13 décembre 2026** : 35 candidats, 52 questions réparties en 11 thèmes, 784 positions dont 504 sourcées.
+> A voté est un outil indépendant, sans lien avec les candidats ni les partis. Son résultat est une aide à la réflexion, pas une consigne de vote.
+
+## Sommaire
+
+- [Fonctionnalités](#fonctionnalités)
+- [Utiliser l'application](#utiliser-lapplication)
+- [D'où viennent les données](#doù-viennent-les-données)
+- [Calcul du score](#calcul-du-score)
+- [Neutralité](#neutralité)
+- [Structure du dépôt](#structure-du-dépôt)
+- [Mettre à jour les données](#mettre-à-jour-les-données)
+- [Contribuer](#contribuer)
+- [Limites](#limites)
+- [Confidentialité](#confidentialité)
+- [Licence](#licence)
+
+## Fonctionnalités
+
+- **52 sujets en 11 thèmes** : travail et retraites, impôts, industrie, logement et énergie, santé et éducation, immigration, sécurité et justice, société, Europe et défense, environnement, institutions.
+- **« Comprendre le sujet »** sous chaque question : la situation actuelle (loi en vigueur, chiffres publics) et l'argument principal de chaque camp, en phrases de longueur comparable.
+- **Échelle en cinq points** entre les propositions A et B ; on peut passer un sujet.
+- **Pondération** : chaque sujet peut être secondaire, normal, important ou « ligne rouge » ; chaque thème peut être ignoré, secondaire, normal ou prioritaire.
+- **Résultats détaillés** : score, fourchette, couverture et fiabilité pour chaque candidat ; accord thème par thème et sujet par sujet, avec le lien vers la source de chaque position.
+- **Test de robustesse** : probabilité que chaque candidat soit le plus proche, et vérification avec deux autres méthodes de calcul.
+- **Carte politique** sur deux axes : économie (gauche–droite) et société (progressiste–conservateur).
+- **Utilisable au clavier** (touches 1 à 5, flèches) et pensé pour les lecteurs d'écran ; adapté au mobile ; thème sombre automatique.
+- **Sans serveur ni dépendance** : HTML, CSS et JavaScript, rien à installer pour l'utiliser.
 
 ## Utiliser l'application
 
-Ouvrir `app/index.html` dans un navigateur, ou servir le dossier :
+Ouvrir `app/index.html` dans un navigateur suffit. Pour la servir localement :
 
 ```bash
 python3 -m http.server -d app 8000
@@ -27,38 +45,110 @@ python3 -m http.server -d app 8000
 
 puis aller sur http://localhost:8000.
 
-## Mettre à jour les données
+Pour la mettre en ligne, il suffit de copier le contenu du dossier `app/` sur n'importe quel hébergement de fichiers statiques (GitHub Pages, Netlify, un serveur web…). Aucune étape de construction n'est nécessaire côté serveur.
 
-Modifier les fichiers de `donnees/` (voir `donnees/LISEZMOI.md`), puis :
+## D'où viennent les données
 
-```bash
-node scripts/construire.js
-```
+Les positions des candidats ont été relevées :
 
-```bash
-node tests/donnees.test.js
-```
+1. d'abord sur leurs **sites de campagne** et ceux de leurs partis (programmes, pages de mesures, discours) ;
+2. dans les **citations de programmes** publiées par [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/programmes) et [votons-2027.fr](https://votons-2027.fr/), vérifiées sur les documents d'origine quand ils étaient accessibles ;
+3. dans la **presse nationale** quand un site ne disait rien.
 
-`app/data.js` est généré : ne pas le modifier à la main.
+Chaque position a un statut :
+
+| Statut | Sens |
+|---|---|
+| **sourcée** | trouvée dans un programme, sur un site ou dans une déclaration ; le lien est donné dans les résultats |
+| **déduite** | tirée de la ligne constante du parti, de votes ou d'un programme antérieur, faute de source 2027 ; on peut l'exclure du calcul |
+| **inconnue** | rien de fiable trouvé ; compte pour 50 % (neutre) |
+
+La liste des candidats suit le [recensement des candidatures déclarées d'Hémicycle](https://hemicycle-france.fr/presidentielle-2027/candidats-declares), en tenant compte des retraits annoncés depuis. La liste officielle sera arrêtée par le Conseil constitutionnel après la clôture des parrainages, le 12 mars 2027.
+
+Le détail des recherches, candidat par candidat, est dans [`SYNTHESE.md`](SYNTHESE.md) ; l'historique des mises à jour dans [`donnees/journal.md`](donnees/journal.md).
 
 ## Calcul du score
 
-Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat, smartvote, Kieskompas) et de la recherche sur leurs algorithmes. Il est détaillé dans la page « Méthode » de l'application et dans `app/score.js`.
+Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Allemagne, smartvote en Suisse, Kieskompas aux Pays-Bas) et de la recherche sur leurs algorithmes. Il est expliqué en détail dans la page « Méthode » de l'application ; le code est dans [`app/score.js`](app/score.js).
 
-- **Accord sur un sujet.** Distance « city-block » : 100 % si la réponse et la position du candidat sont identiques, 75 % à un cran, jusqu'à 0 % quand elles sont opposées.
-- **Pondération.** Chaque sujet peut être secondaire (×0,5), normal, important (×2) ou ligne rouge (×3). Chaque thème peut être ignoré, secondaire, normal ou prioritaire, avec une option pour que chaque thème pèse autant quel que soit son nombre de sujets.
+- **Accord sur un sujet.** Distance « city-block » : 100 % si la réponse et la position du candidat sont identiques, 75 % à un cran d'écart, jusqu'à 0 % quand elles sont opposées.
+- **Pondération.** Sujet secondaire ×0,5, normal ×1, important ×2, ligne rouge ×3 ; poids par thème, avec une option pour que chaque thème pèse autant quel que soit son nombre de sujets.
 - **Lignes rouges.** Veto non compensatoire, comme dans la méthode ELECTRE : un candidat qui défend la proposition opposée sur un sujet « ligne rouge » est signalé et peut être mis à part.
-- **Position inconnue.** Elle compte pour 50 %, ce qui reste neutre. La couverture (part des réponses où la position est connue) et la fourchette du score (pire et meilleur cas) rendent l'incertitude visible. En dessous de 40 % de couverture, le candidat est présenté à part.
-- **Robustesse.** 2000 simulations de Monte-Carlo, reproductibles, donnent la probabilité que chaque candidat soit le plus proche, compte tenu des positions inconnues ou déduites. Le premier est aussi recalculé avec la distance euclidienne, avec le modèle directionnel et sans les positions déduites.
-- **Carte politique.** Deux axes, économie (gauche–droite) et société (progressiste–conservateur), calculés à partir des questions qui portent les champs `axe` et `sens` dans `donnees/questions.json`.
-- **Positions déduites.** On peut les exclure du calcul depuis la page des résultats.
+- **Positions inconnues.** Elles comptent pour 50 %, ce qui ne favorise ni ne pénalise personne. La couverture (part des réponses où la position est connue) et la fourchette (pire et meilleur cas) rendent l'incertitude visible. Sous 40 % de couverture, le candidat est présenté à part.
+- **Robustesse.** 2 000 simulations de Monte-Carlo, reproductibles, estiment la probabilité que chaque candidat soit le plus proche. Le premier est aussi recalculé avec la distance euclidienne, avec le modèle directionnel et sans les positions déduites.
+- **Carte politique.** Moyenne des positions sur les questions marquées `axe: "eco"` ou `axe: "soc"` dans `donnees/questions.json`. Les deux axes sont indépendants, et la carte ne sert pas au score.
+
+## Neutralité
+
+- Les propositions ne citent ni candidat, ni parti, ni mesure emblématique ; un test le vérifie automatiquement.
+- Les deux propositions d'une question, comme les deux arguments du contexte, ont une longueur comparable ; un test le vérifie aussi.
+- Le côté où s'affiche chaque proposition (gauche ou droite de l'écran) est tiré au sort pour chaque visiteur.
+- Les candidats sans programme publié restent dans la liste, avec un score neutre, dans une rubrique à part « Positions trop peu connues pour être classés ».
+
+## Structure du dépôt
+
+| Chemin | Rôle |
+|---|---|
+| `app/` | Application web : `index.html`, `style.css`, `app.js` (interface), `score.js` (calcul) |
+| `app/data.js` | Données publiées, **générées** par `scripts/construire.js` : ne pas modifier à la main |
+| `donnees/questions.json` | Thèmes et questions, avec contexte et arguments |
+| `donnees/candidats/*.json` | Un fichier par candidat : identité, résumé, positions avec statut, source, note et date |
+| `donnees/archives/` | Candidats retirés (non publiés) |
+| `donnees/LISEZMOI.md` | Guide détaillé de mise à jour des données |
+| `donnees/journal.md` | Historique des mises à jour |
+| `scripts/construire.js` | Vérifie les données et génère `app/data.js` |
+| `tests/donnees.test.js` | Vérifie les données, la neutralité des questions et le calcul |
+| `candidats_presidentielle_2027.csv` | Liste des candidats et de leurs sites de campagne |
+| `SYNTHESE.md` | Synthèse des recherches, candidat par candidat, avec les sources |
+| `docs/` | Capture d'écran du README |
+
+## Mettre à jour les données
+
+Il faut [Node.js](https://nodejs.org/) 18 ou plus récent, sans aucune dépendance à installer.
+
+1. Modifier les fichiers de `donnees/` (le format est décrit dans [`donnees/LISEZMOI.md`](donnees/LISEZMOI.md)).
+2. Régénérer `app/data.js` ; le script refuse les données incohérentes et indique le fichier en cause :
+   ```bash
+   node scripts/construire.js
+   ```
+3. Lancer les tests :
+   ```bash
+   node tests/donnees.test.js
+   ```
+4. Noter le changement dans `donnees/journal.md`, puis committer ensemble les JSON modifiés et `app/data.js`.
+
+Pour vérifier seulement que `app/data.js` est à jour (en intégration continue, par exemple) :
+
+```bash
+node scripts/construire.js --verifier
+```
+
+## Contribuer
+
+Les corrections sont bienvenues, en particulier :
+
+- **une position erronée ou manquante** : ouvrir une issue ou une pull request en indiquant le candidat, la question et **une source vérifiable** (programme, site de campagne, déclaration publique, article de presse) ;
+- **un fait ou un chiffre dépassé** dans le contexte d'une question ;
+- **une formulation jugée orientée** : expliquer en quoi, et proposer une alternative ;
+- **une candidature déclarée ou retirée**, avec sa source.
+
+Une position n'est marquée « sourcée » que si elle s'appuie sur une source publique datée de la campagne 2027. Merci de suivre la procédure de [mise à jour des données](#mettre-à-jour-les-données) et de vérifier que les tests passent.
+
+## Limites
+
+- Les programmes évoluent jusqu'au scrutin, et plusieurs n'étaient pas encore publiés en entier à la date du relevé.
+- Résumer un programme en 52 sujets simplifie forcément ; le choix des sujets influe sur le résultat.
+- Certaines positions sont déduites de la ligne d'un parti ; elles sont signalées et peuvent être exclues du calcul.
+- Une erreur de relevé reste possible : chaque position renvoie à sa source pour qu'on puisse la vérifier.
+
+## Confidentialité
+
+Tout se passe dans le navigateur : les réponses ne sont envoyées nulle part. Elles sont gardées localement (`localStorage`) pour reprendre plus tard, et « Recommencer » les efface. Seules les polices de caractères sont chargées depuis Google Fonts.
 
 ## Licence
 
-- Code (application, scripts, tests) : licence MIT, voir [`LICENSE`](LICENSE).
-- Données et textes (`donnees/`, CSV, synthèse) : [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) d'Etalab, voir [`LICENCE-DONNEES.md`](LICENCE-DONNEES.md). Les extraits de programmes cités restent la propriété de leurs auteurs.
-
-A voté est un outil indépendant, sans lien avec les candidats ni les partis.
+- **Code** (application, scripts, tests) : licence MIT, voir [`LICENSE`](LICENSE).
+- **Données et textes** (`donnees/`, CSV, synthèse) : [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) d'Etalab, voir [`LICENCE-DONNEES.md`](LICENCE-DONNEES.md). Les extraits de programmes cités restent la propriété de leurs auteurs.
 
 ---
 
