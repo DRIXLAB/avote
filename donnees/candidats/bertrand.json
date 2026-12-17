@@ -3,7 +3,7 @@
   "nom": "Xavier Bertrand",
   "parti": "Nous France",
   "site": "https://www.nousfrance.fr/",
-  "resume": "Candidat indépendant. Baisse des impôts de production financée par la réduction des dépenses, refus de l'ISF. Quotas d'immigration fixés par le Parlement, révision constitutionnelle par référendum, fin du droit du sol, expulsion des étrangers condamnés. Retraite : système mixte répartition et capitalisation (âge de départ : sources divergentes). Contre la proportionnelle intégrale. Programme complet pas encore publié.",
+  "resume": "Candidat indépendant (intention annoncée le 26 août 2026, déclaration formelle attendue d'ici la fin de l'année), refuse toute primaire. Baisse des impôts de production financée par la réduction des dépenses, refus de l'ISF. Quotas d'immigration fixés par le Parlement, révision constitutionnelle par référendum, fin du droit du sol, expulsion des étrangers condamnés. Retraite : système mixte répartition et capitalisation (âge de départ : sources divergentes). Contre la proportionnelle intégrale. Programme complet pas encore publié.",
   "positions": {
     "smic": {
       "valeur": 0,
@@ -180,5 +180,5 @@
       "date": "2026-12-13"
     }
   },
-  "miseAJour": "2026-12-12"
+  "miseAJour": "2026-12-17"
 }

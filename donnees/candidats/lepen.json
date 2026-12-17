@@ -3,7 +3,7 @@
   "nom": "Marine Le Pen",
   "parti": "Rassemblement national",
   "site": "https://marinelepen.com/",
-  "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Retraite modulée entre 60 et 62 ans. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN.",
+  "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Retraite modulée entre 60 et 62 ans. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN. Condamnée en appel dans l'affaire des assistants parlementaires du RN : la Cour de cassation a rejeté ses questions prioritaires de constitutionnalité le 16 décembre 2026 et examinera son pourvoi le 4 mars 2027, avant le premier tour.",
   "positions": {
     "smic": {
       "valeur": -1,
@@ -270,5 +270,5 @@
       "date": "2026-12-13"
     }
   },
-  "miseAJour": "2026-12-13"
+  "miseAJour": "2026-12-17"
 }

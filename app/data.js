@@ -3,7 +3,7 @@
  * Pour mettre à jour une position, une question ou un candidat, voir donnees/LISEZMOI.md.
  */
 window.AVOTE_DATA = {
- "miseAJour": "13 décembre 2026",
+ "miseAJour": "17 décembre 2026",
  "themes": [
   {
    "id": "travail",
@@ -1602,7 +1602,7 @@ window.AVOTE_DATA = {
    "nom": "Xavier Bertrand",
    "parti": "Nous France",
    "site": "https://www.nousfrance.fr/",
-   "resume": "Candidat indépendant. Baisse des impôts de production financée par la réduction des dépenses, refus de l'ISF. Quotas d'immigration fixés par le Parlement, révision constitutionnelle par référendum, fin du droit du sol, expulsion des étrangers condamnés. Retraite : système mixte répartition et capitalisation (âge de départ : sources divergentes). Contre la proportionnelle intégrale. Programme complet pas encore publié.",
+   "resume": "Candidat indépendant (intention annoncée le 26 août 2026, déclaration formelle attendue d'ici la fin de l'année), refuse toute primaire. Baisse des impôts de production financée par la réduction des dépenses, refus de l'ISF. Quotas d'immigration fixés par le Parlement, révision constitutionnelle par référendum, fin du droit du sol, expulsion des étrangers condamnés. Retraite : système mixte répartition et capitalisation (âge de départ : sources divergentes). Contre la proportionnelle intégrale. Programme complet pas encore publié.",
    "positions": {
     "smic": {
      "valeur": 0,
@@ -1779,7 +1779,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-12"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "billetdoux",
@@ -2320,7 +2320,7 @@ window.AVOTE_DATA = {
    "nom": "Raphaël Glucksmann",
    "parti": "Place publique (investi par PS, Place publique et GRS)",
    "site": "https://glucks2027.fr/",
-   "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Abrogation de la réforme des retraites de 2023 (âge de départ à confirmer). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes.",
+   "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Retour de l'âge légal de départ à 62 ans, SMIC à 1 690 € net (projet du PS). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes.",
    "positions": {
     "smic": {
      "valeur": 2,
@@ -2635,7 +2635,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "kazib",
@@ -3093,7 +3093,7 @@ window.AVOTE_DATA = {
    "nom": "Marine Le Pen",
    "parti": "Rassemblement national",
    "site": "https://marinelepen.com/",
-   "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Retraite modulée entre 60 et 62 ans. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN.",
+   "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Retraite modulée entre 60 et 62 ans. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN. Condamnée en appel dans l'affaire des assistants parlementaires du RN : la Cour de cassation a rejeté ses questions prioritaires de constitutionnalité le 16 décembre 2026 et examinera son pourvoi le 4 mars 2027, avant le premier tour.",
    "positions": {
     "smic": {
      "valeur": -1,
@@ -3360,14 +3360,14 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "lisnard",
    "nom": "David Lisnard",
    "parti": "Nouvelle Énergie",
    "site": "https://www.unenouvelleenergie.fr/",
-   "resume": "Dépense publique sous 50 % du PIB en dix ans (jusqu'à 200 Md€ d'économies par an), étage de retraite par capitalisation obligatoire, âge légal à 65 ans, suppression des droits de succession entre parents et enfants. Titres de séjour divisés par huit, suppression de l'AME, délit de séjour irrégulier rétabli. Défense au-delà de 3 % du PIB, maintien dans l'OTAN, soutien à l'Ukraine. Légalisation encadrée du cannabis. Contre l'aide à mourir.",
+   "resume": "Dépense publique sous 50 % du PIB en dix ans (jusqu'à 200 Md€ d'économies par an), étage de retraite par capitalisation obligatoire, âge légal à 65 ans dans le programme mais âge de départ « choisi librement » selon le discours de Lyon, suppression des droits de succession entre parents et enfants. Titres de séjour divisés par huit, suppression de l'AME, délit de séjour irrégulier rétabli. Défense au-delà de 3 % du PIB, maintien dans l'OTAN, soutien à l'Ukraine. Légalisation encadrée du cannabis. Contre l'aide à mourir. Premier grand meeting à Lyon le 13 décembre 2026 : baisse de 3 points de la CSG des actifs, sortie des 35 heures, plan de 80 Md€ d'économies dès 2028, majorité pénale à 16 ans, liberté d'installation des médecins, primauté de la souveraineté populaire sur les arrêts de la CEDH.",
    "positions": {
     "smic": {
      "valeur": -1,
@@ -3399,13 +3399,17 @@ window.AVOTE_DATA = {
     },
     "rsa": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "LCP, mesures rappelées au meeting de Lyon du 13 décembre 2026 : fin du cumul des minima sociaux, avec « l'équivalent d'une allocation sociale unique plafonnée pour garantir un écart en faveur des revenus du travail » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "r62": {
-     "valeur": -2,
+     "valeur": -1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "Programme de Nouvelle Énergie : âge légal porté à 65 ans ; au meeting de Lyon (LCP) : « Chacun pourra choisir librement son âge de départ en fonction de ce qu'il aura cotisé », avec un étage de capitalisation obligatoire. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "capi": {
      "valeur": 2,
@@ -3460,9 +3464,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     },
     "medecins": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "LCP, meeting de Lyon : « la liberté d'installation des médecins, accompagnée d'incitations contre les déserts médicaux » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "uniforme": {
      "valeur": 1,
@@ -3499,10 +3505,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     },
     "mineurs": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "source": "https://www.unenouvelleenergie.fr/programme/reussir-une-nouvelle-ambition-francaise/",
-     "note": "Justice des mineurs plus efficace."
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "LCP, meeting de Lyon : abaissement de la majorité pénale à 16 ans, « avec la possibilité d'écarter l'excuse de minorité dès 13 ans pour les crimes les plus graves » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     },
     "cannabis": {
      "valeur": 2,
@@ -3588,9 +3595,37 @@ window.AVOTE_DATA = {
      "source": "https://www.unenouvelleenergie.fr/notre-programme/",
      "note": "« Inscrire la primauté du droit national en matière migratoire dans la Constitution afin de rendre inapplicables les décisions de la CJUE et de la CEDH contraires à l'intérêt national » (site lu le 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "prefnat": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "LCP, meeting de Lyon : prestations sociales non contributives conditionnées à dix ans de résidence régulière (condition de résidence, et non de nationalité) (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "surveil": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "LCP, meeting de Lyon : généralisation de l'analyse vidéo par l'IA et « des drones jour et nuit pour suivre les casseurs » ; pas de mention explicite de la reconnaissance faciale. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "ric": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "LCP, meeting de Lyon : abaisser le seuil du référendum d'initiative partagée et élargir l'article 11 de la Constitution ; pas de RIC proprement dit. (relevé le 17/12/2026).",
+     "date": "2026-12-17"
+    },
+    "refimm": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "note": "LCP, meeting de Lyon : élargir l'article 11 de la Constitution pour consulter les Français par référendum « sur l'immigration, l'organisation territoriale ou la justice pénale des mineurs » (relevé le 17/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-12"
+   "miseAJour": "2026-12-17"
   },
   {
    "id": "markovic",

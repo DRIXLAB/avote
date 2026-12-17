@@ -104,6 +104,13 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - **Toujours inaccessibles** : la page « projet 2027 » des Écologistes (vérification anti-robot, non contournée), le programme de Place publique (chargé en JavaScript), delphinebatho.fr et generationecologie.fr (refus du site), becht2027.fr (indisponible).
 - **Contexte des questions.** Chaque question a désormais un texte « Comprendre le sujet » : la situation actuelle (loi en vigueur, chiffres publics arrondis, réformes récentes) et, pour chaque proposition, l'argument principal de ses défenseurs, en une phrase de longueur comparable. Ces textes sont dans `donnees/questions.json` (champs `contexte` et `arguments`).
 
+### Septième passe : mise à jour du 17 décembre 2026
+
+- **Liste des candidats inchangée** : le [recensement d'Hémicycle](https://hemicycle-france.fr/presidentielle-2027/candidats-declares) mis à jour le 14 décembre compte les mêmes 35 candidatures déclarées que l'outil. Xavier Bertrand doit encore préciser ses intentions d'ici la fin de l'année ; François Hollande a repoussé sa décision à janvier 2027.
+- **Marine Le Pen** : la Cour de cassation a rejeté ses questions prioritaires de constitutionnalité le 16 décembre 2026 ; son pourvoi contre sa condamnation en appel sera examiné le 4 mars 2027, avec une décision attendue avant le premier tour ([CNews](https://www.cnews.fr/france/2026-12-16/proces-du-rn-la-cour-de-cassation-rejette-les-qpc-de-marine-le-pen-1973670)).
+- **David Lisnard** : sans programme officiel, il a rappelé ses principales mesures à son premier grand meeting, à Lyon le 13 décembre ([LCP](https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793)). 8 positions ajoutées ou précisées : allocation sociale unique plafonnée, liberté d'installation des médecins, majorité pénale à 16 ans, prestations non contributives après dix ans de résidence, analyse vidéo par l'IA, référendum élargi (article 11, seuil du RIP abaissé), âge de départ « choisi librement » (en plus de l'âge légal de 65 ans de son programme).
+- **Programmes cités par Hémicycle** : aucune modification depuis le 13 décembre.
+
 ### Sixième passe : revue complète des candidats et des questions (13 décembre 2026)
 
 - **Statut des candidatures revérifié** (presse et Hémicycle) :

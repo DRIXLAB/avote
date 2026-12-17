@@ -2,6 +2,13 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 17 décembre 2026 — Passe de mise à jour (version 4.5)
+
+- **Liste des candidats** : inchangée. Le recensement d'Hémicycle du 14 décembre 2026 compte les mêmes 35 candidatures déclarées (retraits de Ruffin, Bouamrane et Tondelier).
+- **Programmes** : les fiches « positions du programme » d'Hémicycle n'ont pas changé depuis le 13 décembre.
+- **David Lisnard** : 8 positions ajoutées ou précisées d'après les mesures rappelées à son meeting de Lyon du 13 décembre (LCP) : minima sociaux, installation des médecins, justice des mineurs, prestations sociales, vidéosurveillance, référendum, âge de départ.
+- **Résumés** : Le Pen (QPC rejetées par la Cour de cassation le 16 décembre, pourvoi examiné le 4 mars 2027), Glucksmann (62 ans, SMIC à 1 690 € net), Lisnard (meeting de Lyon), Bertrand (déclaration formelle attendue).
+
 ## 13 décembre 2026 — Coalition LFI–Écologistes
 
 - Jean-Luc Mélenchon apparaît désormais comme « La France insoumise, avec Les Écologistes » ; résumé précisé (accord approuvé à 67 %, 95 circonscriptions réservées aux écologistes aux législatives).

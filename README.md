@@ -6,7 +6,7 @@ Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutr
 
 ![Une question du questionnaire : le titre « Salaire minimum », le contexte du sujet avec les arguments de chaque camp, puis les deux propositions A et B et l'échelle de réponse en cinq points.](docs/capture-questionnaire.png)
 
-> Données arrêtées au **13 décembre 2026** : 35 candidats, 52 questions réparties en 11 thèmes, 784 positions dont 504 sourcées.
+> Données arrêtées au **17 décembre 2026** : 35 candidats, 52 questions réparties en 11 thèmes, 788 positions dont 510 sourcées.
 > A voté est un outil indépendant, sans lien avec les candidats ni les partis. Son résultat est une aide à la réflexion, pas une consigne de vote.
 
 ## Sommaire
