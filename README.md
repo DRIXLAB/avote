@@ -59,3 +59,7 @@ Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat, smartv
 - Données et textes (`donnees/`, CSV, synthèse) : [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) d'Etalab, voir [`LICENCE-DONNEES.md`](LICENCE-DONNEES.md). Les extraits de programmes cités restent la propriété de leurs auteurs.
 
 A voté est un outil indépendant, sans lien avec les candidats ni les partis.
+
+---
+
+Imaginé à Nantes par DrixLab - Développé par Claude dans les nuages
