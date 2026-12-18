@@ -106,6 +106,8 @@ Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Alle
 
 ## Mettre à jour les données
 
+Les données sont mises à jour automatiquement **chaque vendredi vers 21 h** (heure de Paris) : liste des candidats, programmes (sites de campagne en priorité, puis autres sources), questions et thèmes. Chaque passe est consignée dans [`donnees/journal.md`](donnees/journal.md).
+
 Il faut [Node.js](https://nodejs.org/) 18 ou plus récent, sans aucune dépendance à installer.
 
 1. Modifier les fichiers de `donnees/` (le format est décrit dans [`donnees/LISEZMOI.md`](donnees/LISEZMOI.md)).
