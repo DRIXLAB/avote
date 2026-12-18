@@ -8,7 +8,9 @@
     "smic": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+      "note": "Proposition : « Porter le SMIC à 2 200 € brut, contre 1 867 € depuis le 1er juin 2026 » (relevé le 18/12/2026).",
+      "date": "2026-12-18"
     },
     "indexsal": {
       "valeur": 2,
@@ -45,7 +47,9 @@
     "r62": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+      "note": "Proposition : abrogation totale de la réforme de 2023 et « retour de la retraite à 60 ans à taux plein » (relevé le 18/12/2026).",
+      "date": "2026-12-18"
     },
     "capi": {
       "valeur": -2,
@@ -209,7 +213,9 @@
     "nucle": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+      "note": "Proposition : « construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050 » dans un pôle public de l'énergie (relevé le 18/12/2026).",
+      "date": "2026-12-18"
     },
     "enr": {
       "valeur": 1,
@@ -269,5 +275,5 @@
       "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-17"
+  "miseAJour": "2026-12-18"
 }

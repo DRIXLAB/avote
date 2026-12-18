@@ -3,7 +3,7 @@
  * Pour mettre à jour une position, une question ou un candidat, voir donnees/LISEZMOI.md.
  */
 window.AVOTE_DATA = {
- "miseAJour": "17 décembre 2026",
+ "miseAJour": "18 décembre 2026",
  "themes": [
   {
    "id": "travail",
@@ -1217,7 +1217,9 @@ window.AVOTE_DATA = {
     "fonct": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins",
+     "note": "Mesure : « Supprimer cent mille postes dans l'État et les collectivités, par départs volontaires et non-remplacement » (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "impent": {
      "valeur": 1,
@@ -1229,7 +1231,9 @@ window.AVOTE_DATA = {
     "isf": {
      "valeur": -2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://attalpresident.fr/programme/mesures/aucune-hausse-impots",
+     "note": "Mesure : « Aucune hausse d'impôts pendant les cinq ans du mandat » ; pas de hausse de la fiscalité de l'héritage ni de l'assurance-vie (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "succ": {
      "valeur": 1,
@@ -1293,7 +1297,9 @@ window.AVOTE_DATA = {
     "immig": {
      "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://attalpresident.fr/programme/mesures/immigration-systeme-a-points",
+     "note": "Mesure : immigration choisie par système à points et quotas votés par le Parlement, « accueillir moins pour accueillir mieux » (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "sol": {
      "valeur": -1,
@@ -1378,7 +1384,9 @@ window.AVOTE_DATA = {
     "ukraine": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://attalpresident.fr/actualites/gabriel-attal-se-rend-en-ukraine",
+     "note": "Déplacement à Kyiv (17-18/12/2026) : maintenir le soutien européen à l'Ukraine et mobiliser les avoirs russes gelés pour financer l'effort de guerre ukrainien (relevé le 18/12/2026).",
+     "date": "2026-12-17"
     },
     "defense": {
      "valeur": 2,
@@ -1420,9 +1428,11 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "ric": {
-     "valeur": -2,
+     "valeur": -1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle",
+     "note": "Mesure : une journée référendaire annuelle sur des questions « préparées avec les citoyens, les partis politiques et les partenaires sociaux », sans référendum déclenché par pétition (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "capital": {
      "valeur": -2,
@@ -1458,7 +1468,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2026-12-18"
   },
   {
    "id": "batho",
@@ -3531,11 +3541,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     },
     "r62": {
-     "valeur": -1,
+     "valeur": -2,
      "statut": "sourcee",
-     "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
-     "note": "Programme de Nouvelle Énergie : âge légal porté à 65 ans ; au meeting de Lyon (LCP) : « Chacun pourra choisir librement son âge de départ en fonction de ce qu'il aura cotisé », avec un étage de capitalisation obligatoire. (relevé le 17/12/2026).",
-     "date": "2026-12-17"
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+     "note": "Programme de Nouvelle Énergie : « la norme de l'âge légal de 65 ans est un impératif national urgent », avant une réforme combinant répartition et capitalisation ; au meeting de Lyon, âge de départ « choisi librement » selon les cotisations (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "capi": {
      "valeur": 2,
@@ -3767,7 +3777,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2026-12-18"
   },
   {
    "id": "markovic",
@@ -3834,7 +3844,7 @@ window.AVOTE_DATA = {
    "nom": "Jean-Luc Mélenchon",
    "parti": "La France insoumise, avec Les Écologistes",
    "site": "https://melenchon2027.fr/",
-   "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
+   "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir. Accord de coalition : 100 % renouvelables en 2060, révision des traités européens, soutien à l'Ukraine, y compris militaire, tant que dure la guerre.",
    "positions": {
     "smic": {
      "valeur": 2,
@@ -4064,9 +4074,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     },
     "eurofed": {
-     "valeur": -1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "valeur": 0,
+     "statut": "sourcee",
+     "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+     "note": "Accord de coalition : révision des traités, renforcement des pouvoirs du Parlement européen, sortie de l'unanimité en matière fiscale, budget européen à 2 % du PIB en 2035 et coopérations renforcées de défense, mais dérogations temporaires aux règles européennes et refus du pacte budgétaire (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "otan": {
      "valeur": 2,
@@ -4076,9 +4088,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     },
     "ukraine": {
-     "valeur": 0,
+     "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+     "note": "Accord de coalition : « Tant que cette guerre d'agression ne s'arrêtera pas, la France continuera de soutenir l'Ukraine », y compris par « la livraison des armes », tout en agissant pour un cessez-le-feu et des négociations (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "defense": {
      "valeur": -1,
@@ -4096,8 +4110,10 @@ window.AVOTE_DATA = {
     },
     "enr": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+     "note": "Accord de coalition LFI–Écologistes : « passage planifié au 100 % renouvelables en 2060, par le soutien aux filières de l'éolien, du solaire et des énergies marines » (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "taxeco": {
      "valeur": 2,
@@ -4176,14 +4192,14 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2026-12-18"
   },
   {
    "id": "mikolajczak",
    "nom": "Antoine Mikolajczak",
    "parti": "Équinoxe",
    "site": "https://parti-equinoxe.fr/",
-   "resume": "Programme 2027 d'Équinoxe : taxe carbone redistribuée à 80 % aux ménages, proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux, « pays » remplaçant départements et intercommunalités, prévention en santé et sécurité sociale de l'alimentation.",
+   "resume": "Programme 2027 d'Équinoxe : taxe carbone redistribuée à 80 % aux ménages, proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux, « pays » remplaçant départements et intercommunalités, prévention en santé et sécurité sociale de l'alimentation ; réforme des retraites du 17 décembre 2026 : comptes notionnels en répartition dès 2029, âge minimum de 63 ans et âge de référence suivant l'espérance de vie (64 puis 65 et 66 ans), fonds de réserve capitalisé collectif.",
    "positions": {
     "protec": {
      "valeur": 1,
@@ -4302,9 +4318,23 @@ window.AVOTE_DATA = {
      "source": "https://parti-equinoxe.fr/europeennes-2024-programme-democratie/",
      "note": "Programme européen 2024 d'Équinoxe : « Créer un service civique européen généralisé pour tous les jeunes majeurs » de six mois ; non confirmé pour la présidentielle.",
      "date": "2026-12-17"
+    },
+    "r62": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/reforme-retraites/",
+     "note": "Réforme « Chaque génération compte » (17/12/2026) : comptes notionnels à partir de 2029, âge minimum de 63 ans et âge de référence de 64 ans, porté à 65 ans en 2050 et 66 ans vers 2070 selon l'espérance de vie (relevé le 18/12/2026).",
+     "date": "2026-12-17"
+    },
+    "capi": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://parti-equinoxe.fr/reforme-retraites/",
+     "note": "Réforme « Chaque génération compte » (17/12/2026) : « nous restons dans un système par répartition », complété par un fonds de réserve capitalisé détenu collectivement, qui « ne transforme pas le système en régime par capitalisation » (relevé le 18/12/2026).",
+     "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2026-12-18"
   },
   {
    "id": "mlekuz",
@@ -5325,7 +5355,9 @@ window.AVOTE_DATA = {
     "smic": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois",
+     "note": "Proposition : « Porter le SMIC à 2 200 € brut, contre 1 867 € depuis le 1er juin 2026 » (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "indexsal": {
      "valeur": 2,
@@ -5362,7 +5394,9 @@ window.AVOTE_DATA = {
     "r62": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans",
+     "note": "Proposition : abrogation totale de la réforme de 2023 et « retour de la retraite à 60 ans à taux plein » (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "capi": {
      "valeur": -2,
@@ -5526,7 +5560,9 @@ window.AVOTE_DATA = {
     "nucle": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050",
+     "note": "Proposition : « construction de 20 EPR2 et de 12 petits réacteurs d'ici 2050 » dans un pôle public de l'énergie (relevé le 18/12/2026).",
+     "date": "2026-12-18"
     },
     "enr": {
      "valeur": 1,
@@ -5586,7 +5622,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2026-12-18"
   },
   {
    "id": "villepin",

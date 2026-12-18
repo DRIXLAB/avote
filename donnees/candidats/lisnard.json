@@ -41,11 +41,11 @@
       "date": "2026-12-17"
     },
     "r62": {
-      "valeur": -1,
+      "valeur": -2,
       "statut": "sourcee",
-      "source": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
-      "note": "Programme de Nouvelle Énergie : âge légal porté à 65 ans ; au meeting de Lyon (LCP) : « Chacun pourra choisir librement son âge de départ en fonction de ce qu'il aura cotisé », avec un étage de capitalisation obligatoire. (relevé le 17/12/2026).",
-      "date": "2026-12-17"
+      "source": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+      "note": "Programme de Nouvelle Énergie : « la norme de l'âge légal de 65 ans est un impératif national urgent », avant une réforme combinant répartition et capitalisation ; au meeting de Lyon, âge de départ « choisi librement » selon les cotisations (relevé le 18/12/2026).",
+      "date": "2026-12-18"
     },
     "capi": {
       "valeur": 2,
@@ -277,5 +277,5 @@
       "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-17"
+  "miseAJour": "2026-12-18"
 }

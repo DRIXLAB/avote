@@ -3,7 +3,7 @@
   "nom": "Jean-Luc Mélenchon",
   "parti": "La France insoumise, avec Les Écologistes",
   "site": "https://melenchon2027.fr/",
-  "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir.",
+  "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir. Accord de coalition : 100 % renouvelables en 2060, révision des traités européens, soutien à l'Ukraine, y compris militaire, tant que dure la guerre.",
   "positions": {
     "smic": {
       "valeur": 2,
@@ -233,9 +233,11 @@
       "date": "2026-12-13"
     },
     "eurofed": {
-      "valeur": -1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "valeur": 0,
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "note": "Accord de coalition : révision des traités, renforcement des pouvoirs du Parlement européen, sortie de l'unanimité en matière fiscale, budget européen à 2 % du PIB en 2035 et coopérations renforcées de défense, mais dérogations temporaires aux règles européennes et refus du pacte budgétaire (relevé le 18/12/2026).",
+      "date": "2026-12-18"
     },
     "otan": {
       "valeur": 2,
@@ -245,9 +247,11 @@
       "date": "2026-12-13"
     },
     "ukraine": {
-      "valeur": 0,
+      "valeur": 1,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "note": "Accord de coalition : « Tant que cette guerre d'agression ne s'arrêtera pas, la France continuera de soutenir l'Ukraine », y compris par « la livraison des armes », tout en agissant pour un cessez-le-feu et des négociations (relevé le 18/12/2026).",
+      "date": "2026-12-18"
     },
     "defense": {
       "valeur": -1,
@@ -265,8 +269,10 @@
     },
     "enr": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://melenchon2027.fr/programme/les-accords-de-coalition/",
+      "note": "Accord de coalition LFI–Écologistes : « passage planifié au 100 % renouvelables en 2060, par le soutien aux filières de l'éolien, du solaire et des énergies marines » (relevé le 18/12/2026).",
+      "date": "2026-12-18"
     },
     "taxeco": {
       "valeur": 2,
@@ -345,5 +351,5 @@
       "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-17"
+  "miseAJour": "2026-12-18"
 }

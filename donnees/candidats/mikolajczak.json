@@ -3,7 +3,7 @@
   "nom": "Antoine Mikolajczak",
   "parti": "Équinoxe",
   "site": "https://parti-equinoxe.fr/",
-  "resume": "Programme 2027 d'Équinoxe : taxe carbone redistribuée à 80 % aux ménages, proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux, « pays » remplaçant départements et intercommunalités, prévention en santé et sécurité sociale de l'alimentation.",
+  "resume": "Programme 2027 d'Équinoxe : taxe carbone redistribuée à 80 % aux ménages, proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux, « pays » remplaçant départements et intercommunalités, prévention en santé et sécurité sociale de l'alimentation ; réforme des retraites du 17 décembre 2026 : comptes notionnels en répartition dès 2029, âge minimum de 63 ans et âge de référence suivant l'espérance de vie (64 puis 65 et 66 ans), fonds de réserve capitalisé collectif.",
   "positions": {
     "protec": {
       "valeur": 1,
@@ -122,7 +122,21 @@
       "source": "https://parti-equinoxe.fr/europeennes-2024-programme-democratie/",
       "note": "Programme européen 2024 d'Équinoxe : « Créer un service civique européen généralisé pour tous les jeunes majeurs » de six mois ; non confirmé pour la présidentielle.",
       "date": "2026-12-17"
+    },
+    "r62": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/reforme-retraites/",
+      "note": "Réforme « Chaque génération compte » (17/12/2026) : comptes notionnels à partir de 2029, âge minimum de 63 ans et âge de référence de 64 ans, porté à 65 ans en 2050 et 66 ans vers 2070 selon l'espérance de vie (relevé le 18/12/2026).",
+      "date": "2026-12-17"
+    },
+    "capi": {
+      "valeur": -1,
+      "statut": "sourcee",
+      "source": "https://parti-equinoxe.fr/reforme-retraites/",
+      "note": "Réforme « Chaque génération compte » (17/12/2026) : « nous restons dans un système par répartition », complété par un fonds de réserve capitalisé détenu collectivement, qui « ne transforme pas le système en régime par capitalisation » (relevé le 18/12/2026).",
+      "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-17"
+  "miseAJour": "2026-12-18"
 }

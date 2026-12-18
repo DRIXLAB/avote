@@ -2,6 +2,17 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 18 décembre 2026 — Mise à jour hebdomadaire
+
+- **Liste des candidats** : inchangée, 35 candidats (aucune déclaration ni aucun retrait nouveau trouvé).
+- **Positions** : 14 ajoutées ou précisées, toutes sourcées sur les sites de campagne ou de partis.
+  - Mélenchon (accord de coalition LFI–Écologistes) : éolien et solaire (déduite → sourcée), avenir de l'Europe (-1 déduite → 0 sourcée), Ukraine (0 → 1).
+  - Lisnard : âge de départ (-1 → -2, « âge légal de 65 ans »).
+  - Mikolajczak (réforme des retraites d'Équinoxe du 17 décembre) : âge de départ (-1) et financement des retraites (-1) ajoutés.
+  - Roussel : SMIC, retraite à 60 ans et nucléaire, source précise ajoutée.
+  - Attal : agents publics, imposition du patrimoine, immigration, Ukraine (source précise ajoutée) ; référendum d'initiative citoyenne (-2 → -1, journée référendaire annuelle).
+- **Questions et thèmes** : inchangés. 815 positions, dont 558 sourcées.
+
 ## 18 décembre 2026 — Revue du code
 
 - Fourchette : le pire cas d'une position inconnue tient compte de la réponse (50 % au minimum pour « entre les deux », au lieu de 0 %, impossible).

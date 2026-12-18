@@ -1,6 +1,6 @@
 # Synthèse des thèmes de campagne — présidentielle 2027
 
-Recherche arrêtée le **13 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
+Recherche arrêtée le **18 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
 
 ## Méthode et limites
 
@@ -103,6 +103,16 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - **Correction des sources de Nathalie Arthaud.** votons-2027.fr attribuait dix mesures au dépliant de campagne de novembre 2026. À la lecture du dépliant, seule l'opposition au réarmement y figure ; l'expropriation des capitalistes est sur nathalie-arthaud.info. Les huit autres (régularisation, cannabis, fin de vie, fiscalité…) sont des citations réelles mais sans source primaire 2027 retrouvée : elles passent en « déduites ».
 - **Toujours inaccessibles** : la page « projet 2027 » des Écologistes (vérification anti-robot, non contournée), le programme de Place publique (chargé en JavaScript), delphinebatho.fr et generationecologie.fr (refus du site), becht2027.fr (indisponible).
 - **Contexte des questions.** Chaque question a désormais un texte « Comprendre le sujet » : la situation actuelle (loi en vigueur, chiffres publics arrondis, réformes récentes) et, pour chaque proposition, l'argument principal de ses défenseurs, en une phrase de longueur comparable. Ces textes sont dans `donnees/questions.json` (champs `contexte` et `arguments`).
+
+### Neuvième passe : mise à jour hebdomadaire (18 décembre 2026)
+
+- **Liste des candidats** : inchangée (35). Aucune déclaration ni aucun retrait daté du 17 ou du 18 décembre n'a été trouvé ; les recensements de presse divergent toujours (de 37 à 41 « déclarés ») parce qu'ils ne retiennent pas les mêmes candidatures mineures.
+- **Jean-Luc Mélenchon** : [accord de coalition LFI–Écologistes](https://melenchon2027.fr/programme/les-accords-de-coalition/) publié sur le site de campagne. Positions sourcées : 100 % renouvelables en 2060 (éolien, solaire, énergies marines), Europe (révision des traités, plus de pouvoirs au Parlement européen, fin de l'unanimité fiscale, budget européen à 2 % du PIB, mais dérogations temporaires aux règles européennes : position médiane), Ukraine (soutien financier et livraisons d'armes maintenus tant que dure la guerre, avec recherche d'un cessez-le-feu : plutôt b).
+- **David Lisnard** : le [programme de Nouvelle Énergie](https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/) fait de « l'âge légal de 65 ans » un « impératif national urgent » : âge de départ passé de « plutôt a » à « a ».
+- **Antoine Mikolajczak** : [réforme des retraites d'Équinoxe](https://parti-equinoxe.fr/reforme-retraites/) publiée le 17 décembre (comptes notionnels en répartition dès 2029, âge minimum de 63 ans, âge de référence de 64 ans porté à 65 puis 66 ans, fonds de réserve capitalisé collectif) : deux positions ajoutées (âge de départ, financement des retraites).
+- **Sources précisées** (valeurs inchangées sauf mention) : Fabien Roussel ([SMIC à 2 200 €](https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois), [retraite à 60 ans](https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans), [20 EPR2 et 12 petits réacteurs](https://www.fabienroussel2027.fr/pages/3TcFZTwh09md7Y2CNQEMj2/doublement-de-la-production-d-electricite-decarbonee-d-ici-2050)) ; Gabriel Attal ([100 000 postes en moins](https://attalpresident.fr/programme/mesures/cent-mille-postes-en-moins), [aucune hausse d'impôts](https://attalpresident.fr/programme/mesures/aucune-hausse-impots), [immigration à points](https://attalpresident.fr/programme/mesures/immigration-systeme-a-points), [soutien à l'Ukraine](https://attalpresident.fr/actualites/gabriel-attal-se-rend-en-ukraine), [journée référendaire annuelle](https://attalpresident.fr/programme/mesures/journee-referendaire-annuelle) : référendum d'initiative citoyenne passé de « a » à « plutôt a », la journée étant préparée avec les citoyens mais sans déclenchement par pétition).
+- **Questions et thèmes** : inchangés (54 questions, 11 thèmes).
+- Bilan : 815 positions dont 558 sourcées (contre 813 et 554).
 
 ### Huitième passe : tour complet des sites de campagne (17 décembre 2026)
 
@@ -237,7 +247,8 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - ISF climatique, taxe Zucman de 2 % sur les centimillionnaires.
 - Assemblée constituante (VIe République), proportionnelle intégrale, RIC.
 - Planification écologique, sortie du nucléaire, abandon de Cigéo.
-- Sortie du commandement intégré de l'OTAN ; soutien à l'Ukraine sans missiles longue portée ni troupes.
+- Sortie du commandement intégré de l'OTAN ; soutien à l'Ukraine, y compris par des livraisons d'armes, tant que dure la guerre (accord de coalition).
+- Accord de coalition avec Les Écologistes : 100 % renouvelables en 2060, révision des traités européens.
 - Droit à mourir dans la dignité.
 
 ### Édouard Philippe — Horizons
@@ -363,6 +374,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - Taxe carbone redistribuée à 80 % aux ménages.
 - Proportionnelle avec ancrage territorial, vote blanc pris en compte, Sénat tiré au sort parmi les élus locaux.
 - Prévention en santé, sécurité sociale de l'alimentation.
+- Retraites (17 décembre 2026) : comptes notionnels en répartition, âge minimum de 63 ans, âge de référence suivant l'espérance de vie, fonds de réserve capitalisé collectif.
 
 ### Mira Markovic — Parti animaliste
 - Condition animale : sortie de l'élevage intensif, ministère de la Protection animale.
