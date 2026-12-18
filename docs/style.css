@@ -164,6 +164,19 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .astuce { color: var(--doux); font-size: .86rem; }
 .astuce-privee { display: flex; justify-content: center; align-items: center; gap: .4rem; color: var(--vert); font-size: .9rem; margin: .75rem 0 0; }
 
+/* Aide à la réflexion */
+.picto { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; }
+.picto .point { fill: currentColor; stroke-width: 1.2; }
+.picto.grand { width: 1.35em; height: 1.35em; color: var(--bleu); margin-top: .1em; }
+.mention-reflexion { display: flex; align-items: flex-start; gap: .55rem; margin: 1rem 0 0; padding: .7rem .9rem; max-width: 56ch; background: var(--bleu-pale); color: var(--encre); border-radius: var(--rayon); font-size: .95rem; line-height: 1.45; }
+.mention-reflexion .picto { color: var(--bleu); margin-top: .2em; }
+.mention-reflexion + .mention-privee { margin-top: .5rem; }
+.avertissement-resultats { display: flex; gap: .75rem; align-items: flex-start; margin-top: 1.25rem; padding: 1rem 1.1rem; background: var(--bleu-pale); border-left: 3px solid var(--bleu); border-radius: var(--rayon); line-height: 1.5; }
+.avertissement-resultats p { margin: 0; color: var(--doux); }
+.avertissement-resultats p + p { margin-top: .35rem; }
+.avertissement-resultats strong { color: var(--encre); }
+.texte .avertissement-resultats { margin: 1rem 0 2rem; }
+
 /* Confidentialité */
 .cadenas { width: 1em; height: 1em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
 .cadenas.grand { width: 1.1em; height: 1.1em; margin-right: .5rem; vertical-align: -.12em; color: var(--vert); }
@@ -323,6 +336,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .pied { border-top: 1px solid var(--bord); padding: 1.5rem max(5vw, 16px); display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; color: var(--doux); font-size: .9rem; }
 .pied p { margin: 0; }
 .pied .credit { flex-basis: 100%; font-size: .85rem; }
+.pied .pied-reflexion { flex-basis: 100%; display: flex; align-items: center; gap: .4rem; color: var(--encre); font-weight: 600; }
 .pied .pied-prive { flex-basis: 100%; display: flex; align-items: center; gap: .4rem; color: var(--vert); }
 .logo-pied { font-weight: 700; color: var(--encre); }
 

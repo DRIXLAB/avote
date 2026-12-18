@@ -9,6 +9,10 @@
   <!-- Aucune connexion sortante : le site ne charge rien d'ailleurs et ne peut rien envoyer. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#1f4f8a">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -37,6 +41,7 @@
             <button class="btn clair grand" id="btn-reprendre" hidden>Reprendre</button>
           </div>
           <p class="mention">Environ 10 minutes · sans compte · sans inscription</p>
+          <p class="mention-reflexion"><svg class="picto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".4" class="point"/></svg><span><strong>Une aide à la réflexion, pas une consigne de vote.</strong> A voté mesure la proximité de vos idées avec les programmes ; il ne vous dit pas pour qui voter.</span></p>
           <p class="mention-privee"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span><strong>Vos réponses restent sur votre appareil.</strong> Elles ne sont envoyées à personne, pas même à nous.</span></p>
         </div>
         <div class="hero-image" aria-hidden="true">
@@ -145,6 +150,13 @@
           <button class="btn clair" id="btn-modifier">Modifier mes réponses</button>
           <button class="btn fantome-clair" id="btn-recommencer">Recommencer</button>
         </div>
+        <div class="avertissement-resultats" role="note">
+          <svg class="picto grand" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".4" class="point"/></svg>
+          <div>
+            <p><strong>Ce classement est une aide à la réflexion, en aucun cas une consigne de vote.</strong></p>
+            <p>Il ne mesure qu'une proximité d'idées sur <span data-nb-questions></span> sujets choisis pour distinguer les candidats. Il ne tient compte ni de la personnalité, ni de l'expérience, ni de la crédibilité ou du chiffrage des propositions, ni de ce qui compte d'autre pour vous. Les positions résument des programmes parfois incomplets. Avant de choisir, lisez les programmes : chaque fiche renvoie vers ses sources.</p>
+          </div>
+        </div>
         <p class="mention-privee"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span>Ce résultat a été calculé sur votre appareil. Personne d'autre ne le voit.</span></p>
       </div>
       <div class="conteneur">
@@ -202,6 +214,10 @@
     <section id="vue-methode" class="vue" hidden>
       <div class="conteneur texte">
         <h1 class="titre-page">Méthode</h1>
+        <div class="avertissement-resultats" role="note">
+          <svg class="picto grand" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".4" class="point"/></svg>
+          <div><p><strong>A voté est une aide à la réflexion, en aucun cas une consigne de vote.</strong> Il compare vos réponses aux positions des candidats sur une sélection de sujets, ce qui simplifie forcément. Le choix vous appartient&nbsp;: aucun score ne remplace la lecture des programmes.</p></div>
+        </div>
         <h2>Des questions aussi neutres que possible</h2>
         <p>Chaque sujet oppose deux propositions écrites de la même manière, chacune avec sa justification. Aucune ne reprend le nom d'un candidat, d'un parti ou d'une mesure emblématique. Le côté où s'affiche chaque proposition est tiré au sort pour chaque personne, pour qu'aucun camp ne soit toujours à gauche ou à droite de l'écran.</p>
         <h2>Le contexte de chaque question</h2>
@@ -269,6 +285,7 @@
   <footer class="pied">
     <span class="logo-pied">A voté</span>
     <p>Outil indépendant, sans lien avec les candidats ni les partis. Positions arrêtées au <span data-maj></span>.</p>
+    <p class="pied-reflexion"><svg class="picto" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".4" class="point"/></svg>Une aide à la réflexion, en aucun cas une consigne de vote.</p>
     <p class="pied-prive"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Aucune donnée collectée&nbsp;: vos réponses restent dans votre navigateur.</p>
     <p class="credit">Imaginé à Nantes par DrixLab - Développé par Claude dans les nuages</p>
   </footer>

@@ -2,6 +2,11 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 18 décembre 2026 — Favicon et aide à la réflexion
+
+- Favicon (enveloppe du logo sur fond bleu) : `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`.
+- « Aide à la réflexion, en aucun cas une consigne de vote » mis en avant : encadré sur l'accueil, avertissement détaillé en tête des résultats et de la page Méthode, rappel dans le pied de page.
+
 ## 18 décembre 2026 — Confidentialité mise en avant
 
 - Accueil : encadré « Vos réponses restent sur votre appareil » sous le bouton, et bloc « Vos réponses vous appartiennent » (rien n'est envoyé, rien n'est collecté, effacement, code vérifiable).
