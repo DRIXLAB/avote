@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push origin main)",
+      "Bash(git push -u origin main)",
+      "Bash(git pull --ff-only origin main)",
+      "Bash(git fetch origin main)",
+      "Bash(node scripts/construire.js:*)",
+      "Bash(node tests/donnees.test.js)"
+    ]
+  }
+}
