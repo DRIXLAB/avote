@@ -2,6 +2,15 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 18 décembre 2026 — Confidentialité mise en avant
+
+- Accueil : encadré « Vos réponses restent sur votre appareil » sous le bouton, et bloc « Vos réponses vous appartiennent » (rien n'est envoyé, rien n'est collecté, effacement, code vérifiable).
+- Rappels discrets sous le questionnaire, en tête des résultats et dans le pied de page.
+- Bouton « Effacer mes données de cet appareil » (accueil et page Méthode), qui vide tout le stockage local, réglages compris ; rien n'est plus écrit sur l'appareil avant d'avoir commencé.
+- Police Source Sans 3 hébergée sur le site (`docs/polices/`) : plus aucune requête vers Google Fonts.
+- Politique de sécurité (CSP) dans la page : aucune connexion sortante ni ressource externe possible.
+- Page Méthode : section Confidentialité détaillée.
+
 ## 17 décembre 2026 — Publication sur GitHub Pages
 
 - Le site est déplacé de `app/` vers `docs/` et publié par GitHub Pages depuis la branche `main` (dossier `/docs`) : https://drixlab.github.io/avote/.

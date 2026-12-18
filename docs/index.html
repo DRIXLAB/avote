@@ -6,9 +6,9 @@
   <title>A voté — présidentielle 2027</title>
   <meta name="claude:search" content="Questionnaire interactif qui compare vos opinions aux positions des candidats à l'élection présidentielle française de 2027. Pour chaque sujet, on se situe entre deux propositions sur une échelle de cinq points, puis on obtient la liste des candidats classés par score de proximité, avec le détail par thème. Proche d'une boussole électorale ou d'un test politique.">
   <meta name="description" content="Situez-vous sur 54 sujets et découvrez quels candidats à la présidentielle 2027 sont les plus proches de vos idées.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+  <!-- Aucune connexion sortante : le site ne charge rien d'ailleurs et ne peut rien envoyer. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="referrer" content="no-referrer">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -36,7 +36,8 @@
             <button class="btn principal grand" id="btn-commencer">Commencer le questionnaire</button>
             <button class="btn clair grand" id="btn-reprendre" hidden>Reprendre</button>
           </div>
-          <p class="mention">Environ 10 minutes · anonyme · vos réponses ne quittent pas votre navigateur</p>
+          <p class="mention">Environ 10 minutes · sans compte · sans inscription</p>
+          <p class="mention-privee"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span><strong>Vos réponses restent sur votre appareil.</strong> Elles ne sont envoyées à personne, pas même à nous.</span></p>
         </div>
         <div class="hero-image" aria-hidden="true">
           <svg viewBox="0 0 360 330" class="urne">
@@ -71,6 +72,17 @@
           <li><strong>Pondérez</strong> : sujet secondaire, important ou ligne rouge, et poids de chaque thème.</li>
           <li><strong>Découvrez</strong> le classement, sa fiabilité, votre place sur la carte politique et le détail sujet par sujet.</li>
         </ol>
+        <section class="confidentialite" id="confidentialite" aria-labelledby="conf-titre">
+          <h2 id="conf-titre"><svg class="cadenas grand" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Vos réponses vous appartiennent</h2>
+          <ul>
+            <li><strong>Rien n'est envoyé.</strong> Le calcul se fait entièrement dans votre navigateur. Vos réponses ne partent vers aucun serveur&nbsp;: ni le nôtre, ni celui d'un partenaire.</li>
+            <li><strong>Rien n'est collecté.</strong> Pas de compte, pas de cookie, pas de mesure d'audience, pas de publicité, aucun service tiers. Même les polices de caractères sont hébergées sur le site.</li>
+            <li><strong>Vous gardez la main.</strong> Vos réponses sont conservées sur cet appareil seulement, pour que vous puissiez reprendre plus tard. Vous pouvez les effacer à tout moment.</li>
+            <li><strong>Vérifiable.</strong> Le site interdit lui-même toute connexion sortante, et son code est ouvert&nbsp;: <a href="https://github.com/DRIXLAB/avote">consultez-le sur GitHub</a>.</li>
+          </ul>
+          <p class="conf-actions"><button class="btn fantome-clair" id="btn-effacer-tout" hidden>Effacer mes données de cet appareil</button><span id="conf-etat" role="status"></span></p>
+        </section>
+
         <h2 class="titre-section"><span data-nb-themes>11</span> grands thèmes</h2>
         <ul class="themes-liste" id="themes-accueil"></ul>
       </div>
@@ -118,6 +130,7 @@
       </article>
       <div class="sous-question">
         <button class="btn clair" id="btn-resultats-direct" hidden>Voir mes résultats maintenant</button>
+        <p class="astuce-privee"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Vos réponses restent sur cet appareil et ne sont envoyées nulle part.</p>
         <p class="astuce">Clavier : touches 1 à 5 pour répondre, flèche gauche pour revenir (dans l'échelle, les flèches déplacent la sélection).</p>
       </div>
     </section>
@@ -132,6 +145,7 @@
           <button class="btn clair" id="btn-modifier">Modifier mes réponses</button>
           <button class="btn fantome-clair" id="btn-recommencer">Recommencer</button>
         </div>
+        <p class="mention-privee"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span>Ce résultat a été calculé sur votre appareil. Personne d'autre ne le voit.</span></p>
       </div>
       <div class="conteneur">
         <section class="robustesse" id="robustesse" aria-labelledby="rob-titre">
@@ -239,7 +253,15 @@
           <li>La liste officielle des candidats sera publiée par le Conseil constitutionnel après la clôture des parrainages, le 12 mars 2027.</li>
         </ul>
         <h2>Confidentialité</h2>
-        <p>Tout se passe dans votre navigateur : vos réponses ne sont envoyées nulle part. Elles y sont gardées pour que vous puissiez reprendre plus tard ; « Recommencer » les efface. Seules les polices de caractères sont chargées depuis Google Fonts.</p>
+        <p>A voté ne collecte aucune donnée. Le site est un ensemble de fichiers statiques&nbsp;: une fois la page chargée, tout se passe dans votre navigateur, y compris le calcul des scores.</p>
+        <ul>
+          <li><strong>Aucun envoi.</strong> Vos réponses, vos pondérations et vos résultats ne sont transmis à aucun serveur. La page déclare une politique de sécurité (<em>Content Security Policy</em>) qui interdit au navigateur toute connexion vers l'extérieur et tout chargement de ressource venant d'un autre site.</li>
+          <li><strong>Aucun traceur.</strong> Pas de cookie, pas de mesure d'audience, pas de publicité, pas de bouton de réseau social, pas de police ni de script chargé depuis un service tiers.</li>
+          <li><strong>Stockage local.</strong> Pour que vous puissiez reprendre plus tard, vos réponses sont enregistrées dans le stockage local de votre navigateur (<em>localStorage</em>), sur cet appareil uniquement. Elles n'y sont lisibles que par ce site. « Recommencer » efface vos réponses&nbsp;; le bouton ci-dessous efface tout, réglages compris. Une navigation privée ne garde rien après fermeture.</li>
+          <li><strong>Hébergement.</strong> Le site est servi par GitHub Pages. Comme tout hébergeur, GitHub reçoit l'adresse IP des visiteurs pour leur envoyer les pages, mais ne voit jamais vos réponses, qui ne quittent pas votre appareil.</li>
+          <li><strong>Code ouvert.</strong> Tout le code est public et vérifiable sur <a href="https://github.com/DRIXLAB/avote">GitHub</a>.</li>
+        </ul>
+        <p class="conf-actions"><button class="btn fantome-clair" id="btn-effacer-tout-methode" hidden>Effacer mes données de cet appareil</button><span id="conf-etat-methode" role="status"></span></p>
       </div>
     </section>
   </main>
@@ -247,6 +269,7 @@
   <footer class="pied">
     <span class="logo-pied">A voté</span>
     <p>Outil indépendant, sans lien avec les candidats ni les partis. Positions arrêtées au <span data-maj></span>.</p>
+    <p class="pied-prive"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Aucune donnée collectée&nbsp;: vos réponses restent dans votre navigateur.</p>
     <p class="credit">Imaginé à Nantes par DrixLab - Développé par Claude dans les nuages</p>
   </footer>
 

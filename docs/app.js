@@ -32,6 +32,23 @@
     return inv;
   }
   function sauver() { try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* ignoré */ } }
+  function aDesDonnees() { try { return localStorage.getItem(CLE) !== null; } catch (err) { return false; } }
+  // Efface tout ce que le site a gardé sur l'appareil, réglages compris.
+  function effacerTout(idEtat) {
+    annulerAvance();
+    try { localStorage.removeItem(CLE); } catch (err) { /* ignoré */ }
+    etat = { reponses: {}, index: 0, inverse: tirerCotes() };
+    $("nav-resultats").hidden = true;
+    majConfidentialite();
+    ["conf-etat", "conf-etat-methode"].forEach(function (id) { $(id).textContent = ""; });
+    $(idEtat).textContent = "Vos données ont été effacées de cet appareil.";
+    if (!$("vue-accueil").hidden) rendreAccueil();
+  }
+  function majConfidentialite() {
+    var present = aDesDonnees();
+    $("btn-effacer-tout").hidden = !present;
+    $("btn-effacer-tout-methode").hidden = !present;
+  }
   // Efface les réponses mais garde les réglages des résultats.
   function effacer() {
     annulerAvance();
@@ -90,6 +107,8 @@
       if (a.getAttribute("data-nav") === vue) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     $("nav-resultats").hidden = Object.keys(reponsesValides()).length === 0;
+    ["conf-etat", "conf-etat-methode"].forEach(function (id) { $(id).textContent = ""; });
+    majConfidentialite();
     if (vue === "accueil") rendreAccueil();
     if (vue === "questionnaire") rendreQuestion();
     if (vue === "resultats") rendreResultats();
@@ -673,6 +692,8 @@
     $("carte-tableau").appendChild(tab);
   }
 
+  $("btn-effacer-tout").addEventListener("click", function () { effacerTout("conf-etat"); });
+  $("btn-effacer-tout-methode").addEventListener("click", function () { effacerTout("conf-etat-methode"); });
   $("btn-modifier").addEventListener("click", function () { etat.index = 0; sauver(); aller("questionnaire"); });
   var attente = null;
   $("btn-recommencer").addEventListener("click", function () {
@@ -696,6 +717,7 @@
     var n = $("axe-" + axe);
     if (n) n.textContent = D.questions.filter(function (q) { return q.axe === axe; }).map(function (q) { return q.titre.charAt(0).toLowerCase() + q.titre.slice(1); }).join(", ");
   });
-  sauver();
+  // Rien n'est écrit sur l'appareil tant que la personne n'a pas commencé.
+  if (aDesDonnees()) sauver();
   afficher(location.hash.slice(1) || "accueil");
 })();

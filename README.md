@@ -27,6 +27,7 @@ Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutr
 
 ## Fonctionnalités
 
+- **Confidentialité** : aucune donnée collectée, rien n'est envoyé, les réponses restent sur l'appareil.
 - **54 sujets en 11 thèmes** : travail et retraites, impôts, industrie, logement et énergie, santé et éducation, immigration, sécurité et justice, société, Europe et défense, environnement, institutions.
 - **« Comprendre le sujet »** sous chaque question : la situation actuelle (loi en vigueur, chiffres publics) et l'argument principal de chaque camp, en phrases de longueur comparable.
 - **Échelle en cinq points** entre les propositions A et B ; on peut passer un sujet.
@@ -91,7 +92,7 @@ Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Alle
 
 | Chemin | Rôle |
 |---|---|
-| `docs/` | Site publié sur GitHub Pages : `index.html`, `style.css`, `app.js` (interface), `score.js` (calcul), capture d'écran du README |
+| `docs/` | Site publié sur GitHub Pages : `index.html`, `style.css`, `app.js` (interface), `score.js` (calcul), `polices/` (police hébergée sur le site), capture d’écran du README |
 | `docs/data.js` | Données publiées, **générées** par `scripts/construire.js` : ne pas modifier à la main |
 | `donnees/questions.json` | Thèmes et questions, avec contexte et arguments |
 | `donnees/candidats/*.json` | Un fichier par candidat : identité, résumé, positions avec statut, source, note et date |
@@ -102,7 +103,6 @@ Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Alle
 | `tests/donnees.test.js` | Vérifie les données, la neutralité des questions et le calcul |
 | `candidats_presidentielle_2027.csv` | Liste des candidats et de leurs sites de campagne |
 | `SYNTHESE.md` | Synthèse des recherches, candidat par candidat, avec les sources |
-| `docs/` | Capture d'écran du README |
 
 ## Mettre à jour les données
 
@@ -145,12 +145,18 @@ Une position n'est marquée « sourcée » que si elle s'appuie sur une source p
 
 ## Confidentialité
 
-Tout se passe dans le navigateur : les réponses ne sont envoyées nulle part. Elles sont gardées localement (`localStorage`) pour reprendre plus tard, et « Recommencer » les efface. Seules les polices de caractères sont chargées depuis Google Fonts.
+A voté ne collecte aucune donnée. Tout se passe dans le navigateur, y compris le calcul des scores :
+
+- **aucun envoi** : les réponses ne sont transmises à aucun serveur. La page déclare une politique de sécurité (`Content-Security-Policy`, `connect-src 'none'`) qui interdit au navigateur toute connexion sortante et tout chargement de ressource venant d'un autre site ;
+- **aucun traceur** : pas de cookie, pas de mesure d'audience, pas de publicité, pas de service tiers. La police Source Sans 3 est hébergée dans `docs/polices/` (licence SIL Open Font License, `docs/polices/OFL.txt`) ;
+- **stockage local** : les réponses sont gardées dans le `localStorage` de l'appareil pour reprendre plus tard, et seulement une fois le questionnaire commencé. « Recommencer » efface les réponses ; « Effacer mes données de cet appareil » (accueil et page Méthode) efface tout, réglages compris ;
+- **hébergement** : GitHub Pages reçoit, comme tout hébergeur, l'adresse IP des visiteurs, mais jamais leurs réponses.
 
 ## Licence
 
 - **Code** (application, scripts, tests) : licence MIT, voir [`LICENSE`](LICENSE).
 - **Données et textes** (`donnees/`, CSV, synthèse) : [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/) d'Etalab, voir [`LICENCE-DONNEES.md`](LICENCE-DONNEES.md). Les extraits de programmes cités restent la propriété de leurs auteurs.
+- **Police** Source Sans 3 (`docs/polices/`) : SIL Open Font License 1.1, voir [`docs/polices/OFL.txt`](docs/polices/OFL.txt).
 
 ---
 
