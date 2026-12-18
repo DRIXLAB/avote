@@ -10,6 +10,7 @@ Ajouter les entrées les plus récentes en haut.
 ## 18 décembre 2026 — Confidentialité mise en avant
 
 - Accueil : encadré « Vos réponses restent sur votre appareil » sous le bouton, et bloc « Vos réponses vous appartiennent » (rien n'est envoyé, rien n'est collecté, effacement, code vérifiable).
+- Bloc « Vos réponses vous appartiennent » déplacé sous les thèmes et resserré (quatre points d’une ligne).
 - Rappels discrets sous le questionnaire, en tête des résultats et dans le pied de page.
 - Bouton « Effacer mes données de cet appareil » (accueil et page Méthode), qui vide tout le stockage local, réglages compris ; rien n'est plus écrit sur l'appareil avant d'avoir commencé.
 - Police Source Sans 3 hébergée sur le site (`docs/polices/`) : plus aucune requête vers Google Fonts.
