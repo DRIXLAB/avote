@@ -7,7 +7,7 @@
   <meta name="claude:search" content="Questionnaire interactif qui compare vos opinions aux positions des candidats à l'élection présidentielle française de 2027. Pour chaque sujet, on se situe entre deux propositions sur une échelle de cinq points, puis on obtient la liste des candidats classés par score de proximité, avec le détail par thème. Proche d'une boussole électorale ou d'un test politique.">
   <meta name="description" content="Situez-vous sur 54 sujets et découvrez quels candidats à la présidentielle 2027 sont les plus proches de vos idées.">
   <!-- Aucune connexion sortante : le site ne charge rien d'ailleurs et ne peut rien envoyer. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
   <meta name="referrer" content="no-referrer">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
@@ -248,7 +248,7 @@
         <ul>
           <li>la <strong>couverture</strong>, part de vos réponses où la position du candidat est connue : fiabilité <strong>élevée</strong> à partir de 70 %, <strong>moyenne</strong> entre 40 et 70 %, <strong>faible</strong> en dessous, et le candidat est alors présenté à part ;</li>
           <li>la <strong>fourchette</strong> du score, du pire cas (positions inconnues toutes opposées aux vôtres, positions déduites décalées d'un cran dans le mauvais sens) au meilleur cas ;</li>
-          <li>la <strong>probabilité d'être le plus proche</strong>, estimée par <span data-tirages>2000</span> simulations. À chaque tirage, chaque position inconnue reçoit un accord au hasard (0, 25, 50, 75 ou 100 %) et chaque position déduite peut se décaler d'un cran. Les tirages sont reproductibles : les mêmes réponses donnent toujours le même résultat.</li>
+          <li>la <strong>probabilité d'être le plus proche</strong>, estimée par <span data-tirages>2000</span> simulations. À chaque tirage, chaque position inconnue prend au hasard l'une des cinq positions de l'échelle et chaque position déduite peut se décaler d'un cran. Les tirages sont reproductibles : les mêmes réponses donnent toujours le même résultat.</li>
         </ul>
         <h3>5. Le résultat dépend-il de la formule ?</h3>
         <p>Le choix de la formule peut changer un classement : c'est l'une des faiblesses relevées par l'étude de l'ETH Zurich. Le candidat le plus proche est donc recalculé avec deux autres méthodes reconnues. La distance euclidienne, longtemps utilisée par smartvote, pénalise davantage les gros écarts. Le modèle directionnel (Rabinowitz et Macdonald) récompense le fait d'être du même côté d'une question plutôt que la proximité exacte. Les résultats indiquent si le premier reste le même.</p>

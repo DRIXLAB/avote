@@ -91,6 +91,9 @@ assert.strictEqual(Score.calculer(jeu2, r2, { equilibrerThemes: true })[0].score
 res = Score.calculer(jeu, { a: { valeur: 2 }, b: { valeur: -2 } });
 assert.deepStrictEqual(res.find(r => r.candidat.id === "x").intervalle, { min: 50, max: 100 });
 assert.deepStrictEqual(res.find(r => r.candidat.id === "y").intervalle, { min: 50, max: 63 });
+// Réponse « entre les deux » : une position inconnue ne peut pas descendre sous 50 % d'accord.
+res = Score.calculer(jeu, { a: { valeur: 2 }, b: { valeur: 0 } });
+assert.deepStrictEqual(res.find(r => r.candidat.id === "x").intervalle, { min: 75, max: 100 });
 
 // Robustesse : probabilités reproductibles, de somme 1 ; un profil identique est premier dans (presque) tous les tirages.
 const rb1 = Score.robustesse(D, reps(cible)), rb2 = Score.robustesse(D, reps(cible));

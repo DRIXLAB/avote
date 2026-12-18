@@ -19,11 +19,24 @@
   function charger() {
     var e = null;
     try { e = JSON.parse(localStorage.getItem(CLE) || "null"); } catch (err) { e = null; }
-    if (!e || typeof e !== "object") e = {};
-    e.reponses = e.reponses || {};
+    if (!e || typeof e !== "object" || Array.isArray(e)) e = {};
+    e.reponses = nettoyerReponses(e.reponses);
     e.index = Number.isInteger(e.index) && e.index > 0 ? e.index : 0;
-    e.inverse = tirerCotes(e.inverse);
+    e.inverse = tirerCotes(e.inverse && typeof e.inverse === "object" ? e.inverse : {});
+    if (!e.poidsThemes || typeof e.poidsThemes !== "object") delete e.poidsThemes;
     return e;
+  }
+  // Ne garde que des réponses bien formées : un stockage abîmé ou d'une ancienne version ne doit rien casser.
+  function nettoyerReponses(brut) {
+    var out = {};
+    if (!brut || typeof brut !== "object") return out;
+    Object.keys(brut).forEach(function (k) {
+      var r = brut[k];
+      if (!r || typeof r !== "object") return;
+      if (r.passe === true) out[k] = { passe: true };
+      else if ([-2, -1, 0, 1, 2].indexOf(r.valeur) !== -1) out[k] = { valeur: r.valeur, niveau: Score.niveauDe(r) };
+    });
+    return out;
   }
   // Tire au sort le côté de chaque question qui n'a pas encore été tirée (nouvelles questions comprises).
   function tirerCotes(inv) {
@@ -80,6 +93,7 @@
       if (v === null || v === undefined || v === false) return;
       if (k === "class") n.className = v;
       else if (k === "text") n.textContent = v;
+      else if (k === "style") n.style.cssText = v;
       else if (k.slice(0, 2) === "on") n.addEventListener(k.slice(2), v);
       else n.setAttribute(k, v === true ? "" : v);
     });
@@ -479,7 +493,7 @@
       el("span", { "class": "nom" }, [el("strong", { text: c.nom }), el("small", { text: c.parti })]),
       el("span", { "class": "jauge", "aria-hidden": "true", title: "Fourchette " + it.min + " à " + it.max + " %" }, [
         el("i", { "class": "fourchette", style: "left:" + it.min + "%;width:" + Math.max(0, it.max - it.min) + "%" }),
-        el("div", { style: "width:" + res.score + "%" })
+        el("span", { "class": "remplissage", style: "width:" + res.score + "%" })
       ]),
       el("span", { "class": "score", text: res.score + " %" })
     ]);
@@ -703,7 +717,7 @@
       effacer(); aller("questionnaire");
       return;
     }
-    b.textContent = "Cliquez encore pour tout effacer";
+    b.textContent = "Cliquez encore pour effacer vos réponses";
     attente = setTimeout(function () { attente = null; b.textContent = "Recommencer"; }, 4000);
   });
 

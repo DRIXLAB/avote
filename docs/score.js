@@ -95,6 +95,9 @@
     return niveauDe(r) === "essentiel" && cote(r.valeur) !== 0 && cote(p) === -cote(r.valeur);
   }
 
+  /** Pire accord possible avec une réponse : position la plus éloignée de l'échelle (0 % pour ±2, 50 % pour 0). */
+  function accordMin(rv) { return accord(rv, rv > 0 ? -2 : 2); }
+
   /** Accord minimal et maximal si une position déduite se décale d'un cran. */
   function bornesDeduite(rv, pv) {
     var mn = 1, mx = 0;
@@ -134,6 +137,7 @@
         poids += w;
         if (!p) {
           somme += w * NEUTRE;
+          mini += w * accordMin(r.valeur);
           maxi += w;
           details.push({ question: qid, reponse: r.valeur, niveau: niv, important: niv === "important" || niv === "essentiel",
             position: null, accord: null });
@@ -227,7 +231,8 @@
   /**
    * Robustesse du classement, calculée sur les candidats classés et non écartés :
    *  - premier : { idCandidat: probabilité d'être le plus proche } sur TIRAGES simulations où chaque position
-   *    inconnue prend un accord au hasard (0, 25, 50, 75 ou 100 %) et chaque position déduite peut se décaler d'un cran ;
+   *    inconnue prend au hasard l'une des cinq positions de l'échelle (l'accord reste donc dans la fourchette)
+   *    et chaque position déduite peut se décaler d'un cran ;
    *  - methodes : le candidat le plus proche selon la méthode retenue (L1) et selon deux méthodes alternatives
    *    (null si la méthode donne le même score à tous).
    */
@@ -246,7 +251,7 @@
       ids.forEach(function (qid) {
         var w = W[qid], r = reponses[qid].valeur, p = positionDe(res.candidat, qid, options);
         total += w;
-        if (!p) inconnus.push(w);
+        if (!p) inconnus.push([w, r]);
         else if (p.statut === "deduite") deduits.push([w, r, p.valeur]);
         else fixe += w * accord(r, p.valeur);
       });
@@ -259,7 +264,7 @@
       var meilleur = -1, gagnants = [];
       for (var i = 0; i < modeles.length; i++) {
         var m = modeles[i], s = m.fixe, j;
-        for (j = 0; j < m.inconnus.length; j++) s += m.inconnus[j] * Math.floor(alea() * 5) / 4;
+        for (j = 0; j < m.inconnus.length; j++) s += m.inconnus[j][0] * accord(m.inconnus[j][1], Math.floor(alea() * 5) - 2);
         for (j = 0; j < m.deduits.length; j++) {
           var d = m.deduits[j], u = alea(), dec = u < 0.25 ? -1 : u < 0.75 ? 0 : 1;
           s += d[0] * accord(d[1], Math.max(-2, Math.min(2, d[2] + dec)));

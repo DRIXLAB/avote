@@ -72,7 +72,7 @@ Le détail des recherches, candidat par candidat, est dans [`SYNTHESE.md`](SYNTH
 
 ## Calcul du score
 
-Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Allemagne, smartvote en Suisse, Kieskompas aux Pays-Bas) et de la recherche sur leurs algorithmes. Il est expliqué en détail dans la page « Méthode » de l'application ; le code est dans [`app/score.js`](app/score.js).
+Le calcul s'inspire des outils d'aide au vote de référence (Wahl-O-Mat en Allemagne, smartvote en Suisse, Kieskompas aux Pays-Bas) et de la recherche sur leurs algorithmes. Il est expliqué en détail dans la page « Méthode » de l'application ; le code est dans [`docs/score.js`](docs/score.js).
 
 - **Accord sur un sujet.** Distance « city-block » : 100 % si la réponse et la position du candidat sont identiques, 75 % à un cran d'écart, jusqu'à 0 % quand elles sont opposées.
 - **Pondération.** Sujet secondaire ×0,5, normal ×1, important ×2, ligne rouge ×3 ; poids par thème, avec une option pour que chaque thème pèse autant quel que soit son nombre de sujets.

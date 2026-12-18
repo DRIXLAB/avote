@@ -2,6 +2,17 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 18 décembre 2026 — Revue du code
+
+- Fourchette : le pire cas d'une position inconnue tient compte de la réponse (50 % au minimum pour « entre les deux », au lieu de 0 %, impossible).
+- Simulations : une position inconnue prend au hasard l'une des cinq positions de l'échelle, ce qui garde l'accord dans la fourchette.
+- Réponses gardées sur l'appareil nettoyées au chargement : un stockage abîmé ne peut plus fausser l'affichage.
+- Politique de sécurité resserrée : plus aucun style en ligne autorisé.
+- Barre de score : plus de bloc `div` dans un bouton (HTML valide).
+- « Recommencer » annonce qu'il efface les réponses (et non « tout »).
+- Vérification ajoutée : les questions doivent suivre l'ordre des thèmes.
+- README : lien vers `docs/score.js` corrigé.
+
 ## 18 décembre 2026 — Favicon et aide à la réflexion
 
 - Favicon (enveloppe du logo sur fond bleu) : `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`.

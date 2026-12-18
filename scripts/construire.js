@@ -65,6 +65,12 @@ function charger() {
     }
   });
   themes.forEach((t) => { if (!questions.some((q) => q.theme === t.id)) err("thème sans question : " + t.id); });
+  // Le questionnaire avance thème par thème : les questions doivent suivre l'ordre des thèmes, sans s'entremêler.
+  const ordre = themes.map((t) => t.id);
+  questions.forEach((q, i) => {
+    if (i && ordre.indexOf(q.theme) < ordre.indexOf(questions[i - 1].theme))
+      err("question " + q.id + " : placée après une question d'un thème suivant (regrouper les questions par thème, dans l'ordre des thèmes)");
+  });
 
   const dossierCandidats = path.join(DOSSIER, "candidats");
   const candidats = fs.readdirSync(dossierCandidats).filter((f) => f.endsWith(".json")).sort().map((f) => {
