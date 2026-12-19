@@ -216,7 +216,7 @@
     }
     pencher(choisi);
     if (focusEchelle) echelle.querySelector("[tabindex=\"0\"]").focus();
-    majNiveau(r && !r.passe ? Score.niveauDe(r) : "normal");
+    majNiveau(r && !r.passe ? Score.niveauDe(r) : null);
     $("btn-precedent").disabled = etat.index === 0;
     $("btn-resultats-direct").hidden = Object.keys(reponsesValides()).length < 5;
   }
@@ -225,12 +225,24 @@
     document.querySelector(".proposition.gauche").classList.toggle("penche", i === 0 || i === 1);
     document.querySelector(".proposition.droite").classList.toggle("penche", i === 3 || i === 4);
   }
-  var niveauCourant = "normal";
+  // Aucune importance n'est choisie par défaut : il faut la donner avant de répondre.
+  var niveauCourant = null;
   function majNiveau(niveau) {
     niveauCourant = niveau;
     document.querySelectorAll("#q-poids button").forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-niveau") === niveau ? "true" : "false");
     });
+    $("poids-bloc").classList.toggle("a-choisir", !niveau);
+    $("poids-bloc").classList.remove("rappel");
+    $("q-echelle").classList.toggle("en-attente", !niveau);
+    $("echelle-consigne").textContent = "";
+  }
+  function rappelerNiveau() {
+    var bloc = $("poids-bloc");
+    bloc.classList.remove("rappel"); void bloc.offsetWidth; bloc.classList.add("rappel");
+    $("echelle-consigne").textContent = "Choisissez d'abord l'importance de ce sujet pour vous (étape 1).";
+    var premier = bloc.querySelector("button");
+    if (premier) premier.focus();
   }
 
   // Après une réponse, courte pause avant la question suivante. Toute autre action pendant la pause
@@ -249,6 +261,7 @@
   function horsQuestionnaire() { return etat.index >= D.questions.length; }
   function repondre(index) {
     if (avance || horsQuestionnaire()) return;
+    if (!niveauCourant) { rappelerNiveau(); return; }
     var q = D.questions[etat.index];
     etat.reponses[q.id] = { valeur: versValeur(q.id, index), niveau: niveauCourant };
     sauver();
@@ -275,13 +288,15 @@
     rendreQuestion();
   }
 
+  function choisirNiveau(niveau) {
+    if (avance || horsQuestionnaire()) return;
+    majNiveau(niveau);
+    var q = D.questions[etat.index];
+    var r = q && etat.reponses[q.id];
+    if (r && !r.passe) { r.niveau = niveauCourant; delete r.important; sauver(); }
+  }
   document.querySelectorAll("#q-poids button").forEach(function (b) {
-    b.addEventListener("click", function () {
-      majNiveau(b.getAttribute("data-niveau"));
-      var q = D.questions[etat.index];
-      var r = q && etat.reponses[q.id];
-      if (r && !r.passe) { r.niveau = niveauCourant; delete r.important; sauver(); }
-    });
+    b.addEventListener("click", function () { choisirNiveau(b.getAttribute("data-niveau")); });
   });
   $("btn-precedent").addEventListener("click", precedent);
   $("btn-passer").addEventListener("click", passer);
@@ -291,7 +306,9 @@
     var n = parseInt(e.key, 10);
     var points = Array.prototype.slice.call(document.querySelectorAll("#q-echelle .point"));
     var i = points.indexOf(document.activeElement);
-    if (n >= 1 && n <= 5) { e.preventDefault(); repondre(n - 1); }
+    var raccourci = { s: "secondaire", n: "normal", i: "important", l: "essentiel" }[e.key.toLowerCase()];
+    if (raccourci) { e.preventDefault(); choisirNiveau(raccourci); }
+    else if (n >= 1 && n <= 5) { e.preventDefault(); repondre(n - 1); }
     else if (i !== -1 && /^Arrow(Left|Right|Up|Down)$/.test(e.key)) {
       // Dans l'échelle (groupe de boutons radio), les flèches déplacent le focus sans répondre ;
       // Entrée ou Espace valident le point.
@@ -593,8 +610,8 @@
     s.appendChild(svg("line", { y1: py(0), y2: py(0), x1: M, x2: M + L, "class": "axe-carte" }));
     s.appendChild(svg("text", { x: T / 2, y: 22, "class": "pole", "text-anchor": "middle" }, "Conservateur"));
     s.appendChild(svg("text", { x: T / 2, y: T - 10, "class": "pole", "text-anchor": "middle" }, "Progressiste"));
-    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(20 " + T / 2 + ") rotate(-90)" }, "Gauche (économie)"));
-    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(" + (T - 20) + " " + T / 2 + ") rotate(90)" }, "Droite (économie)"));
+    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(20 " + T / 2 + ") rotate(-90)" }, "Plus d'État"));
+    s.appendChild(svg("text", { x: 0, y: 0, "class": "pole", "text-anchor": "middle", transform: "translate(" + (T - 20) + " " + T / 2 + ") rotate(90)" }, "Plus de marché"));
 
     // Regroupe les candidats placés au même endroit (moins de 7 px d'écart).
     var places = m.candidats.filter(function (c) { return c.place; });
@@ -692,7 +709,7 @@
       return { nom: c.candidat.nom, x: c.x, y: c.y, nx: c.nx, ny: c.ny, place: c.place };
     }));
     var tab = el("table", { "class": "tableau" }, [
-      el("thead", null, [el("tr", null, ["", "Économie (−1 gauche, +1 droite)", "Société (−1 progressiste, +1 conservateur)", "Sujets connus"].map(function (h) { return el("th", { text: h, scope: "col" }); }))]),
+      el("thead", null, [el("tr", null, ["", "Économie (−1 plus d'État, +1 plus de marché)", "Société (−1 progressiste, +1 conservateur)", "Sujets connus"].map(function (h) { return el("th", { text: h, scope: "col" }); }))]),
       el("tbody", null, lignes.map(function (l) {
         return el("tr", { "class": l.place ? null : "non-place" }, [
           el("th", { scope: "row", text: l.nom }),

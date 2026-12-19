@@ -428,12 +428,12 @@ window.AVOTE_DATA = {
    "id": "sol",
    "theme": "immigration",
    "titre": "Accès à la nationalité",
-   "aide": "Aujourd'hui, un enfant né en France de parents étrangers peut devenir français à sa majorité, sous conditions de résidence.",
+   "aide": "Aujourd'hui, un enfant né en France de parents étrangers devient français à sa majorité s'il y a grandi, et peut le devenir avant, dès 13 ans, par une démarche volontaire.",
    "a": "Être né et avoir grandi en France devrait continuer de permettre de devenir français.",
    "b": "Être né en France ne devrait plus suffire pour devenir français (fin du droit du sol).",
    "axe": "soc",
    "sens": 1,
-   "contexte": "Un enfant né en France de parents étrangers devient français à sa majorité s'il y réside et y a vécu au moins cinq ans depuis ses 11 ans ; il peut le demander dès 13 ans. Le droit du sol a été restreint à Mayotte. Le supprimer partout supposerait de modifier la loi, voire la Constitution selon certains juristes.",
+   "contexte": "Un enfant né en France de parents étrangers devient automatiquement français à 18 ans s'il réside en France et y a vécu au moins cinq ans depuis ses 11 ans. Il peut aussi le devenir avant sa majorité, par une démarche volontaire : dès 16 ans de lui-même, ou dès 13 ans à la demande de ses parents et avec son accord s'il vit en France depuis au moins cinq ans à partir de ses 8 ans. L'enfant né en France d'un parent lui-même né en France est français dès la naissance (double droit du sol). Le droit du sol a été restreint à Mayotte en 2018, puis de nouveau en 2025. Le supprimer partout supposerait de modifier la loi, voire la Constitution selon certains juristes.",
    "arguments": {
     "a": "Le droit du sol fait de l'enfance et de la scolarité en France le socle de la nationalité ; le supprimer créerait des jeunes étrangers dans leur propre pays.",
     "b": "La nationalité devrait reposer sur la filiation ou sur une démarche volontaire, plutôt que sur le seul fait d'être né et d'avoir vécu en France."

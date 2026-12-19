@@ -31,10 +31,10 @@ Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutr
 - **54 sujets en 11 thèmes** : travail et retraites, impôts, industrie, logement et énergie, santé et éducation, immigration, sécurité et justice, société, Europe et défense, environnement, institutions.
 - **« Comprendre le sujet »** sous chaque question : la situation actuelle (loi en vigueur, chiffres publics) et l'argument principal de chaque camp, en phrases de longueur comparable.
 - **Échelle en cinq points** entre les propositions A et B ; on peut passer un sujet.
-- **Pondération** : chaque sujet peut être secondaire, normal, important ou « ligne rouge » ; chaque thème peut être ignoré, secondaire, normal ou prioritaire.
+- **Pondération** : pour chaque sujet, on indique d'abord son importance (secondaire, normal, important ou « ligne rouge », sans choix présélectionné), puis on choisit entre A et B ; chaque thème peut être ignoré, secondaire, normal ou prioritaire.
 - **Résultats détaillés** : score, fourchette, couverture et fiabilité pour chaque candidat ; accord thème par thème et sujet par sujet, avec le lien vers la source de chaque position.
 - **Test de robustesse** : probabilité que chaque candidat soit le plus proche, et vérification avec deux autres méthodes de calcul.
-- **Carte politique** sur deux axes : économie (gauche–droite) et société (progressiste–conservateur).
+- **Carte politique** sur deux axes : économie (plus d'État – plus de marché) et société (progressiste–conservateur).
 - **Utilisable au clavier** (touches 1 à 5, flèches) et pensé pour les lecteurs d'écran ; adapté au mobile ; thème sombre automatique.
 - **Sans serveur ni dépendance** : HTML, CSS et JavaScript, rien à installer pour l'utiliser.
 
@@ -142,6 +142,7 @@ Une position n'est marquée « sourcée » que si elle s'appuie sur une source p
 
 - Les programmes évoluent jusqu'au scrutin, et plusieurs n'étaient pas encore publiés en entier à la date du relevé.
 - Résumer un programme en 54 sujets simplifie forcément ; le choix des sujets influe sur le résultat.
+- Les questions et les thèmes s'appuient uniquement sur les programmes des candidats : ils ne prennent pas en compte les solutions alternatives qui pourraient être proposées par ailleurs (associations, chercheurs, citoyens…).
 - Certaines positions sont déduites de la ligne d'un parti ; elles sont signalées et peuvent être exclues du calcul.
 - Une erreur de relevé reste possible : chaque position renvoie à sa source pour qu'on puisse la vérifier.
 

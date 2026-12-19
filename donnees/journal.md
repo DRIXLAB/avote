@@ -2,6 +2,13 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 19 décembre 2026 — Importance d'abord, carte sans gauche ni droite, droit du sol
+
+- **Questionnaire** : l'importance du sujet (secondaire, normal, important, ligne rouge) se choisit en premier, au-dessus des propositions A et B, et n'est plus présélectionnée. Une consigne en deux étapes guide la réponse ; un choix entre A et B sans importance est refusé avec un rappel. Raccourcis clavier S, N, I, L pour l'importance. Les étapes de l'accueil suivent ce nouvel ordre.
+- **Carte** : les pôles de l'axe horizontal deviennent « Plus d'État » et « Plus de marché » (au lieu de « Gauche » et « Droite ») ; textes de la carte, de la Méthode, du tableau et du README alignés.
+- **Question « Accès à la nationalité » (sol)** : l'aide et le contexte précisent qu'un mineur né en France de parents étrangers peut devenir français avant sa majorité (dès 16 ans de lui-même, dès 13 ans à la demande de ses parents avec cinq ans de résidence depuis ses 8 ans, art. 21-11 du Code civil), et mentionnent le double droit du sol et les restrictions à Mayotte (2018, 2025). Propositions et positions inchangées.
+- **Mention** : questions et thèmes s'appuient sur les programmes des candidats et ne prennent pas en compte les solutions alternatives proposées par ailleurs (accueil, Méthode, avertissement des résultats, Limites, README).
+
 ## 18 décembre 2026 — Mise à jour hebdomadaire
 
 - **Liste des candidats** : inchangée, 35 candidats (aucune déclaration ni aucun retrait nouveau trouvé).

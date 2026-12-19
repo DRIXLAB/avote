@@ -16,7 +16,7 @@
  *    de Monte-Carlo qui donne la probabilité, compte tenu de ce qu'on ignore, que chaque candidat soit le plus proche ;
  *  - analyse de sensibilité : le résultat est recalculé avec deux autres méthodes reconnues
  *    (distance euclidienne, modèle directionnel) pour vérifier qu'il ne dépend pas du choix de la formule ;
- *  - carte politique à deux axes (gauche–droite économique, progressiste–conservateur), comme Kieskompas ou la
+ *  - carte politique à deux axes (rôle de l'État dans l'économie, progressiste–conservateur), comme Kieskompas ou la
  *    smartmap : elle n'utilise pas les pondérations et ne sert pas au score.
  */
 (function (root) {
@@ -304,7 +304,7 @@
   }
 
   /**
-   * Positions sur deux axes : x = économie (-1 gauche, +1 droite), y = société (-1 progressiste, +1 conservateur).
+   * Positions sur deux axes : x = économie (-1 plus d'État, +1 plus de marché), y = société (-1 progressiste, +1 conservateur).
    * Les pondérations ne s'appliquent pas, comme dans les cartes de smartvote ou de Kieskompas.
    */
   function carte(data, reponses, options) {

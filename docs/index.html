@@ -73,12 +73,13 @@
 
       <div class="bande">
         <ol class="etapes">
-          <li><strong>Choisissez</strong> entre deux propositions, sujet par sujet. Aucune ne cite de candidat.</li>
-          <li><strong>Pondérez</strong> : sujet secondaire, important ou ligne rouge, et poids de chaque thème.</li>
+          <li><strong>Pondérez</strong> d'abord chaque sujet : secondaire, normal, important ou ligne rouge.</li>
+          <li><strong>Choisissez</strong> ensuite entre deux propositions, A ou B. Aucune ne cite de candidat.</li>
           <li><strong>Découvrez</strong> le classement, sa fiabilité, votre place sur la carte politique et le détail sujet par sujet.</li>
         </ol>
         <h2 class="titre-section"><span data-nb-themes>11</span> grands thèmes</h2>
         <ul class="themes-liste" id="themes-accueil"></ul>
+        <p class="note-programmes">Questions et thèmes s'appuient sur les programmes des candidats. Ils ne prennent pas en compte les solutions alternatives qui pourraient être proposées par ailleurs.</p>
 
         <section class="confidentialite" id="confidentialite" aria-labelledby="conf-titre">
           <h2 id="conf-titre"><svg class="cadenas grand" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Vos réponses vous appartiennent</h2>
@@ -111,22 +112,24 @@
           </div>
           <p class="contexte-note">Faits et chiffres à la date du relevé ; les arguments résument ce que mettent en avant les défenseurs de chaque proposition. Ce ne sont pas des avis d'A voté. Voir la page Méthode.</p>
         </details>
-        <div class="propositions">
-          <div class="proposition gauche"><span class="lettre">A</span><p id="q-gauche"></p></div>
-          <div class="proposition droite"><span class="lettre">B</span><p id="q-droite"></p></div>
-        </div>
-        <div class="echelle-bloc">
-          <div class="echelle" role="radiogroup" aria-label="Votre position" id="q-echelle"></div>
-          <div class="echelle-legende"><span>Plutôt A</span><span>Entre les deux</span><span>Plutôt B</span></div>
-        </div>
-        <div class="poids-bloc">
-          <span class="poids-titre" id="poids-titre">Pour moi, ce sujet est</span>
+        <div class="poids-bloc" id="poids-bloc">
+          <p class="etape-q"><span class="num-etape" aria-hidden="true">1</span><span id="poids-titre">D'abord, l'importance de ce sujet pour vous</span></p>
           <div class="poids" role="group" aria-labelledby="poids-titre" id="q-poids">
             <button type="button" aria-pressed="false" data-niveau="secondaire" title="Compte pour moitié">secondaire</button>
             <button type="button" aria-pressed="false" data-niveau="normal" title="Poids normal">normal</button>
             <button type="button" aria-pressed="false" data-niveau="important" title="Compte double">important</button>
             <button type="button" aria-pressed="false" data-niveau="essentiel" title="Compte triple ; un candidat de l'avis opposé est signalé">ligne rouge</button>
           </div>
+        </div>
+        <p class="etape-q"><span class="num-etape" aria-hidden="true">2</span><span id="choix-titre">Puis votre choix entre A et B</span></p>
+        <div class="propositions">
+          <div class="proposition gauche"><span class="lettre">A</span><p id="q-gauche"></p></div>
+          <div class="proposition droite"><span class="lettre">B</span><p id="q-droite"></p></div>
+        </div>
+        <div class="echelle-bloc">
+          <div class="echelle" role="radiogroup" aria-labelledby="choix-titre" aria-describedby="echelle-consigne" id="q-echelle"></div>
+          <div class="echelle-legende"><span>Plutôt A</span><span>Entre les deux</span><span>Plutôt B</span></div>
+          <p class="echelle-consigne" id="echelle-consigne" role="status" aria-live="polite"></p>
         </div>
         <div class="q-actions">
           <button class="btn fantome" id="btn-precedent">← Retour</button>
@@ -136,7 +139,7 @@
       <div class="sous-question">
         <button class="btn clair" id="btn-resultats-direct" hidden>Voir mes résultats maintenant</button>
         <p class="astuce-privee"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Vos réponses restent sur cet appareil et ne sont envoyées nulle part.</p>
-        <p class="astuce">Clavier : touches 1 à 5 pour répondre, flèche gauche pour revenir (dans l'échelle, les flèches déplacent la sélection).</p>
+        <p class="astuce">Clavier : S, N, I ou L pour l'importance (secondaire, normal, important, ligne rouge), puis touches 1 à 5 pour répondre, flèche gauche pour revenir (dans l'échelle, les flèches déplacent la sélection).</p>
       </div>
     </section>
 
@@ -154,7 +157,7 @@
           <svg class="picto grand" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".4" class="point"/></svg>
           <div>
             <p><strong>Ce classement est une aide à la réflexion, en aucun cas une consigne de vote.</strong></p>
-            <p>Il ne mesure qu'une proximité d'idées sur <span data-nb-questions></span> sujets choisis pour distinguer les candidats. Il ne tient compte ni de la personnalité, ni de l'expérience, ni de la crédibilité ou du chiffrage des propositions, ni de ce qui compte d'autre pour vous. Les positions résument des programmes parfois incomplets. Avant de choisir, lisez les programmes : chaque fiche renvoie vers ses sources.</p>
+            <p>Il ne mesure qu'une proximité d'idées sur <span data-nb-questions></span> sujets choisis pour distinguer les candidats. Il ne tient compte ni de la personnalité, ni de l'expérience, ni de la crédibilité ou du chiffrage des propositions, ni de ce qui compte d'autre pour vous. Les positions résument des programmes parfois incomplets, et les sujets se limitent à ce que proposent les candidats, sans les solutions alternatives proposées par ailleurs. Avant de choisir, lisez les programmes : chaque fiche renvoie vers ses sources.</p>
           </div>
         </div>
         <p class="mention-privee"><svg class="cadenas" viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg><span>Ce résultat a été calculé sur votre appareil. Personne d'autre ne le voit.</span></p>
@@ -199,7 +202,7 @@
         </div>
         <section class="bloc-carte" aria-labelledby="carte-titre">
           <h2 class="titre-section" id="carte-titre">Votre place sur la carte politique</h2>
-          <p class="note">Chaque point est la moyenne des positions sur deux groupes de sujets : l'économie (salaires, impôts, dépenses publiques, rôle de l'État) à l'horizontale, la société (immigration, justice, mœurs, environnement) à la verticale. Les deux axes sont indépendants : « gauche » et « droite » ne portent ici que sur l'économie, si bien qu'un candidat peut être à gauche sur l'économie et conservateur sur la société. La carte ne tient pas compte de vos pondérations et ne sert pas au score. <a href="#methode">Sujets de chaque axe</a></p>
+          <p class="note">Chaque point est la moyenne des positions sur deux groupes de sujets : l'économie (salaires, impôts, dépenses publiques, rôle de l'État) à l'horizontale, la société (immigration, justice, mœurs, environnement) à la verticale. Les deux axes sont indépendants : un candidat peut défendre plus d'État dans l'économie tout en étant conservateur sur la société, ou l'inverse. La carte ne tient pas compte de vos pondérations et ne sert pas au score. <a href="#methode">Sujets de chaque axe</a></p>
           <div class="carte" id="carte"></div>
           <p class="note" id="carte-absents"></p>
           <details class="tableau-carte">
@@ -218,6 +221,8 @@
           <svg class="picto grand" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.2v4"/><circle cx="8" cy="4.9" r=".4" class="point"/></svg>
           <div><p><strong>A voté est une aide à la réflexion, en aucun cas une consigne de vote.</strong> Il compare vos réponses aux positions des candidats sur une sélection de sujets, ce qui simplifie forcément. Le choix vous appartient&nbsp;: aucun score ne remplace la lecture des programmes.</p></div>
         </div>
+        <h2>Des questions tirées des programmes</h2>
+        <p>Les questions et les thèmes s'appuient uniquement sur les programmes des candidats : ils ne prennent pas en compte les solutions alternatives qui pourraient être proposées par ailleurs (associations, chercheurs, citoyens…). Un sujet entre dans le questionnaire quand il figure dans les programmes et qu'il distingue les candidats ; les deux propositions opposées reprennent des options défendues dans la campagne.</p>
         <h2>Des questions aussi neutres que possible</h2>
         <p>Chaque sujet oppose deux propositions écrites de la même manière, chacune avec sa justification. Aucune ne reprend le nom d'un candidat, d'un parti ou d'une mesure emblématique. Le côté où s'affiche chaque proposition est tiré au sort pour chaque personne, pour qu'aucun camp ne soit toujours à gauche ou à droite de l'écran.</p>
         <h2>Le contexte de chaque question</h2>
@@ -237,7 +242,7 @@
         <p>L'accord vaut 100 % si vous êtes au même point de l'échelle que le candidat, 75 % à un cran d'écart, et ainsi de suite jusqu'à 0 % aux deux extrémités opposées. C'est la distance dite « city-block ». Des chercheurs de l'ETH Zurich ont comparé sept façons de mesurer la proximité sur les données de smartvote : celle-ci résiste mieux aux manipulations que la distance euclidienne, sans être moins précise (<a href="https://www.ijcai.org/proceedings/2025/1063" target="_blank" rel="noopener noreferrer">Berdoz et al., IJCAI 2025</a>).</p>
         <h3>2. Vos priorités</h3>
         <ul>
-          <li>Chaque sujet peut être <strong>secondaire</strong> (compte pour moitié), <strong>normal</strong>, <strong>important</strong> (compte double) ou <strong>ligne rouge</strong> (compte triple).</li>
+          <li>Pour chaque sujet, vous indiquez d'abord son importance, avant de choisir entre A et B : <strong>secondaire</strong> (compte pour moitié), <strong>normal</strong>, <strong>important</strong> (compte double) ou <strong>ligne rouge</strong> (compte triple). Aucune importance n'est présélectionnée.</li>
           <li>Chaque thème peut être ignoré, secondaire, normal ou prioritaire. Par défaut, un thème qui compte beaucoup de sujets pèse davantage. L'option « même poids à chaque thème » corrige cet effet, qui dépend du nombre de questions retenu par les auteurs du questionnaire.</li>
           <li>Les sujets passés ne comptent pas.</li>
         </ul>
@@ -255,7 +260,7 @@
         <h3>6. La carte politique</h3>
         <p>Comme la smartmap de smartvote ou Kieskompas, la carte place chacun sur deux axes, de −1 à +1, en faisant la moyenne des positions sur les sujets de chaque axe :</p>
         <ul>
-          <li><strong>horizontal, économie</strong> (plus d'État et de redistribution à gauche, plus de marché et moins de prélèvements à droite) : <span id="axe-eco"></span> ;</li>
+          <li><strong>horizontal, économie</strong> (plus d'État et de redistribution d'un côté, plus de marché et moins de prélèvements de l'autre) : <span id="axe-eco"></span> ;</li>
           <li><strong>vertical, société</strong> (ouverture et libertés en bas, ordre, frontières et traditions en haut) : <span id="axe-soc"></span>.</li>
         </ul>
         <p>Les autres sujets (Europe, défense, énergie, institutions…) ne séparent pas les candidats selon ces deux axes et n'y figurent pas. Un candidat n'est placé que si sa position est connue sur au moins 40 % des sujets de chaque axe. Deux dimensions résument forcément : la carte aide à se repérer, le score reste la mesure de référence.</p>
@@ -266,6 +271,7 @@
           <li>Les programmes évoluent jusqu'au scrutin, et plusieurs n'étaient pas encore publiés en entier.</li>
           <li>Résumer un programme en <span data-nb-questions></span> sujets simplifie forcément. Ce résultat est une aide à la réflexion, pas une consigne de vote.</li>
           <li>Le choix des sujets influe sur le résultat. Ils ont été retenus parce qu'ils distinguent les candidats, en couvrant tous les grands thèmes de la campagne.</li>
+          <li>Questions et thèmes s'appuient sur les programmes des candidats : les solutions alternatives qui pourraient être proposées par ailleurs n'y figurent pas.</li>
           <li>La liste officielle des candidats sera publiée par le Conseil constitutionnel après la clôture des parrainages, le 12 mars 2027.</li>
         </ul>
         <h2>Confidentialité</h2>

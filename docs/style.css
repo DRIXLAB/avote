@@ -129,7 +129,7 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .argument .lettre { width: 1.3rem; height: 1.3rem; border-radius: 50%; display: inline-grid; place-items: center; font-size: .75rem; font-weight: 700; color: var(--sur-bleu); background: var(--a); }
 .argument.droite .lettre { background: var(--b); }
 .contexte-note { color: var(--doux); font-size: .84rem; }
-.propositions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin: 1.75rem 0 1.75rem; }
+.propositions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin: .9rem 0 1.75rem; }
 .proposition { border-radius: var(--rayon); padding: 1rem 1.15rem 1rem 3.2rem; position: relative; font-size: 1.08rem; background: var(--fond); border: 1px solid var(--bord); transition: border-color .15s, background .15s; }
 .proposition p { margin: 0; }
 .proposition .lettre { position: absolute; left: 1rem; top: 1.05rem; width: 1.55rem; height: 1.55rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: .85rem; color: var(--sur-bleu); }
@@ -151,8 +151,18 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .point[aria-checked="true"].t2 { background: var(--neutre); }
 .point[aria-checked="true"]::after { content: ""; width: 30%; height: 30%; border-radius: 50%; background: var(--fond); }
 .echelle-legende { display: flex; justify-content: space-between; max-width: 520px; margin: .55rem auto 0; font-size: .88rem; color: var(--doux); }
-.poids-bloc { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .5rem .75rem; margin-top: 1.75rem; }
-.poids-titre { font-size: .92rem; color: var(--doux); }
+.poids-bloc { display: flex; flex-direction: column; align-items: center; gap: .55rem; margin-top: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--bord); }
+.note-programmes { margin: .9rem 0 0; font-size: .92rem; color: var(--doux); }
+.etape-q { display: flex; align-items: center; justify-content: center; gap: .5rem; margin: 0; font-size: .95rem; font-weight: 600; color: var(--encre); text-align: center; }
+.poids-bloc + .etape-q { margin-top: 1.25rem; }
+.num-etape { display: inline-grid; place-items: center; flex: none; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--bleu-pale); color: var(--bleu); font-size: .85rem; font-weight: 700; }
+.poids-bloc.a-choisir .poids button { border-color: var(--bleu-voile); color: var(--encre); }
+.poids-bloc.a-choisir .poids button:hover { background: var(--bleu-pale); }
+.poids-bloc.rappel { animation: rappel .6s ease-in-out 2; }
+@keyframes rappel { 50% { transform: translateX(4px); } }
+.echelle.en-attente .point { opacity: .45; }
+.echelle-consigne { min-height: 1.3em; margin: .6rem 0 0; text-align: center; font-size: .9rem; color: var(--doux); }
+.echelle-consigne:empty { display: none; }
 .poids { display: inline-flex; flex-wrap: wrap; gap: 4px; }
 .poids button { border: 1px solid var(--bord); border-radius: 999px; background: var(--fond); color: var(--doux); font-size: .9rem; font-weight: 600; padding: .35rem .9rem; cursor: pointer; min-height: 38px; }
 .poids button:hover { color: var(--encre); border-color: var(--neutre); }
