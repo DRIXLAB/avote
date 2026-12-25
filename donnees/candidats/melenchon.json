@@ -3,7 +3,7 @@
   "nom": "Jean-Luc Mélenchon",
   "parti": "La France insoumise, avec Les Écologistes",
   "site": "https://melenchon2027.fr/",
-  "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir. Accord de coalition : 100 % renouvelables en 2060, révision des traités européens, soutien à l'Ukraine, y compris militaire, tant que dure la guerre.",
+  "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s et L'Après (17 décembre 2026). « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir. Accord de coalition : 100 % renouvelables en 2060, révision des traités européens, soutien à l'Ukraine, y compris militaire, tant que dure la guerre.",
   "positions": {
     "smic": {
       "valeur": 2,
@@ -351,5 +351,5 @@
       "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-18"
+  "miseAJour": "2026-12-25"
 }

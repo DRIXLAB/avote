@@ -3,7 +3,7 @@
  * Pour mettre à jour une position, une question ou un candidat, voir donnees/LISEZMOI.md.
  */
 window.AVOTE_DATA = {
- "miseAJour": "18 décembre 2026",
+ "miseAJour": "25 décembre 2026",
  "themes": [
   {
    "id": "travail",
@@ -1403,9 +1403,11 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     },
     "enr": {
+     "statut": "sourcee",
      "valeur": 1,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+     "note": "Plan Messmer II : priorité aux 14 EPR2, mais « l'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » (relevé le 25/12/2026).",
+     "date": "2026-12-23"
     },
     "taxeco": {
      "valeur": 0,
@@ -1468,7 +1470,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-18"
+   "miseAJour": "2026-12-25"
   },
   {
    "id": "batho",
@@ -2442,7 +2444,7 @@ window.AVOTE_DATA = {
    "nom": "Raphaël Glucksmann",
    "parti": "Place publique (investi par PS, Place publique et GRS)",
    "site": "https://glucks2027.fr/",
-   "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Retour de l'âge légal de départ à 62 ans, SMIC à 1 690 € net (projet du PS). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes.",
+   "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Retour de l'âge légal de départ à 62 ans, SMIC à 1 690 € net (projet du PS). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes. Soutien de Bernard Cazeneuve le 18 décembre 2026.",
    "positions": {
     "smic": {
      "valeur": 2,
@@ -2757,7 +2759,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2026-12-25"
   },
   {
    "id": "kazib",
@@ -3558,9 +3560,11 @@ window.AVOTE_DATA = {
      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "fonct": {
+     "statut": "sourcee",
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
+     "note": "« Nous réduirons la masse salariale en ne remplaçant plus l'ensemble des cinq cent mille départs annuels » ; environ 400 000 à 450 000 agents publics de moins sur le quinquennat (BFMTV, 22/11/2026, relevé le 25/12/2026).",
+     "date": "2026-12-25"
     },
     "impent": {
      "valeur": 2,
@@ -3775,9 +3779,16 @@ window.AVOTE_DATA = {
      "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
      "note": "Questions-réponses : il « fallait garder l'essentiel de l'accord du Mercosur », en sortant l'élevage de l'accord ; se dit libéral et réclame des clauses miroirs plutôt que des barrières. (relevé le 17/12/2026).",
      "date": "2026-12-17"
+    },
+    "taxener": {
+     "statut": "sourcee",
+     "valeur": 1,
+     "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
+     "note": "Suspension pendant six mois de l'obligation CEE sur les carburants (« une baisse immédiate de 17 centimes par litre ») et baisse « flash » des surtaxes, en liant toute baisse durable des taxes à celle des dépenses publiques (relevé le 25/12/2026).",
+     "date": "2026-12-25"
     }
    },
-   "miseAJour": "2026-12-18"
+   "miseAJour": "2026-12-25"
   },
   {
    "id": "markovic",
@@ -3844,7 +3855,7 @@ window.AVOTE_DATA = {
    "nom": "Jean-Luc Mélenchon",
    "parti": "La France insoumise, avec Les Écologistes",
    "site": "https://melenchon2027.fr/",
-   "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s. « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir. Accord de coalition : 100 % renouvelables en 2060, révision des traités européens, soutien à l'Ukraine, y compris militaire, tant que dure la guerre.",
+   "resume": "Candidat d'une coalition avec Les Écologistes, dont les adhérents ont approuvé l'accord à 67 % le 13 décembre 2026 (retrait de Marine Tondelier ; 95 circonscriptions réservées aux écologistes aux législatives), et soutenu par Génération·s et L'Après (17 décembre 2026). « L'Avenir en commun » : retraite à 60 ans avec 40 annuités, SMIC à 1 700 € net, ISF climatique et taxe Zucman. Assemblée constituante pour une VIe République, proportionnelle intégrale et RIC. Planification écologique et sortie du nucléaire. Sortie du commandement intégré de l'OTAN. Droit à l'aide à mourir. Accord de coalition : 100 % renouvelables en 2060, révision des traités européens, soutien à l'Ukraine, y compris militaire, tant que dure la guerre.",
    "positions": {
     "smic": {
      "valeur": 2,
@@ -4192,7 +4203,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-18"
+   "miseAJour": "2026-12-25"
   },
   {
    "id": "mikolajczak",

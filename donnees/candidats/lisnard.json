@@ -58,9 +58,11 @@
       "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
     },
     "fonct": {
+      "statut": "sourcee",
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/",
+      "note": "« Nous réduirons la masse salariale en ne remplaçant plus l'ensemble des cinq cent mille départs annuels » ; environ 400 000 à 450 000 agents publics de moins sur le quinquennat (BFMTV, 22/11/2026, relevé le 25/12/2026).",
+      "date": "2026-12-25"
     },
     "impent": {
       "valeur": 2,
@@ -275,7 +277,14 @@
       "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-defend-les-agriculteurs/",
       "note": "Questions-réponses : il « fallait garder l'essentiel de l'accord du Mercosur », en sortant l'élevage de l'accord ; se dit libéral et réclame des clauses miroirs plutôt que des barrières. (relevé le 17/12/2026).",
       "date": "2026-12-17"
+    },
+    "taxener": {
+      "statut": "sourcee",
+      "valeur": 1,
+      "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
+      "note": "Suspension pendant six mois de l'obligation CEE sur les carburants (« une baisse immédiate de 17 centimes par litre ») et baisse « flash » des surtaxes, en liant toute baisse durable des taxes à celle des dépenses publiques (relevé le 25/12/2026).",
+      "date": "2026-12-25"
     }
   },
-  "miseAJour": "2026-12-18"
+  "miseAJour": "2026-12-25"
 }

@@ -1,6 +1,6 @@
 # Synthèse des thèmes de campagne — présidentielle 2027
 
-Recherche arrêtée le **18 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
+Recherche arrêtée le **25 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
 
 ## Méthode et limites
 
@@ -103,6 +103,16 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - **Correction des sources de Nathalie Arthaud.** votons-2027.fr attribuait dix mesures au dépliant de campagne de novembre 2026. À la lecture du dépliant, seule l'opposition au réarmement y figure ; l'expropriation des capitalistes est sur nathalie-arthaud.info. Les huit autres (régularisation, cannabis, fin de vie, fiscalité…) sont des citations réelles mais sans source primaire 2027 retrouvée : elles passent en « déduites ».
 - **Toujours inaccessibles** : la page « projet 2027 » des Écologistes (vérification anti-robot, non contournée), le programme de Place publique (chargé en JavaScript), delphinebatho.fr et generationecologie.fr (refus du site), becht2027.fr (indisponible).
 - **Contexte des questions.** Chaque question a désormais un texte « Comprendre le sujet » : la situation actuelle (loi en vigueur, chiffres publics arrondis, réformes récentes) et, pour chaque proposition, l'argument principal de ses défenseurs, en une phrase de longueur comparable. Ces textes sont dans `donnees/questions.json` (champs `contexte` et `arguments`).
+
+### Dixième passe : mise à jour hebdomadaire (25 décembre 2026)
+
+- **Liste des candidats** : inchangée (35), identique aux candidatures déclarées recensées par [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/). Soutiens : Bernard Cazeneuve pour Raphaël Glucksmann (18 décembre), L'Après pour Jean-Luc Mélenchon (17 décembre). Hémicycle signale que les dates du scrutin (18 avril et 2 mai 2027) pourraient être avancées d'une semaine.
+- **Sites** : revue des pages publiées ou modifiées depuis le 18 décembre sur 37 sites. Peu de mesures nouvelles pendant la trêve des fêtes : la plupart des publications sont des comptes rendus de déplacements et des entretiens.
+- **Gabriel Attal** : le [plan Messmer II](https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal) (23 décembre) ajoute aux 14 EPR2 l'accélération de « l'hydraulique, le solaire, l'éolien » : position sur l'éolien et le solaire désormais sourcée. Son [projet retraites](https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel) (24 décembre) confirme la suppression de l'âge légal et le pilier de capitalisation.
+- **David Lisnard** : pages « questions » de Nouvelle Énergie, avec citations datées : [non-remplacement des départs de fonctionnaires](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/) (400 000 à 450 000 agents de moins) et [suspension des CEE sur les carburants](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/).
+- **Questions et thèmes** : inchangés (54 questions, 11 thèmes).
+- **Inaccessibles** : delphinebatho.fr et poligraph.fr (erreur 429, non contournée), franceinfo.fr (refusé par le réseau de l'environnement).
+- Bilan : 816 positions dont 561 sourcées (contre 815 et 558).
 
 ### Neuvième passe : mise à jour hebdomadaire (18 décembre 2026)
 

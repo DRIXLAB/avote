@@ -2,6 +2,16 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 25 décembre 2026 — Mise à jour hebdomadaire
+
+- **Liste des candidats** : inchangée, 35 candidats. Les 35 candidatures déclarées recensées par Hémicycle sont celles de l'outil ; aucun retrait nouveau. Soutiens notés : Bernard Cazeneuve pour Raphaël Glucksmann (18 décembre), L'Après pour Jean-Luc Mélenchon (17 décembre).
+- **Sites** : 37 sites de campagne et de partis passés en revue (pages publiées ou modifiées depuis le 18 décembre).
+- **Positions** : 3 ajoutées ou précisées, toutes sourcées.
+  - Attal : éolien et solaire (1, déduite → sourcée, plan Messmer II du 23 décembre).
+  - Lisnard : agents publics (2, déduite → sourcée, non-remplacement des départs) et taxes sur l'énergie (1, ajoutée : suspension des CEE sur les carburants).
+- **Questions et thèmes** : inchangés. 816 positions, dont 561 sourcées.
+- **Inaccessibles** : delphinebatho.fr (erreur 429, non contournée), poligraph.fr (429), franceinfo.fr (refusé par le réseau de l'environnement).
+
 ## 19 décembre 2026 — Importance d'abord, carte sans gauche ni droite, droit du sol
 
 - **Questionnaire** : l'importance du sujet (secondaire, normal, important, ligne rouge) se choisit en premier, au-dessus des propositions A et B, et n'est plus présélectionnée. Une consigne en deux étapes guide la réponse ; un choix entre A et B sans importance est refusé avec un rappel. Raccourcis clavier S, N, I, L pour l'importance. Les étapes de l'accueil suivent ce nouvel ordre.

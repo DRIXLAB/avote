@@ -249,9 +249,11 @@
       "date": "2026-12-13"
     },
     "enr": {
+      "statut": "sourcee",
       "valeur": 1,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "source": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+      "note": "Plan Messmer II : priorité aux 14 EPR2, mais « l'hydraulique, le solaire, l'éolien, les gaz renouvelables et la géoénergie doivent accélérer aussi » (relevé le 25/12/2026).",
+      "date": "2026-12-23"
     },
     "taxeco": {
       "valeur": 0,
@@ -314,5 +316,5 @@
       "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-18"
+  "miseAJour": "2026-12-25"
 }
