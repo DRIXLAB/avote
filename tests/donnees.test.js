@@ -10,6 +10,12 @@ const publie = fs.readFileSync(path.join(__dirname, "../docs/data.js"), "utf8");
 assert.strictEqual(publie, generer(D), "docs/data.js n'est pas à jour : lancez node scripts/construire.js");
 const Score = require("../docs/score.js");
 
+// Sécurité : tous les liens publiés sont des adresses https (jamais javascript:, data:…).
+D.candidats.forEach(c => {
+  const liens = [c.site].concat(Object.values(c.positions).map(x => x.source)).filter(Boolean);
+  liens.forEach(u => assert.ok(/^https:\/\/[^\s"<>]+$/.test(u), c.id + " : lien non https « " + u + " »"));
+});
+
 // 2. Neutralité : aucune question ne cite un candidat, un parti ou une mesure emblématique.
 const interdits = ["zucman", "frexit", "vie république", "vie republique", "priorité nationale", "préférence nationale",
   "remigration", "avenir en commun", "insoumis", "rassemblement national", "reconquête", "renaissance", "horizons",

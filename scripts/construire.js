@@ -78,7 +78,7 @@ function charger() {
     const ou = "candidats/" + f;
     if (c.id + ".json" !== f) err(ou + " : l'id « " + c.id + " » ne correspond pas au nom du fichier");
     ["nom", "parti", "resume", "miseAJour"].forEach((k) => { if (!c[k]) err(ou + " : champ « " + k + " » manquant"); });
-    if (c.site && !/^https:\/\//.test(c.site)) err(ou + " : le site doit commencer par https://");
+    if (c.site && !/^https:\/\/[^\s"<>]+$/.test(c.site)) err(ou + " : le site doit commencer par https://");
     if (c.miseAJour && !/^\d{4}-\d{2}-\d{2}$/.test(c.miseAJour)) err(ou + " : miseAJour doit être au format AAAA-MM-JJ");
     Object.entries(c.positions || {}).forEach(([q, p]) => {
       const o = ou + ", " + q;
@@ -86,7 +86,7 @@ function charger() {
       if (!VALEURS.includes(p.valeur)) err(o + " : valeur hors échelle (" + p.valeur + "), attendu -2, -1, 0, 1 ou 2");
       if (!STATUTS.includes(p.statut)) err(o + " : statut « " + p.statut + " » invalide, attendu sourcee ou deduite");
       if (p.statut === "sourcee" && !p.source && !p.note) err(o + " : une position sourcée doit avoir une source ou une note");
-      if (p.source && !/^https?:\/\//.test(p.source)) err(o + " : source invalide « " + p.source + " »");
+      if (p.source && !/^https:\/\/[^\s"<>]+$/.test(p.source)) err(o + " : source invalide « " + p.source + " » (adresse https:// attendue)");
       if (p.date && !/^\d{4}-\d{2}-\d{2}$/.test(p.date)) err(o + " : date au format AAAA-MM-JJ attendue");
       Object.keys(p).forEach((k) => {
         if (!["valeur", "statut", "source", "note", "date"].includes(k)) err(o + " : champ inconnu « " + k + " »");

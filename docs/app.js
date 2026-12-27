@@ -86,6 +86,9 @@
   function textesAffiches(q) { return etat.inverse[q.id] ? [q.b, q.a] : [q.a, q.b]; }
 
   // ---------- Utilitaires DOM ----------
+  // Seuls les liens https sont rendus cliquables : une adresse inattendue dans data.js
+  // (javascript:, data:…) ne doit jamais devenir un lien, même si la vérification n'a pas tourné.
+  function lienSur(url) { return typeof url === "string" && /^https:\/\/[^\s"<>]+$/.test(url) ? url : null; }
   function el(tag, attrs, enfants) {
     var n = document.createElement(tag);
     if (attrs) Object.keys(attrs).forEach(function (k) {
@@ -566,7 +569,7 @@
         precision = el("small", null, [
           d.ligneRouge ? el("span", { "class": "alerte-rouge", text: "Ligne rouge franchie. " }) : null,
           d.deduit ? "Position déduite. " : (d.note ? d.note + " " : ""),
-          d.source ? el("a", { href: d.source, target: "_blank", rel: "noopener noreferrer", text: "Source ↗" }) : null
+          lienSur(d.source) ? el("a", { href: lienSur(d.source), target: "_blank", rel: "noopener noreferrer", text: "Source ↗" }) : null
         ]);
       }
       return el("li", { "class": "sujet-ligne" + (d.ligneRouge ? " rouge" : ""), title: info }, [
@@ -575,7 +578,7 @@
       ]);
     })));
     conteneur.appendChild(el("p", { "class": "lien-site" }, [
-      c.site ? el("a", { href: c.site, target: "_blank", rel: "noopener noreferrer", text: "Site de campagne " + de(c.nom) + " ↗" }) : "Pas de site de campagne trouvé",
+      lienSur(c.site) ? el("a", { href: lienSur(c.site), target: "_blank", rel: "noopener noreferrer", text: "Site de campagne " + de(c.nom) + " ↗" }) : "Pas de site de campagne trouvé",
       " · positions mises à jour le " + c.miseAJour.split("-").reverse().join("/")
     ]));
   }
