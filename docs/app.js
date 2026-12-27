@@ -232,17 +232,15 @@
     document.querySelectorAll("#q-poids button").forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-niveau") === niveau ? "true" : "false");
     });
-    $("poids-bloc").classList.toggle("a-choisir", !niveau);
-    $("poids-bloc").classList.remove("rappel");
-    $("q-echelle").classList.toggle("en-attente", !niveau);
+    $("carte-question").classList.toggle("sans-niveau", !niveau);
+    $("poids-bloc").classList.remove("secoue");
     $("echelle-consigne").textContent = "";
   }
   function rappelerNiveau() {
     var bloc = $("poids-bloc");
-    bloc.classList.remove("rappel"); void bloc.offsetWidth; bloc.classList.add("rappel");
+    bloc.classList.remove("secoue"); void bloc.offsetWidth; bloc.classList.add("secoue");
     $("echelle-consigne").textContent = "Choisissez d'abord l'importance de ce sujet pour vous (étape 1).";
-    var premier = bloc.querySelector("button");
-    if (premier) premier.focus();
+    bloc.querySelector("button").focus();
   }
 
   // Après une réponse, courte pause avant la question suivante. Toute autre action pendant la pause
@@ -306,8 +304,8 @@
     var n = parseInt(e.key, 10);
     var points = Array.prototype.slice.call(document.querySelectorAll("#q-echelle .point"));
     var i = points.indexOf(document.activeElement);
-    var raccourci = { s: "secondaire", n: "normal", i: "important", l: "essentiel" }[e.key.toLowerCase()];
-    if (raccourci) { e.preventDefault(); choisirNiveau(raccourci); }
+    var raccourci = e.key.length === 1 && document.querySelector("#q-poids [data-touche=\"" + e.key.toLowerCase() + "\"]");
+    if (raccourci) { e.preventDefault(); choisirNiveau(raccourci.getAttribute("data-niveau")); }
     else if (n >= 1 && n <= 5) { e.preventDefault(); repondre(n - 1); }
     else if (i !== -1 && /^Arrow(Left|Right|Up|Down)$/.test(e.key)) {
       // Dans l'échelle (groupe de boutons radio), les flèches déplacent le focus sans répondre ;

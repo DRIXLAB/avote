@@ -95,7 +95,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .bande::before { content: ""; display: block; border-top: 1px solid var(--bord); margin-bottom: 2.5rem; }
 .etapes { list-style: none; padding: 0; margin: 0 0 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 1.5rem 2.5rem; counter-reset: e; }
 .etapes li { counter-increment: e; color: var(--doux); }
-.etapes li::before { content: counter(e); display: grid; place-items: center; width: 1.9rem; height: 1.9rem; border-radius: 50%; background: var(--bleu-pale); color: var(--bleu); font-weight: 700; margin-bottom: .6rem; }
+.etapes li::before, .num-etape { display: grid; place-items: center; border-radius: 50%; background: var(--bleu-pale); color: var(--bleu); font-weight: 700; }
+.etapes li::before { content: counter(e); width: 1.9rem; height: 1.9rem; margin-bottom: .6rem; }
 .etapes strong { color: var(--encre); }
 .titre-section { font-size: 1.35rem; margin: 2.5rem 0 .6rem; }
 .bande .titre-section { margin-top: 0; margin-bottom: .75rem; }
@@ -152,16 +153,15 @@ button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visibl
 .point[aria-checked="true"]::after { content: ""; width: 30%; height: 30%; border-radius: 50%; background: var(--fond); }
 .echelle-legende { display: flex; justify-content: space-between; max-width: 520px; margin: .55rem auto 0; font-size: .88rem; color: var(--doux); }
 .poids-bloc { display: flex; flex-direction: column; align-items: center; gap: .55rem; margin-top: 1.5rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--bord); }
-.note-programmes { margin: .9rem 0 0; font-size: .92rem; color: var(--doux); }
 .etape-q { display: flex; align-items: center; justify-content: center; gap: .5rem; margin: 0; font-size: .95rem; font-weight: 600; color: var(--encre); text-align: center; }
 .poids-bloc + .etape-q { margin-top: 1.25rem; }
-.num-etape { display: inline-grid; place-items: center; flex: none; width: 1.5rem; height: 1.5rem; border-radius: 50%; background: var(--bleu-pale); color: var(--bleu); font-size: .85rem; font-weight: 700; }
-.poids-bloc.a-choisir .poids button { border-color: var(--bleu-voile); color: var(--encre); }
-.poids-bloc.a-choisir .poids button:hover { background: var(--bleu-pale); }
-.poids-bloc.rappel { animation: rappel .6s ease-in-out 2; }
-@keyframes rappel { 50% { transform: translateX(4px); } }
-.echelle.en-attente .point { opacity: .45; }
-.echelle-consigne { min-height: 1.3em; margin: .6rem 0 0; text-align: center; font-size: .9rem; color: var(--doux); }
+.num-etape { flex: none; width: 1.5rem; height: 1.5rem; font-size: .85rem; }
+.sans-niveau .poids button { border-color: var(--bleu-voile); color: var(--encre); }
+.sans-niveau .poids button:hover { background: var(--bleu-pale); }
+.poids-bloc.secoue { animation: secoue .6s ease-in-out 2; }
+@keyframes secoue { 50% { transform: translateX(4px); } }
+.sans-niveau .echelle .point { opacity: .45; }
+.echelle-consigne { margin: .6rem 0 0; text-align: center; font-size: .9rem; color: var(--doux); }
 .echelle-consigne:empty { display: none; }
 .poids { display: inline-flex; flex-wrap: wrap; gap: 4px; }
 .poids button { border: 1px solid var(--bord); border-radius: 999px; background: var(--fond); color: var(--doux); font-size: .9rem; font-weight: 600; padding: .35rem .9rem; cursor: pointer; min-height: 38px; }
