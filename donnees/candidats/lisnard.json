@@ -81,8 +81,10 @@
     },
     "nation": {
       "valeur": -2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/",
+      "note": "« France 2, qui a une valeur commerciale, soit privatisée » ; déléguer au privé ce qui peut l'être, à condition qu'il y ait concurrence.",
+      "date": "2027-01-01"
     },
     "prixagri": {
       "valeur": -2,
@@ -284,7 +286,14 @@
       "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
       "note": "Suspension pendant six mois de l'obligation CEE sur les carburants (« une baisse immédiate de 17 centimes par litre ») et baisse « flash » des surtaxes, en liant toute baisse durable des taxes à celle des dépenses publiques (relevé le 25/12/2026).",
       "date": "2026-12-25"
+    },
+    "sol": {
+      "valeur": 1,
+      "statut": "sourcee",
+      "source": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+      "note": "« Mettre fin à l'automaticité du droit du sol » (programme de Nouvelle Énergie).",
+      "date": "2027-01-01"
     }
   },
-  "miseAJour": "2026-12-25"
+  "miseAJour": "2027-01-01"
 }

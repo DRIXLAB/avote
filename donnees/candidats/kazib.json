@@ -8,7 +8,9 @@
     "smic": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://anasse2027.fr/programme",
+      "note": "« SMIC à 2000 € net ».",
+      "date": "2027-01-01"
     },
     "indexsal": {
       "valeur": 2,
@@ -43,7 +45,9 @@
     "r62": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://anasse2027.fr/programme",
+      "note": "Retraite à 60 ans, et 55 ans pour les métiers pénibles.",
+      "date": "2027-01-01"
     },
     "capi": {
       "valeur": -2,
@@ -191,5 +195,5 @@
       "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-17"
+  "miseAJour": "2027-01-01"
 }

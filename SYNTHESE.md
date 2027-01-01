@@ -1,6 +1,6 @@
 # Synthèse des thèmes de campagne — présidentielle 2027
 
-Recherche arrêtée le **25 décembre 2026**. Premier tour prévu le 18 avril 2027. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
+Recherche arrêtée le **1er janvier 2027**. Premier tour prévu le 11 avril 2027, second tour le 25 avril. Liste officielle des candidats publiée par le Conseil constitutionnel après la clôture des parrainages (12 mars 2027).
 
 ## Méthode et limites
 
@@ -104,10 +104,23 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - **Toujours inaccessibles** : la page « projet 2027 » des Écologistes (vérification anti-robot, non contournée), le programme de Place publique (chargé en JavaScript), delphinebatho.fr et generationecologie.fr (refus du site), becht2027.fr (indisponible).
 - **Contexte des questions.** Chaque question a désormais un texte « Comprendre le sujet » : la situation actuelle (loi en vigueur, chiffres publics arrondis, réformes récentes) et, pour chaque proposition, l'argument principal de ses défenseurs, en une phrase de longueur comparable. Ces textes sont dans `donnees/questions.json` (champs `contexte` et `arguments`).
 
+### Onzième passe : mise à jour hebdomadaire (1er janvier 2027)
+
+- **Calendrier** : le scrutin est avancé aux 11 et 25 avril 2027 (annonce de la présidence du 23 décembre, relevée par [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/)).
+- **Liste des candidats** : 38 (+3), comme les candidatures déclarées recensées par [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/candidats-declares). Gilles Platret ([BFMTV](https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-maire-divers-droite-de-chalon-sur-saone-gilles-platret-annonce-sa-candidature_AN-202610090630.html)) revient avec ses trois positions ; Philippe Petit ([RCI](https://rci.fm/node/5426649)) et Serge Tinland, cité par le seul recensement d'Hémicycle, n'ont pas de programme trouvé. Amine Kessaci soutient Raphaël Glucksmann (22 décembre).
+- **Dominique de Villepin** : les pages thématiques du programme sont désormais lisibles. Dix positions ajoutées : [écologie et énergie](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-ecologie.html) (phytosanitaires divisés par deux, prix agricoles tenant compte des coûts, électricité proche du coût de production français, carburants encadrés entre 1,75 et 2,50 €), [numérique](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-numerique.html), [éducation](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-education.html), [sécurité](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-securite.html), et [questions fréquentes](https://lafrancehumaniste.fr/questions-frequentes.html) (fiscalité du capital alignée sur celle du travail, déserts médicaux). La [page immigration](https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-immigration.html) ne fixe pas de réduction explicite : la position « plutôt b », relevée en décembre, reste à vérifier.
+- **Marine Le Pen** : sa [réforme des retraites](https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites) prévoit un pilier de capitalisation obligatoire (« plutôt b » → « b ») et l'abrogation de la réforme actuelle au 1er janvier 2028.
+- **Xavier Bertrand** : il prépare sur les retraites [« une autre voie que le report de l'âge de départ ou la capitalisation »](https://www.nousfrance.fr/2026/12/xavier-bertrand-les-jeux-ne-sont-pas-faits-le-figaro/) (30 décembre) : capitalisation « plutôt b » → « plutôt a », âge de départ « plutôt a » → position médiane. Sa déclaration officielle est toujours attendue.
+- **David Lisnard** : [fin de l'automaticité du droit du sol](https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/) et [privatisation de France 2](https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/) sourcées.
+- **Sources précisées** : [Éric Zemmour](https://www.ericzemmour.fr/priorites) (immigration, régularisations, dépense publique, impôt sur la fortune) et [Anasse Kazib](https://anasse2027.fr/programme) (SMIC, retraite à 60 ans).
+- **Questions et thèmes** : inchangés (54 questions, 11 thèmes).
+- **Inaccessibles** : melenchon2027.fr (vérification anti-robot, non contournée), delphinebatho.fr (erreur 429), franceinfo.fr (refusé par le réseau de l'environnement).
+- Bilan : 830 positions dont 578 sourcées (contre 816 et 561).
+
 ### Dixième passe : mise à jour hebdomadaire (25 décembre 2026)
 
 - **Liste des candidats** : inchangée (35), identique aux candidatures déclarées recensées par [Hémicycle](https://hemicycle-france.fr/presidentielle-2027/). Soutiens : Bernard Cazeneuve pour Raphaël Glucksmann (18 décembre), L'Après pour Jean-Luc Mélenchon (17 décembre). Hémicycle signale que les dates du scrutin (18 avril et 2 mai 2027) pourraient être avancées d'une semaine.
-- **Sites** : revue des pages publiées ou modifiées depuis le 18 décembre sur 37 sites. Peu de mesures nouvelles pendant la trêve des fêtes : la plupart des publications sont des comptes rendus de déplacements et des entretiens.
+- **Sites** : revue des pages publiées ou modifiées depuis le 18 décembre sur 32 sites (et non 37 comme indiqué d'abord), dont 24 avec des dates exploitables. Peu de mesures nouvelles pendant la trêve des fêtes : la plupart des publications sont des comptes rendus de déplacements et des entretiens.
 - **Gabriel Attal** : le [plan Messmer II](https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal) (23 décembre) ajoute aux 14 EPR2 l'accélération de « l'hydraulique, le solaire, l'éolien » : position sur l'éolien et le solaire désormais sourcée. Son [projet retraites](https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel) (24 décembre) confirme la suppression de l'âge légal et le pilier de capitalisation.
 - **David Lisnard** : pages « questions » de Nouvelle Énergie, avec citations datées : [non-remplacement des départs de fonctionnaires](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-reduire-le-nombre-de-fonctionnaires/) (400 000 à 450 000 agents de moins) et [suspension des CEE sur les carburants](https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/).
 - **Questions et thèmes** : inchangés (54 questions, 11 thèmes).
@@ -233,7 +246,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 
 | Thème | Lignes de partage |
 |---|---|
-| **Retraites** | Retour à 60–62 ans : gauche (LFI, PCF, Écologistes, extrême gauche) et RN. Report à 65 ans et/ou capitalisation : Philippe, Retailleau, Lisnard, Zemmour, Bertrand. Système à points sans âge légal : Villepin. |
+| **Retraites** | Retour à 60–62 ans : gauche (LFI, PCF, Écologistes, extrême gauche) et RN. Report à 65 ans et/ou capitalisation : Philippe, Retailleau, Lisnard, Zemmour. Capitalisation obligatoire aussi pour Le Pen. Ni report ni capitalisation : Bertrand (autre voie annoncée, sans détail). Système à points sans âge légal : Villepin. |
 | **Fiscalité** | ISF ou taxe Zucman : toute la gauche, Villepin (ISF oui, Zucman non). Rejet : Le Pen (impôt sur la fortune financière à la place), Attal, Retailleau, Lisnard, Zemmour, Bertrand, Philippe. |
 | **Finances publiques** | Forte baisse de la dépense : Lisnard (sous 50 % du PIB), Retailleau (~200 Md€), Philippe (~150 Md€), Attal (déficit sous 3 %). |
 | **Immigration** | Référendum et fin du droit du sol : Le Pen, Retailleau, Zemmour, Bertrand, Dupont-Aignan. Quotas ou système à points : Philippe, Attal. Réduction marquée des titres : Lisnard (÷8), Philippe (~200 000/an). |
@@ -245,7 +258,7 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 ## Candidat par candidat
 
 ### Marine Le Pen — Rassemblement national
-- Retraite modulée entre 60 et 62 ans selon l'âge de début de carrière, 40 à 42 annuités ; part de capitalisation (obligatoire ou volontaire selon les sources).
+- Retraite modulée entre 60 et 62 ans selon l'âge de début de carrière, 40 à 42 annuités ; pilier de capitalisation obligatoire ; abrogation de la réforme actuelle au 1er janvier 2028.
 - Priorité nationale inscrite dans la Constitution, référendum sur l'immigration, quotas votés par le Parlement, fin du droit du sol.
 - Contribution nette au budget de l'UE plafonnée à 5 Md€ ; maintien dans l'OTAN ; aide financière à l'Ukraine coupée, aide matérielle maintenue.
 - Plus de nucléaire, moratoire sur les renouvelables, baisse de la TVA sur l'énergie.
@@ -349,14 +362,15 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 ### Xavier Bertrand — Nous France
 - Baisse des impôts de production financée par la baisse des dépenses, refus de l'ISF.
 - Quotas d'immigration votés par le Parlement, référendum constitutionnel, fin du droit du sol, expulsion des étrangers condamnés.
-- Retraite mixte répartition et capitalisation (âge : sources divergentes).
+- Retraite : ni report de l'âge de départ ni capitalisation, autre voie annoncée sans détail (30 décembre 2026).
 - Contre la proportionnelle intégrale. Programme complet non publié.
 
 ### Dominique de Villepin — La France humaniste
 - « Réussir à nouveau » (258 propositions en 25 chapitres).
 - Retraite à points sans âge légal, trois étages dont une capitalisation publique, référendum en 2028.
 - « Big bang » fiscal (neuf impôts), retour de l'ISF mais pas de taxe Zucman, successions en ligne directe exonérées jusqu'à 1 M€.
-- Réduction de l'immigration légale, loi de programmation migratoire.
+- Immigration : livre blanc, conférence de consentement d'un an et loi de programmation.
+- Fiscalité du capital alignée sur celle du travail, phytosanitaires réduits de moitié d'ici 2030, carburants encadrés entre 1,75 et 2,50 € le litre.
 - Pilier européen dans l'OTAN, défense à 3,5 % du PIB, « Buy European Act », soutien à l'Ukraine.
 - EPR2 poursuivis ; autoroutes rendues à l'État ; référendums réguliers, vote à 16 ans, nouvelle élection si 50 % de votes blancs.
 
@@ -403,13 +417,13 @@ Ne sont pas ajoutés, faute de déclaration confirmée ou de programme :
 - 1 position relevée (RIC).
 
 ### Autres candidatures déclarées sans programme publié
-- Jean Lassalle (Résistons !), Manolo Mlekuz (Trajectoire), Jean-François Legendre (À nous maintenant), Sylvain Durif, Benoît Mathieu, Augustin Billetdoux, Joël Chevé (La France adulte), Christian Collovati, Erwan Rohou (Mouvement écologiste indépendant).
+- Jean Lassalle (Résistons !), Manolo Mlekuz (Trajectoire), Jean-François Legendre (À nous maintenant), Sylvain Durif, Benoît Mathieu, Augustin Billetdoux, Joël Chevé (La France adulte), Christian Collovati, Erwan Rohou (Mouvement écologiste indépendant), Philippe Petit (UDEM, Martinique), Serge Tinland.
 - Recensés par Hémicycle et LCP ; aucun programme consultable trouvé, aucune position renseignée. Les informations disponibles sur Manolo Mlekuz sont minces et contradictoires (un film sorti en décembre 2026 met en scène un jeune candidat du même nom) : sa présence suit le recensement d'Hémicycle.
 
 ### Retirés de l'outil le 13 décembre 2026
 - Marine Tondelier (Les Écologistes) : candidature retirée le 13 décembre 2026, soutien à Jean-Luc Mélenchon.
 - Karim Bouamrane (PS) : candidature retirée le 3 décembre 2026 au profit de Raphaël Glucksmann.
-- Gilles Platret (candidature pressentie selon Hémicycle) et Emmanuel Dubuisson (absent du recensement) : fiches conservées dans `donnees/archives/`.
+- Emmanuel Dubuisson (absent du recensement d'Hémicycle) : fiche conservée dans `donnees/archives/`. Gilles Platret, retiré le même jour, est revenu dans l'outil le 1er janvier 2027.
 
 ## Principales sources
 

@@ -2,10 +2,24 @@
 
 Ajouter les entrées les plus récentes en haut.
 
+## 1er janvier 2027 — Mise à jour hebdomadaire
+
+- **Calendrier** : premier tour avancé au 11 avril 2027, second tour au 25 avril (annonce de la présidence de la République du 23 décembre 2026, relevée par Hémicycle).
+- **Liste des candidats** : 38 candidats (+3), alignée sur les candidatures déclarées recensées par Hémicycle au 29 décembre. Ajoutés : Gilles Platret (fiche reprise des archives : Hémicycle le classe désormais parmi les déclarés), Philippe Petit (UDEM) et Serge Tinland (sans parti), ces deux derniers sans programme trouvé, donc sans position. Aucun retrait nouveau. Soutien noté : Amine Kessaci pour Raphaël Glucksmann (22 décembre).
+- **Positions** : 830 dont 578 sourcées. 11 ajoutées, 3 reprises avec la fiche Platret, 3 modifiées, 3 passées de déduites à sourcées, 7 sources précisées.
+  - Villepin (pages thématiques du programme, désormais lisibles) : capital (2), prix agricoles (1), marché de l'électricité (1), taxes sur l'énergie (0), pesticides (1), intelligence artificielle (0), Parcoursup (-1), médecins (-1), justice des mineurs (-1), service national (-1) ajoutés ; âge de départ et protectionnisme : source précisée. Résumé : mention d'une réduction de l'immigration légale retirée, la page thématique n'en fixant pas ; la position (1) est conservée, à vérifier.
+  - Lisnard : droit du sol (1, ajoutée) ; nationalisations (-2, déduite → sourcée).
+  - Le Pen : capitalisation (1 → 2, pilier obligatoire) ; âge de départ : source précisée.
+  - Bertrand : capitalisation (1 → -1) et âge de départ (-1 → 0), « une autre voie que le report de l'âge de départ ou la capitalisation » (30 décembre).
+  - Zemmour : régularisations et dépense publique (déduites → sourcées) ; immigration et impôt sur la fortune : source précisée.
+  - Kazib : SMIC et âge de départ : source précisée.
+- **Questions et thèmes** : inchangés.
+- **Inaccessibles** : melenchon2027.fr (403, vérification anti-robot, non contournée), delphinebatho.fr (429), franceinfo.fr (refusé par le réseau de l'environnement).
+
 ## 25 décembre 2026 — Mise à jour hebdomadaire
 
 - **Liste des candidats** : inchangée, 35 candidats. Les 35 candidatures déclarées recensées par Hémicycle sont celles de l'outil ; aucun retrait nouveau. Soutiens notés : Bernard Cazeneuve pour Raphaël Glucksmann (18 décembre), L'Après pour Jean-Luc Mélenchon (17 décembre).
-- **Sites** : 37 sites de campagne et de partis passés en revue (pages publiées ou modifiées depuis le 18 décembre).
+- **Sites** : 32 sites de campagne et de partis passés en revue, dont 24 avec des dates de publication exploitables (pages publiées ou modifiées depuis le 18 décembre). Nombre corrigé le 1er janvier 2027 : cette entrée annonçait 37 sites par erreur.
 - **Positions** : 3 ajoutées ou précisées, toutes sourcées.
   - Attal : éolien et solaire (1, déduite → sourcée, plan Messmer II du 23 décembre).
   - Lisnard : agents publics (2, déduite → sourcée, non-remplacement des départs) et taxes sur l'énergie (1, ajoutée : suspension des CEE sur les carburants).

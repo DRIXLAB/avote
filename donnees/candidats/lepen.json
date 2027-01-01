@@ -3,7 +3,7 @@
   "nom": "Marine Le Pen",
   "parti": "Rassemblement national",
   "site": "https://marinelepen.com/",
-  "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Retraite modulée entre 60 et 62 ans. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN. Condamnée en appel dans l'affaire des assistants parlementaires du RN : la Cour de cassation a rejeté ses questions prioritaires de constitutionnalité le 16 décembre 2026 et examinera son pourvoi le 4 mars 2027, avant le premier tour.",
+  "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Abrogation de la réforme des retraites au 1er janvier 2028, départ modulé entre 60 et 62 ans, pilier de capitalisation obligatoire. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN. Condamnée en appel dans l'affaire des assistants parlementaires du RN : la Cour de cassation a rejeté ses questions prioritaires de constitutionnalité le 16 décembre 2026 et examinera son pourvoi le 4 mars 2027, avant le premier tour.",
   "positions": {
     "smic": {
       "valeur": -1,
@@ -37,12 +37,16 @@
     "r62": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+      "note": "Abrogation de la réforme des retraites au 1er janvier 2028 ; départs deux à trois ans plus tôt qu'avec la réforme Borne selon l'âge du premier emploi.",
+      "date": "2027-01-01"
     },
     "capi": {
-      "valeur": 1,
+      "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+      "note": "« Pilier de capitalisation obligatoire », géré par la Caisse des dépôts et financé par des cotisations patronales réorientées.",
+      "date": "2027-01-01"
     },
     "depense": {
       "valeur": 0,
@@ -277,5 +281,5 @@
       "date": "2026-12-17"
     }
   },
-  "miseAJour": "2026-12-17"
+  "miseAJour": "2027-01-01"
 }

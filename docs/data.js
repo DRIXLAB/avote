@@ -3,7 +3,7 @@
  * Pour mettre à jour une position, une question ou un candidat, voir donnees/LISEZMOI.md.
  */
 window.AVOTE_DATA = {
- "miseAJour": "25 décembre 2026",
+ "miseAJour": "1er janvier 2027",
  "themes": [
   {
    "id": "travail",
@@ -1703,7 +1703,7 @@ window.AVOTE_DATA = {
    "nom": "Xavier Bertrand",
    "parti": "Nous France",
    "site": "https://www.nousfrance.fr/",
-   "resume": "Candidat indépendant (intention annoncée le 26 août 2026, déclaration formelle attendue d'ici la fin de l'année), refuse toute primaire. Baisse des impôts de production financée par la réduction des dépenses, refus de l'ISF. Quotas d'immigration fixés par le Parlement, révision constitutionnelle par référendum, fin du droit du sol, expulsion des étrangers condamnés. Retraite : système mixte répartition et capitalisation (âge de départ : sources divergentes). Contre la proportionnelle intégrale. Programme complet pas encore publié.",
+   "resume": "Candidat indépendant (intention annoncée le 26 août 2026, déclaration formelle toujours attendue au 1er janvier 2027), refuse toute primaire. Baisse des impôts de production financée par la réduction des dépenses, refus de l'ISF. Quotas d'immigration fixés par le Parlement, révision constitutionnelle par référendum, fin du droit du sol, expulsion des étrangers condamnés. Retraite : ni report de l'âge de départ ni capitalisation, autre voie annoncée sans détail (30 décembre 2026). Contre la proportionnelle intégrale. Programme complet pas encore publié.",
    "positions": {
     "smic": {
      "valeur": 0,
@@ -1733,14 +1733,18 @@ window.AVOTE_DATA = {
      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
     },
     "r62": {
-     "valeur": -1,
+     "valeur": 0,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.nousfrance.fr/2026/12/xavier-bertrand-les-jeux-ne-sont-pas-faits-le-figaro/",
+     "note": "« Une autre voie que le report de l'âge de départ » : ni recul annoncé, ni retour à 62 ans (30 décembre 2026).",
+     "date": "2027-01-01"
     },
     "capi": {
-     "valeur": 1,
+     "valeur": -1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.nousfrance.fr/2026/12/xavier-bertrand-les-jeux-ne-sont-pas-faits-le-figaro/",
+     "note": "Sur les retraites, « une autre voie que le report de l'âge de départ ou la capitalisation » ; « sauver le système actuel » (30 décembre 2026).",
+     "date": "2027-01-01"
     },
     "depense": {
      "valeur": 1,
@@ -1880,7 +1884,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2027-01-01"
   },
   {
    "id": "billetdoux",
@@ -2444,7 +2448,7 @@ window.AVOTE_DATA = {
    "nom": "Raphaël Glucksmann",
    "parti": "Place publique (investi par PS, Place publique et GRS)",
    "site": "https://glucks2027.fr/",
-   "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Retour de l'âge légal de départ à 62 ans, SMIC à 1 690 € net (projet du PS). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes. Soutien de Bernard Cazeneuve le 18 décembre 2026.",
+   "resume": "Candidat du PS et de Place publique, désigné par la primaire d'octobre 2026 ; soutenu depuis le 3 décembre 2026 par Karim Bouamrane, qui a retiré sa propre candidature. Taxe Zucman et taxation des plus gros héritages pour financer une hausse des salaires nets. Retour de l'âge légal de départ à 62 ans, SMIC à 1 690 € net (projet du PS). Fonds européen de défense de 500 Md€ financé par emprunt commun, fin du veto, dissuasion nucléaire française étendue à l'UE, forte hausse de l'aide militaire à l'Ukraine. Prolongation du parc nucléaire existant, nouveaux EPR2 seulement après examen de la Cour des comptes. Soutiens de Bernard Cazeneuve (18 décembre 2026) et d'Amine Kessaci (22 décembre).",
    "positions": {
     "smic": {
      "valeur": 2,
@@ -2759,7 +2763,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-25"
+   "miseAJour": "2027-01-01"
   },
   {
    "id": "kazib",
@@ -2771,7 +2775,9 @@ window.AVOTE_DATA = {
     "smic": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://anasse2027.fr/programme",
+     "note": "« SMIC à 2000 € net ».",
+     "date": "2027-01-01"
     },
     "indexsal": {
      "valeur": 2,
@@ -2806,7 +2812,9 @@ window.AVOTE_DATA = {
     "r62": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://anasse2027.fr/programme",
+     "note": "Retraite à 60 ans, et 55 ans pour les métiers pénibles.",
+     "date": "2027-01-01"
     },
     "capi": {
      "valeur": -2,
@@ -2954,7 +2962,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2027-01-01"
   },
   {
    "id": "labib",
@@ -3224,7 +3232,7 @@ window.AVOTE_DATA = {
    "nom": "Marine Le Pen",
    "parti": "Rassemblement national",
    "site": "https://marinelepen.com/",
-   "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Retraite modulée entre 60 et 62 ans. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN. Condamnée en appel dans l'affaire des assistants parlementaires du RN : la Cour de cassation a rejeté ses questions prioritaires de constitutionnalité le 16 décembre 2026 et examinera son pourvoi le 4 mars 2027, avant le premier tour.",
+   "resume": "Priorité nationale inscrite dans la Constitution, référendum sur l'immigration et quotas votés par le Parlement, fin du droit du sol. Abrogation de la réforme des retraites au 1er janvier 2028, départ modulé entre 60 et 62 ans, pilier de capitalisation obligatoire. Plus de nucléaire et moratoire sur les renouvelables. Contribution nette au budget européen plafonnée. Coupure de l'aide financière à l'Ukraine, maintien d'une aide matérielle et maintien dans l'OTAN. Condamnée en appel dans l'affaire des assistants parlementaires du RN : la Cour de cassation a rejeté ses questions prioritaires de constitutionnalité le 16 décembre 2026 et examinera son pourvoi le 4 mars 2027, avant le premier tour.",
    "positions": {
     "smic": {
      "valeur": -1,
@@ -3258,12 +3266,16 @@ window.AVOTE_DATA = {
     "r62": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+     "note": "Abrogation de la réforme des retraites au 1er janvier 2028 ; départs deux à trois ans plus tôt qu'avec la réforme Borne selon l'âge du premier emploi.",
+     "date": "2027-01-01"
     },
     "capi": {
-     "valeur": 1,
+     "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+     "note": "« Pilier de capitalisation obligatoire », géré par la Caisse des dépôts et financé par des cotisations patronales réorientées.",
+     "date": "2027-01-01"
     },
     "depense": {
      "valeur": 0,
@@ -3498,7 +3510,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-17"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2027-01-01"
   },
   {
    "id": "lisnard",
@@ -3583,8 +3595,10 @@ window.AVOTE_DATA = {
     },
     "nation": {
      "valeur": -2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-privatiser-les-services-publics/",
+     "note": "« France 2, qui a une valeur commerciale, soit privatisée » ; déléguer au privé ce qui peut l'être, à condition qu'il y ait concurrence.",
+     "date": "2027-01-01"
     },
     "prixagri": {
      "valeur": -2,
@@ -3786,9 +3800,16 @@ window.AVOTE_DATA = {
      "source": "https://www.unenouvelleenergie.fr/questions/quel-candidat-veut-faire-baisser-le-prix-du-carburant/",
      "note": "Suspension pendant six mois de l'obligation CEE sur les carburants (« une baisse immédiate de 17 centimes par litre ») et baisse « flash » des surtaxes, en liant toute baisse durable des taxes à celle des dépenses publiques (relevé le 25/12/2026).",
      "date": "2026-12-25"
+    },
+    "sol": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://www.unenouvelleenergie.fr/questions/que-propose-david-lisnard-sur-l-immigration/",
+     "note": "« Mettre fin à l'automaticité du droit du sol » (programme de Nouvelle Énergie).",
+     "date": "2027-01-01"
     }
    },
-   "miseAJour": "2026-12-25"
+   "miseAJour": "2027-01-01"
   },
   {
    "id": "markovic",
@@ -4356,6 +4377,14 @@ window.AVOTE_DATA = {
    "miseAJour": "2026-12-13"
   },
   {
+   "id": "petit",
+   "nom": "Philippe Petit",
+   "parti": "Union des démocrates et écologistes de Martinique (UDEM)",
+   "resume": "Candidat de l'UDEM, à la recherche des 500 parrainages depuis 2023 selon la presse martiniquaise. Aucun site de campagne ni programme trouvé à la date du relevé : aucune position n'est renseignée.",
+   "positions": {},
+   "miseAJour": "2027-01-01"
+  },
+  {
    "id": "philippe",
    "nom": "Édouard Philippe",
    "parti": "Horizons",
@@ -4901,6 +4930,36 @@ window.AVOTE_DATA = {
     }
    },
    "miseAJour": "2026-12-12"
+  },
+  {
+   "id": "platret",
+   "nom": "Gilles Platret",
+   "parti": "Divers droite (ex-Les Républicains)",
+   "resume": "Maire de Chalon-sur-Saône, ancien vice-président des Républicains, candidat déclaré le 8 octobre 2026. Ligne très ferme sur l'immigration, l'islamisme et la sécurité : rétablissement des frontières, titres de séjour beaucoup plus restrictifs, fin des 35 heures, dette publique ramenée sous 100 % du PIB. Pas de site ni de programme détaillé trouvés : positions relevées dans la presse.",
+   "miseAJour": "2027-01-01",
+   "positions": {
+    "temps": {
+     "valeur": -2,
+     "statut": "sourcee",
+     "source": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-gilles-platret-maire-de-chalon-sur-saone-annonce/",
+     "note": "Abolir les 35 heures, retour à la semaine de 39 heures (presse : France 3, Entrevue, octobre 2026)",
+     "date": "2026-10-08"
+    },
+    "immig": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://france3-regions.franceinfo.fr/bourgogne-franche-comte/saone-et-loire/chalon-sur-saone/gilles-platret-le-maire-de-chalon-sur-saone-se-declare-candidat-a-l-election-presidentielle-je-m-engage-resolument-vers-2027-3430416.html",
+     "note": "Rétablissement des frontières et délivrance des titres de séjour beaucoup plus restrictive (presse, octobre 2026)",
+     "date": "2026-10-08"
+    },
+    "depense": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-gilles-platret-maire-de-chalon-sur-saone-annonce/",
+     "note": "Ramener la dette publique sous 100 % du PIB (presse, octobre 2026)",
+     "date": "2026-10-08"
+    }
+   }
   },
   {
    "id": "polony",
@@ -5636,11 +5695,19 @@ window.AVOTE_DATA = {
    "miseAJour": "2026-12-18"
   },
   {
+   "id": "tinland",
+   "nom": "Serge Tinland",
+   "parti": "Sans parti",
+   "resume": "Candidature recensée par Hémicycle. Aucun site de campagne ni programme trouvé à la date du relevé : aucune position n'est renseignée.",
+   "positions": {},
+   "miseAJour": "2027-01-01"
+  },
+  {
    "id": "villepin",
    "nom": "Dominique de Villepin",
    "parti": "La France humaniste",
    "site": "https://villepin.fr/",
-   "resume": "« Réussir à nouveau » (258 propositions) : retraite à points sans âge légal à trois étages, dont une capitalisation publique, avec référendum en 2028. « Big bang » fiscal (neuf impôts au lieu de plus de 400), retour de l'ISF mais pas de taxe Zucman, successions en ligne directe exonérées jusqu'à 1 M€. Réduction de l'immigration légale. Pilier européen dans l'OTAN, défense à 3,5 % du PIB, « Buy European Act », soutien à l'Ukraine. Poursuite des EPR2. Autoroutes rendues à l'État, référendums réguliers.",
+   "resume": "« Réussir à nouveau » (258 propositions) : retraite à points sans âge légal à trois étages, dont une capitalisation publique, avec référendum en 2028. « Big bang » fiscal (neuf impôts au lieu de plus de 400), retour de l'ISF mais pas de taxe Zucman, successions en ligne directe exonérées jusqu'à 1 M€. Pilier européen dans l'OTAN, défense à 3,5 % du PIB, « Buy European Act », soutien à l'Ukraine. Poursuite des EPR2. Autoroutes rendues à l'État, référendums réguliers. Fiscalité du capital alignée sur celle du travail, usage des phytosanitaires réduit de moitié d'ici 2030, prix des carburants encadré.",
    "positions": {
     "chomage": {
      "valeur": -1,
@@ -5652,7 +5719,9 @@ window.AVOTE_DATA = {
     "r62": {
      "valeur": 0,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/questions-frequentes.html",
+     "note": "« Abroger l'âge légal de départ à 64 ans pour instaurer une retraite par points qui laisse à chacun le choix de son âge de départ » : ni maintien à 64 ans, ni retour à 62 ans.",
+     "date": "2027-01-01"
     },
     "capi": {
      "valeur": 1,
@@ -5706,7 +5775,9 @@ window.AVOTE_DATA = {
     "protec": {
      "valeur": 1,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-europe.html",
+     "note": "« Buy European Act » orientant la commande publique selon des critères de souveraineté et de durabilité.",
+     "date": "2027-01-01"
     },
     "immig": {
      "valeur": 1,
@@ -5794,9 +5865,79 @@ window.AVOTE_DATA = {
      "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
      "note": "« Plus de 100 euros » nets de plus par mois au salaire minimum, à terme. (citation relevée via hemicycle-france.fr, 13/12/2026).",
      "date": "2026-12-13"
+    },
+    "capital": {
+     "valeur": 2,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/questions-frequentes.html",
+     "note": "« L'alignement de la fiscalité du capital sur celle du travail ».",
+     "date": "2027-01-01"
+    },
+    "taxener": {
+     "valeur": 0,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-ecologie.html",
+     "note": "Accises sur les carburants ajustées à la baisse ou à la hausse pour tenir le litre entre 1,75 et 2,50 euros ; suppression de contributions sur l'électricité : position médiane.",
+     "date": "2027-01-01"
+    },
+    "marchelec": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-ecologie.html",
+     "note": "Contrats pour différence : 95 % de la facture à « des prix proches du coût de production du parc électrique français […] au lieu de dépendre des prix du marché européen », sans sortie annoncée du marché.",
+     "date": "2027-01-01"
+    },
+    "pesti": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-ecologie.html",
+     "note": "« Réduire de moitié l'usage des phytosanitaires d'ici 2030 ».",
+     "date": "2027-01-01"
+    },
+    "prixagri": {
+     "valeur": 1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-ecologie.html",
+     "note": "Contrats de long terme par filière, réunis par l'État, « fixant volumes et prix en tenant compte des coûts de production ».",
+     "date": "2027-01-01"
+    },
+    "ia": {
+     "valeur": 0,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-numerique.html",
+     "note": "Consortium européen pour développer l'IA, mais autorité de sûreté et CSG étendue aux tokens consommés par les entreprises : position médiane.",
+     "date": "2027-01-01"
+    },
+    "parcoursup": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-education.html",
+     "note": "Plateforme Parcoursup conservée, « recalibrée en instrument d'aide à la décision à disposition des conseillers d'orientation ».",
+     "date": "2027-01-01"
+    },
+    "medecins": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/questions-frequentes.html",
+     "note": "Maisons de santé, équipes mobiles et bourses pour les étudiants qui s'engagent à exercer dans les déserts médicaux : incitation, sans régulation de l'installation annoncée.",
+     "date": "2027-01-01"
+    },
+    "mineurs": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-securite.html",
+     "note": "15 000 places en structures éducatives fermées sous tutelle Justice-Éducation nationale, « réponse adaptée aux primo-délinquants ».",
+     "date": "2027-01-01"
+    },
+    "servnat": {
+     "valeur": -1,
+     "statut": "sourcee",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/theme-securite.html",
+     "note": "Service militaire volontaire porté de 1 600 à 5 000 places et réserve citoyenne nationale de volontaires.",
+     "date": "2027-01-01"
     }
    },
-   "miseAJour": "2026-12-13"
+   "miseAJour": "2027-01-01"
   },
   {
    "id": "zemmour",
@@ -5847,8 +5988,10 @@ window.AVOTE_DATA = {
     },
     "depense": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "« Dépenser moins pour taxer moins ».",
+     "date": "2027-01-01"
     },
     "fonct": {
      "valeur": 1,
@@ -5863,7 +6006,9 @@ window.AVOTE_DATA = {
     "isf": {
      "valeur": -2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "Fin des droits de succession et de l'impôt sur la fortune.",
+     "date": "2027-01-01"
     },
     "succ": {
      "valeur": 2,
@@ -5911,7 +6056,9 @@ window.AVOTE_DATA = {
     "immig": {
      "valeur": 2,
      "statut": "sourcee",
-     "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "« Arrêter l'immigration légale et illégale ».",
+     "date": "2027-01-01"
     },
     "sol": {
      "valeur": 2,
@@ -5934,8 +6081,10 @@ window.AVOTE_DATA = {
     },
     "regul": {
      "valeur": 2,
-     "statut": "deduite",
-     "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+     "statut": "sourcee",
+     "source": "https://www.ericzemmour.fr/priorites",
+     "note": "« Remigrer les étrangers en situation irrégulière ».",
+     "date": "2027-01-01"
     },
     "regroup": {
      "valeur": 2,
@@ -6069,7 +6218,7 @@ window.AVOTE_DATA = {
      "date": "2026-12-13"
     }
    },
-   "miseAJour": "2026-12-17"
+   "miseAJour": "2027-01-01"
   }
  ]
 };

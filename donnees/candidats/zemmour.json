@@ -47,8 +47,10 @@
     },
     "depense": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "« Dépenser moins pour taxer moins ».",
+      "date": "2027-01-01"
     },
     "fonct": {
       "valeur": 1,
@@ -63,7 +65,9 @@
     "isf": {
       "valeur": -2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "Fin des droits de succession et de l'impôt sur la fortune.",
+      "date": "2027-01-01"
     },
     "succ": {
       "valeur": 2,
@@ -111,7 +115,9 @@
     "immig": {
       "valeur": 2,
       "statut": "sourcee",
-      "note": "Relevé lors de la recherche de décembre 2026 (site de campagne et presse), voir SYNTHESE.md."
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "« Arrêter l'immigration légale et illégale ».",
+      "date": "2027-01-01"
     },
     "sol": {
       "valeur": 2,
@@ -134,8 +140,10 @@
     },
     "regul": {
       "valeur": 2,
-      "statut": "deduite",
-      "note": "Déduit de la ligne du parti, de votes ou d'un programme antérieur : pas de source 2027 trouvée."
+      "statut": "sourcee",
+      "source": "https://www.ericzemmour.fr/priorites",
+      "note": "« Remigrer les étrangers en situation irrégulière ».",
+      "date": "2027-01-01"
     },
     "regroup": {
       "valeur": 2,
@@ -269,5 +277,5 @@
       "date": "2026-12-13"
     }
   },
-  "miseAJour": "2026-12-17"
+  "miseAJour": "2027-01-01"
 }

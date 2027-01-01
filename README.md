@@ -8,7 +8,7 @@ Sur chaque sujet, on se situe entre deux propositions rédigées de façon neutr
 
 ![Une question du questionnaire : le titre « Salaire minimum », le contexte du sujet avec les arguments de chaque camp, puis l'étape 1, l'importance du sujet (secondaire, normal, important, ligne rouge), et l'étape 2, le choix entre les propositions A et B sur une échelle en cinq points.](docs/capture-questionnaire-2026-12.png)
 
-> Données arrêtées au **25 décembre 2026** : 35 candidats, 54 questions réparties en 11 thèmes, 816 positions dont 561 sourcées.
+> Données arrêtées au **1er janvier 2027** : 38 candidats, 54 questions réparties en 11 thèmes, 830 positions dont 578 sourcées.
 > A voté est un outil indépendant, sans lien avec les candidats ni les partis. **Son résultat est une aide à la réflexion, en aucun cas une consigne de vote** : il mesure une proximité d'idées sur une sélection de sujets, sans tenir compte de la personnalité, de l'expérience ou de la crédibilité des candidats. Le site le rappelle sur l'accueil, en tête des résultats, sur la page Méthode et dans le pied de page.
 
 ## Sommaire
